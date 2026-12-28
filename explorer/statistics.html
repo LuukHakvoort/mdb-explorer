@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Bank statistics | The State of MDB Financing in the 21st Century</title>
+
+<link rel="preload" as="style" href="../_import/style.51f6946c.css">
+<link rel="preload" as="style" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="stylesheet" type="text/css" href="../_import/style.51f6946c.css">
+<link rel="stylesheet" type="text/css" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="modulepreload" href="../_observablehq/client.72605b69.js">
+<link rel="modulepreload" href="../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../_observablehq/stdlib.8ab8c2e4.js">
+<link rel="modulepreload" href="../_import/components/site.6e33f6a8.js">
+<link rel="modulepreload" href="../_import/components/data.021bc1cf.js">
+<link rel="modulepreload" href="../_import/components/format.5cb2580b.js">
+<link rel="modulepreload" href="../_import/components/controls.b0ed5baf.js">
+<link rel="modulepreload" href="../_import/components/grapher.c8e10c15.js">
+<link rel="modulepreload" href="../_import/components/charts.552ad8b2.js">
+<link rel="modulepreload" href="../_npm/d3@7.9.2/172963d6.js">
+<link rel="modulepreload" href="../_npm/htl@1.0.0/11521f02.js">
+<link rel="modulepreload" href="../_observablehq/stdlib/inputs.a358a3bb.js">
+<link rel="modulepreload" href="../_node/hyparquet@1.35.3/index.c684c029.js">
+<link rel="modulepreload" href="../_import/components/cite.cafd6c10.js">
+<link rel="modulepreload" href="../_import/components/worldmap.f82dbe57.js">
+<link rel="modulepreload" href="../_npm/@observablehq/plot@0.6.19/2e9f152c.js">
+<link rel="modulepreload" href="../_node/topojson-client@3.1.0/index.a55369bb.js">
+<link rel="modulepreload" href="../_npm/apache-arrow@21.2.0/63b06f0b.js">
+<link rel="modulepreload" href="../_npm/parquet-wasm@0.9.0/bd2cf640.js">
+<link rel="modulepreload" href="../_npm/isoformat@0.2.1/604cb63b.js">
+<link rel="modulepreload" href="../_npm/d3-array@3.2.5/52d144d7.js">
+<link rel="modulepreload" href="../_npm/d3-axis@3.0.1/c0e5fbdf.js">
+<link rel="modulepreload" href="../_npm/d3-brush@3.0.1/321ca391.js">
+<link rel="modulepreload" href="../_npm/d3-chord@3.0.2/468a53d3.js">
+<link rel="modulepreload" href="../_npm/d3-color@3.1.1/91613843.js">
+<link rel="modulepreload" href="../_npm/d3-contour@4.0.3/8e79d948.js">
+<link rel="modulepreload" href="../_npm/d3-delaunay@6.0.6/d6c84ddb.js">
+<link rel="modulepreload" href="../_npm/d3-dispatch@3.0.2/a70bd0ef.js">
+<link rel="modulepreload" href="../_npm/d3-drag@3.0.1/47229f37.js">
+<link rel="modulepreload" href="../_npm/d3-dsv@3.0.2/4a4147a2.js">
+<link rel="modulepreload" href="../_npm/d3-ease@3.0.2/ca4f77fd.js">
+<link rel="modulepreload" href="../_npm/d3-fetch@3.0.2/eef84249.js">
+<link rel="modulepreload" href="../_npm/d3-force@3.0.1/c1b23a7b.js">
+<link rel="modulepreload" href="../_npm/d3-format@3.1.3/b1442952.js">
+<link rel="modulepreload" href="../_npm/d3-geo@3.1.2/e07dc79e.js">
+<link rel="modulepreload" href="../_npm/d3-hierarchy@3.1.3/d3b0a1aa.js">
+<link rel="modulepreload" href="../_npm/d3-interpolate@3.0.2/6de199be.js">
+<link rel="modulepreload" href="../_npm/d3-path@3.1.1/9eb769d3.js">
+<link rel="modulepreload" href="../_npm/d3-polygon@3.0.2/93595b54.js">
+<link rel="modulepreload" href="../_npm/d3-quadtree@3.0.2/80bafd54.js">
+<link rel="modulepreload" href="../_npm/d3-random@3.0.2/8bf3f736.js">
+<link rel="modulepreload" href="../_npm/d3-scale@4.0.3/d15d690b.js">
+<link rel="modulepreload" href="../_npm/d3-scale-chromatic@3.1.1/287966da.js">
+<link rel="modulepreload" href="../_npm/d3-selection@3.0.1/c4158eb5.js">
+<link rel="modulepreload" href="../_npm/d3-shape@3.2.1/a41eab18.js">
+<link rel="modulepreload" href="../_npm/d3-time@3.1.1/acaa76bc.js">
+<link rel="modulepreload" href="../_npm/d3-time-format@4.1.1/d561e9cd.js">
+<link rel="modulepreload" href="../_npm/d3-timer@3.0.2/ea7e7cf7.js">
+<link rel="modulepreload" href="../_npm/d3-transition@3.0.2/f861168f.js">
+<link rel="modulepreload" href="../_npm/d3-zoom@3.0.1/c1f09323.js">
+<link rel="modulepreload" href="../_npm/tslib@2.9.1/2dc082bf.js">
+<link rel="modulepreload" href="../_npm/flatbuffers@25.9.23/c8db6147.js">
+<meta name="description" content="The State of MDB Financing in the 21st Century: lending by 25 multilateral development banks and four other multilateral lenders, 2002-2026. An open data explorer accompanying the thesis The Grand Bazaar of Development Finance.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%252312355b'/%3E%3Cpath%20d='M7%2023V9h3l6%208%206-8h3v14h-3v-9l-6%208-6-8v9z'%20fill='%2523fff'/%3E%3C/svg%3E">
+<script type="module">
+
+import {define} from "../_observablehq/client.72605b69.js";
+import {registerFile} from "../_observablehq/stdlib.8ab8c2e4.js";
+
+registerFile("../data/bank_stats.parquet", {"name":"../data/bank_stats.parquet","path":"../_file/data/bank_stats.3b5f7871.parquet","lastModified":1798495290559,"size":37861});
+registerFile("../data/banks.json", {"name":"../data/banks.json","mimeType":"application/json","path":"../_file/data/banks.20c75cce.json","lastModified":1798495289132,"size":36854});
+registerFile("../data/cabei_private.parquet", {"name":"../data/cabei_private.parquet","path":"../_file/data/cabei_private.5902fb42.parquet","lastModified":1798495290560,"size":3905});
+registerFile("../data/countries.json", {"name":"../data/countries.json","mimeType":"application/json","path":"../_file/data/countries.3bfc4be7.json","lastModified":1798495290993,"size":34565});
+registerFile("../data/currency_year.parquet", {"name":"../data/currency_year.parquet","path":"../_file/data/currency_year.a14a3bbb.parquet","lastModified":1798495290579,"size":27182});
+registerFile("../data/dyad.parquet", {"name":"../data/dyad.parquet","path":"../_file/data/dyad.3007a090.parquet","lastModified":1798495290539,"size":477460});
+registerFile("../data/influence.parquet", {"name":"../data/influence.parquet","path":"../_file/data/influence.365cc449.parquet","lastModified":1798495290557,"size":801946});
+registerFile("../data/membership.parquet", {"name":"../data/membership.parquet","path":"../_file/data/membership.0bc231dd.parquet","lastModified":1798495290552,"size":448739});
+registerFile("../data/meta.json", {"name":"../data/meta.json","mimeType":"application/json","path":"../_file/data/meta.8e6c75d5.json","lastModified":1798495291262,"size":29513});
+registerFile("../data/projects.parquet", {"name":"../data/projects.parquet","path":"../_file/data/projects.237cb946.parquet","lastModified":1798495290517,"size":2592175});
+registerFile("../data/sector_cy.parquet", {"name":"../data/sector_cy.parquet","path":"../_file/data/sector_cy.e0008293.parquet","lastModified":1798495290577,"size":1031512});
+registerFile("../data/sectors.json", {"name":"../data/sectors.json","mimeType":"application/json","path":"../_file/data/sectors.182f8fe2.json","lastModified":1798495289132,"size":1795});
+registerFile("../data/thesis_baseline.json", {"name":"../data/thesis_baseline.json","mimeType":"application/json","path":"../_file/data/thesis_baseline.282b7fb1.json","lastModified":1798495288992,"size":5160});
+registerFile("../data/unallocated.parquet", {"name":"../data/unallocated.parquet","path":"../_file/data/unallocated.a8101180.parquet","lastModified":1798495290542,"size":17832});
+registerFile("../data/world/countries-110m.json", {"name":"../data/world/countries-110m.json","mimeType":"application/json","path":"../_file/data/world/countries-110m.2516c915.json","lastModified":1798495288984,"size":107761});
+registerFile("../data/world/countries-50m.json", {"name":"../data/world/countries-50m.json","mimeType":"application/json","path":"../_file/data/world/countries-50m.04342cdc.json","lastModified":1798495288981,"size":756420});
+
+define({id: "47cde38b", outputs: ["CREDIT","load","getBanks","bankFilter","bankNote","money","count","pct","andList","bankInput","yearRangeInput","yearsBetween","controlRow","param","sync","grapher","dataTable","lineChart","rankBars"], body: async () => {
+const [{CREDIT}, {load, getBanks, bankFilter, bankNote}, {money, count, pct, andList}, {bankInput, yearRangeInput, yearsBetween, controlRow, param, sync}, {grapher, dataTable}, {lineChart, rankBars}] = await Promise.all([import("../_import/components/site.6e33f6a8.js"), import("../_import/components/data.021bc1cf.js"), import("../_import/components/format.5cb2580b.js"), import("../_import/components/controls.b0ed5baf.js"), import("../_import/components/grapher.c8e10c15.js"), import("../_import/components/charts.552ad8b2.js")]);
+
+return {CREDIT,load,getBanks,bankFilter,bankNote,money,count,pct,andList,bankInput,yearRangeInput,yearsBetween,controlRow,param,sync,grapher,dataTable,lineChart,rankBars};
+}});
+
+define({id: "61d3035d", inputs: ["getBanks","load","pct","count","money"], outputs: ["banks","stats","totalsOnly","fix3","INDICATORS","byKey"], body: async (getBanks,load,pct,count,money) => {
+const [banks, stats] = await Promise.all([getBanks(), load("bank_stats")]);
+// Banks whose annual reports give no country split: no country-based lending indicators.
+const totalsOnly = banks.filter((b) => b.coverage_start_year == null && b.totals_start_year != null).map((b) => b.bank);
+const fix3 = (v) => v.toFixed(3);
+const INDICATORS = [
+  {key: "gini", group: "Ownership", label: "Gini of vote shares", unit: "0 = equal votes, 1 = all votes with one shareholder", format: fix3, domain: [0, 1], tick: (v) => v.toFixed(1)},
+  {key: "gini_adj", group: "Ownership", label: "Adjusted Gini of vote shares", unit: "Gini × n/(n−1), comparable across banks with few shareholders", format: fix3, domain: [0, 1], tick: (v) => v.toFixed(1)},
+  {key: "top_share_pct", group: "Ownership", label: "Largest shareholder’s vote share", unit: "% of votes", format: (v) => pct(v, 1), domain: [0, 100]},
+  {key: "borrower_vote_pct", group: "Ownership", label: "Votes held by borrowing members", unit: "% of votes held by members the bank can lend to", format: (v) => pct(v, 1), domain: [0, 100]},
+  {key: "g7_vote_pct", group: "Ownership", label: "G7 vote share", unit: "% of votes held by Canada, France, Germany, Italy, Japan, the UK and the US", format: (v) => pct(v, 1), domain: [0, 100]},
+  {key: "advanced_vote_pct", group: "Ownership", label: "Advanced economies’ vote share", unit: "% of votes, IMF country groups", format: (v) => pct(v, 1), domain: [0, 100]},
+  {key: "emde_vote_pct", group: "Ownership", label: "Emerging and developing economies’ vote share", unit: "% of votes, IMF country groups", format: (v) => pct(v, 1), domain: [0, 100]},
+  {key: "n_shareholders", group: "Ownership", label: "Number of shareholders", unit: "voting units with a positive share", format: (v) => count(v)},
+  {key: "unga_coalition_ip", group: "Geopolitics", label: "UNGA ideal point of the shareholders", unit: "vote-weighted mean of the shareholders’ UN General Assembly ideal points (higher = closer to the US)", format: (v) => v.toFixed(2)},
+  {key: "unga_hegemon_ip", group: "Geopolitics", label: "UNGA ideal point of the largest shareholder", unit: "UN General Assembly ideal point of the bank’s largest shareholder", format: (v) => v.toFixed(2)},
+  {key: "usd_2025", group: "Lending", label: "Lending to eligible countries", unit: "constant 2025 US$", format: (v) => money(v, "usd_2025"), tick: (v) => money(v, "usd_2025", {digits: 0})},
+  {key: "concessional_pct", group: "Lending", label: "Concessional share of lending", unit: "% of lending on concessional terms", format: (v) => pct(v, 1), domain: [0, 100]},
+  {key: "n_eligible", group: "Lending", label: "Eligible countries", unit: "countries passing all five eligibility tests", format: (v) => count(v)},
+  {key: "n_recipients", group: "Lending", label: "Countries lent to", unit: "countries with any lending that year (an operation, or a total from an annual report)", format: (v) => count(v)},
+  {key: "lending_incidence_pct", group: "Lending", label: "Lending incidence", unit: "% of eligible countries with any lending that year", format: (v) => pct(v, 0), domain: [0, 100]}
+];
+const byKey = new Map(INDICATORS.map((d) => [d.key, d]));
+return {banks,stats,totalsOnly,fix3,INDICATORS,byKey};
+}});
+
+define({id: "cb96d94e", inputs: ["sync","Inputs","INDICATORS","byKey","param","bankInput","banks","yearRangeInput","display","controlRow"], outputs: ["indicatorEl","setEl","rangeEl"], body: (sync,Inputs,INDICATORS,byKey,param,bankInput,banks,yearRangeInput,display,controlRow) => {
+const indicatorEl = sync(Inputs.select(INDICATORS.map((d) => d.key), {label: "Indicator", value: byKey.has(param("indicator")) ? param("indicator") : "gini", format: (k) => `${byKey.get(k).group}: ${byKey.get(k).label}`}), "indicator", (v) => (v === "gini" ? null : v));
+// Bank statistics are kept per bank, the EIB as a whole: one EIB switch.
+const setEl = bankInput(banks, {eibArms: false});
+const rangeEl = yearRangeInput();
+display(controlRow(indicatorEl, rangeEl, setEl));
+return {indicatorEl,setEl,rangeEl};
+}});
+
+define({id: "66ca8132", inputs: ["Generators","indicatorEl","setEl","rangeEl"], outputs: ["indicatorKey","set","range"], body: (Generators,indicatorEl,setEl,rangeEl) => {
+const indicatorKey = Generators.input(indicatorEl);
+const set = Generators.input(setEl);
+const range = Generators.input(rangeEl);
+return {indicatorKey,set,range};
+}});
+
+define({id: "34f81bdf", inputs: ["bankFilter","banks","set","bankNote"], outputs: ["banksOn","bankList","keep","shownNote"], body: (bankFilter,banks,set,bankNote) => {
+const banksOn = bankFilter(banks, set);
+const bankList = banksOn.perBank.map((s) => ({key: s.bank, label: s.label, color: s.color}));
+const keep = banksOn.banks;
+const shownNote = bankNote(banks, set, {eibArms: false});
+return {banksOn,bankList,keep,shownNote};
+}});
+
+define({id: "2dd9cbf3", inputs: ["byKey","indicatorKey","yearsBetween","range","stats","keep","bankList","d3"], outputs: ["ind","years","points","lineRows","used","missing","lastYear","latest","tableRows"], body: (byKey,indicatorKey,yearsBetween,range,stats,keep,bankList,d3) => {
+const ind = byKey.get(indicatorKey);
+const years = yearsBetween(range).filter((y) => y <= 2025);
+const points = stats.filter((s) => keep.has(s.bank) && years.includes(s.year) && s[ind.key] != null && Number.isFinite(s[ind.key]));
+const lineRows = points.map((s) => ({x: s.year, key: s.bank, value: s[ind.key]}));
+const used = bankList.filter((b) => lineRows.some((d) => d.key === b.key));
+const missing = bankList.filter((b) => keep.has(b.key) && !used.includes(b));
+const lastYear = d3.max(points, (s) => s.year);
+const latest = d3.rollups(points, (v) => d3.greatest(v, (s) => s.year), (s) => s.bank).map(([bank, s]) => ({label: s.year === lastYear ? bank : `${bank} (${s.year})`, value: s[ind.key], color: bankList.find((b) => b.key === bank)?.color})).sort((a, b) => b.value - a.value);
+const tableRows = points.map((s) => ({bank: s.bank, year: s.year, value: s[ind.key], basis: s.basis, flagged: s.data_error_year}));
+return {ind,years,points,lineRows,used,missing,lastYear,latest,tableRows};
+}});
+
+define({id: "5994cbe3", inputs: ["display","grapher","ind","years","tableRows","resize","used","lineChart","lineRows","html","rankBars","latest","dataTable","CREDIT","shownNote","missing","andList","totalsOnly"], body: (display,grapher,ind,years,tableRows,resize,used,lineChart,lineRows,html,rankBars,latest,dataTable,CREDIT,shownNote,missing,andList,totalsOnly) => {
+display(grapher({
+  title: `${ind.label}, ${years[0]}–${years.at(-1)}`,
+  subtitle: `${ind.unit[0].toUpperCase()}${ind.unit.slice(1)}.`,
+  filename: `bank-stats-${ind.key}`,
+  rows: tableRows,
+  tabs: [
+    {id: "chart", label: "Chart", render: () => resize((width) => used.length ? lineChart(lineRows, {series: used, width, yFormat: ind.tick ?? ind.format, yDomain: ind.domain}) : html`<p class="note-inline">No bank has this indicator in these years.</p>`)},
+    {id: "rank", label: "Latest year", render: () => resize((width) => rankBars(latest, {width, format: ind.format, max: ind.domain?.[1]}))},
+    {id: "table", label: "Table", render: () => dataTable(tableRows.sort((a, b) => a.bank.localeCompare(b.bank) || a.year - b.year), [
+      {key: "bank", label: "Bank"},
+      {key: "year", label: "Year"},
+      {key: "value", label: ind.label, num: true, format: ind.format},
+      {key: "basis", label: "Share basis"},
+      {key: "flagged", label: "Known data issue", format: (v) => (v ? "yes" : "")}
+    ])}
+  ],
+  source: ind.group === "Geopolitics"
+    ? html`${CREDIT.by}, weighting Erik Voeten’s <a href="https://doi.org/10.7910/DVN/LEJUQZ">United Nations General Assembly Ideal Points</a> (Harvard Dataverse) by shareholdings from the banks’ annual reports.`
+    : ind.group === "Ownership" ? `${CREDIT.shares}.` : `${CREDIT.both}.`,
+  notes: [
+    shownNote || null,
+    missing.length ? `No data for this indicator: ${andList(missing.map((b) => b.label))}.` : null,
+    ind.group === "Ownership" ? "Vote shares are voting power where published. CAF and the EIB publish no vote shares, so their capital shares are used; AIIB years without published votes use votes computed from its Articles (Art. 28). The EBRD’s two institutional shareholders, the EU and the EIB, are left out." : null,
+    ind.key === "borrower_vote_pct" ? "A member counts as a borrower when it is inside the bank’s mandate area and its lending window is open, whether or not it borrowed that year, as in the thesis’s Table 4. Members whose status is unknown count as non-borrowers." : null,
+    ind.group === "Lending" ? `Lending figures cover the years of each bank’s figures by country, and count totals from annual reports as well as operations; eligible countries are counted in every year the bank existed. “Lending to eligible countries” includes lending the rules do not explain (revealed eligibility).${totalsOnly.length ? ` ${andList(totalsOnly)} publish only bank-wide totals, not lending by country, so their lending figures are blank.` : ""}` : null
+  ]
+}));
+}});
+
+define({id: "a9f57a01", inputs: ["d3","stats","keep","display","grapher","dataTable","fix3","count","pct","resize","rankBars","CREDIT","shownNote"], outputs: ["summary"], body: (d3,stats,keep,display,grapher,dataTable,fix3,count,pct,resize,rankBars,CREDIT,shownNote) => {
+const summary = d3.rollups(stats.filter((s) => keep.has(s.bank) && s.year <= 2025 && s.gini != null), (v) => {
+  const sorted = v.sort((a, b) => a.year - b.year);
+  const first = sorted[0];
+  const last = sorted.at(-1);
+  const recip = v.filter((s) => s.borrower_vote_pct != null && !s.data_error_year);
+  return {
+    typology: first.typology,
+    source: first.typology_source,
+    mean: d3.mean(v, (s) => s.gini),
+    adj: d3.mean(v, (s) => s.gini_adj),
+    first: `${first.gini.toFixed(3)} (${first.year})`,
+    last: `${last.gini.toFixed(3)} (${last.year})`,
+    n: last.n_shareholders,
+    recipient: recip.length ? d3.mean(recip, (s) => s.borrower_vote_pct) : null
+  };
+}, (s) => s.bank).map(([bank, s]) => ({bank, ...s})).sort((a, b) => a.mean - b.mean);
+display(grapher({
+  title: "Concentration of vote power by bank, 2002–2025",
+  subtitle: "Mean Gini of vote shares over the years with data, as in the thesis’s Table 4.",
+  filename: "vote-concentration-by-bank",
+  rows: summary,
+  tabs: [
+    {id: "table", label: "Table", render: () => dataTable(summary, [
+      {key: "bank", label: "Bank"},
+      {key: "typology", label: "Typology", format: (v, row) => (v ? `${v}${row.source === "assigned in the thesis" ? " (assigned)" : ""}` : "not classified")},
+      {key: "mean", label: "Mean Gini", num: true, format: fix3},
+      {key: "adj", label: "Adjusted Gini", num: true, format: fix3},
+      {key: "first", label: "First year"},
+      {key: "last", label: "Last year"},
+      {key: "n", label: "Shareholders", num: true, format: count},
+      {key: "recipient", label: "Borrower votes (%)", num: true, format: (v) => pct(v, 1)}
+    ])},
+    {id: "chart", label: "Chart", render: () => resize((width) => rankBars(summary.map((s) => ({label: `${s.bank} · ${s.typology ?? "not classified"}`, value: s.mean, color: s.typology === "creditor-led" ? "#12355b" : s.typology === "core borrower-led" ? "#e3a31c" : s.typology ? "#578145" : "#9aa5b1"})), {width, format: fix3, max: 1}))}
+  ],
+  source: `${CREDIT.shares}; typology: Rebecca Ray, “Who Controls Multilateral Development Finance?”, Global Governance 27, no. 1 (2021): 118–143.`,
+  notes: [
+    shownNote || null,
+    "Ray does not classify the NDB or BADEA; the thesis assigns the NDB to mutual aid-oriented (high borrower representation and equal founding vote shares) and BADEA to creditor-led (none of its borrowers are shareholders). The CEB is not part of the thesis and is left unclassified.",
+    "Borrower votes: mean share of votes held by members the bank can lend to, leaving out five bank-years with known data errors. Small differences from the printed table come from data updated since the thesis."
+  ]
+}));
+return {summary};
+}});
+
+</script>
+</head>
+<body>
+<input id="observablehq-sidebar-toggle" type="checkbox" title="Toggle sidebar">
+<label id="observablehq-sidebar-backdrop" for="observablehq-sidebar-toggle"></label>
+<nav id="observablehq-sidebar">
+  <ol role="none">
+    <label id="observablehq-sidebar-close" for="observablehq-sidebar-toggle"></label>
+    <li class="observablehq-link" role="none"><a href="../">The State of MDB Financing in the 21st Century</a></li>
+  </ol>
+  <div id="observablehq-search"><input type="search" placeholder="Search"></div>
+  <div id="observablehq-search-results"></div>
+  <script>{const o=document.querySelector("#observablehq-search");o.setAttribute("data-shortcut",`${/Mac|iPhone/.test(navigator.platform)?"\u2318":"Alt-"}K`);const t=o.querySelector("input"),r=()=>import("../_observablehq/search.91e5c3b3.js");t.addEventListener("focus",r,{once:!0}),t.addEventListener("keydown",r,{once:!0});const c=document.querySelector("#observablehq-sidebar-toggle");addEventListener("keydown",e=>{(e.code==="KeyK"&&e.metaKey&&!e.altKey&&!e.ctrlKey||e.key==="/"&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&e.target===document.body)&&(c.checked?t.focus():(c.click(),t.focus(),c.click()),t.select(),e.preventDefault())});}</script>
+  <details open class="observablehq-section-active">
+    <summary>Explorer</summary>
+    <ol>
+    <li class="observablehq-link"><a href="./">Overview</a></li>
+    <li class="observablehq-link"><a href="./globe">Globe</a></li>
+    <li class="observablehq-link"><a href="./country">Country profile</a></li>
+    <li class="observablehq-link"><a href="./finance">Sources of finance</a></li>
+    <li class="observablehq-link"><a href="./eligibility">Eligibility &amp; membership</a></li>
+    <li class="observablehq-link"><a href="./sectors">Sectors</a></li>
+    <li class="observablehq-link"><a href="./currencies">Currencies</a></li>
+    <li class="observablehq-link"><a href="./eib">EIB and EIB Global</a></li>
+    <li class="observablehq-link"><a href="./shareholders">Shareholders &amp; influence</a></li>
+    <li class="observablehq-link observablehq-link-active"><a href="./statistics">Bank statistics</a></li>
+    </ol>
+  </details>
+  <details open>
+    <summary>Data</summary>
+    <ol>
+    <li class="observablehq-link"><a href="../data/downloads">Downloads</a></li>
+    <li class="observablehq-link"><a href="../data/methodology">Methodology</a></li>
+    <li class="observablehq-link"><a href="../data/sources">Sources &amp; licences</a></li>
+    </ol>
+  </details>
+  <details>
+    <summary>About</summary>
+    <ol>
+    <li class="observablehq-link"><a href="../about/privacy">Privacy notice</a></li>
+    <li class="observablehq-link"><a href="../about/legal">Legal notice</a></li>
+    <li class="observablehq-link"><a href="../about/accessibility">Accessibility</a></li>
+    </ol>
+  </details>
+</nav>
+<script>{const e=document.querySelector("#observablehq-sidebar"),o=document.querySelector("#observablehq-sidebar-toggle"),r=sessionStorage.getItem("observablehq-sidebar");r?o.checked=r==="true":o.indeterminate=!0;for(const t of document.querySelectorAll("#observablehq-sidebar summary")){const s=t.parentElement;switch(sessionStorage.getItem(`observablehq-sidebar:${t.textContent}`)){case"true":s.open=!0;break;case"false":s.classList.contains("observablehq-section-active")||(s.open=!1);break}}addEventListener("beforeunload",()=>sessionStorage.setItem("observablehq-sidebar-scrolly",`${e.scrollTop}`));const a=sessionStorage.getItem("observablehq-sidebar-scrolly");a!=null&&(e.style.cssText="overflow: hidden;",e.scrollTop=+a,e.style.cssText="");}</script>
+<div id="observablehq-center">
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:47cde38b:--></div>
+<h1 id="bank-statistics" tabindex="-1"><a class="observablehq-header-anchor" href="#bank-statistics">Bank statistics</a></h1>
+<p class="prose">How concentrated each bank’s ownership is, who holds the votes, and how widely it lends, year by year. Pick an indicator; banks without data for it are left out of the chart.</p>
+<div class="observablehq observablehq--block"><!--:61d3035d:--></div>
+<div class="observablehq observablehq--block"><!--:cb96d94e:--></div>
+<div class="observablehq observablehq--block"><!--:66ca8132:--></div>
+<div class="observablehq observablehq--block"><!--:34f81bdf:--></div>
+<div class="observablehq observablehq--block"><!--:2dd9cbf3:--></div>
+<div class="observablehq observablehq--block"><!--:5994cbe3:--></div>
+<h2 id="governance-typology-and-vote-concentration" tabindex="-1"><a class="observablehq-header-anchor" href="#governance-typology-and-vote-concentration">Governance typology and vote concentration</a></h2>
+<p class="prose">The thesis groups the banks by Rebecca Ray’s (2021) governance typology: <strong>creditor-led</strong> banks, where votes are concentrated and borrowers have little say; <strong>core borrower-led</strong> banks, with concentrated votes but more borrowers on the board; and <strong>mutual aid-oriented</strong> banks, with more equal votes and borrower-centred governance. This table recomputes the thesis’s Table 4 from the current data.</p>
+<div class="observablehq observablehq--block"><!--:a9f57a01:--></div>
+</main>
+<footer id="observablehq-footer">
+<div><div class="site-footer">
+  <span>The State of MDB Financing in the 21st Century is a project by Luuk Hakvoort, author of the thesis “The Grand Bazaar of Development Finance”. <a href="../#contact">Support my research</a> or write to <a href="mailto:luuk.hakvoort@hetnet.nl?subject=MDB%20Explorer" target="_blank" rel="noopener noreferrer">luuk.hakvoort@hetnet.nl</a>.</span>
+  <span>Licence: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> for my own work; the banks’ records keep their publishers’ terms (<a href="../data/sources">sources &amp; licences</a>).</span>
+  <span><a href="../about/privacy">Privacy</a> · <a href="../about/legal">Legal notice</a> · <a href="../about/accessibility">Accessibility</a> · <a href="https://github.com/LuukHakvoort/mdb-explorer" target="_blank" rel="noopener noreferrer">Source code</a></span>
+  <span>Covers 26 of the 28 multilateral development banks that Ray (2021) counts, plus BADEA, and four other multilateral lenders (<a href="../data/methodology#coverage-by-bank">coverage by bank</a>).</span>
+  <span>No cookies, no tracking, no third-party requests.</span>
+</div></div>
+</footer>
+</div>
+</body>
+</html>

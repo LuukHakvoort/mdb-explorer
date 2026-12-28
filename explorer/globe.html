@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Globe | The State of MDB Financing in the 21st Century</title>
+
+<link rel="preload" as="style" href="../_import/style.51f6946c.css">
+<link rel="preload" as="style" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="stylesheet" type="text/css" href="../_import/style.51f6946c.css">
+<link rel="stylesheet" type="text/css" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="modulepreload" href="../_observablehq/client.72605b69.js">
+<link rel="modulepreload" href="../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../_observablehq/stdlib.8ab8c2e4.js">
+<link rel="modulepreload" href="../_import/components/site.6e33f6a8.js">
+<link rel="modulepreload" href="../_import/components/data.021bc1cf.js">
+<link rel="modulepreload" href="../_import/components/format.5cb2580b.js">
+<link rel="modulepreload" href="../_import/components/controls.b0ed5baf.js">
+<link rel="modulepreload" href="../_import/components/charts.552ad8b2.js">
+<link rel="modulepreload" href="../_import/components/globe.338b54d1.js">
+<link rel="modulepreload" href="../_import/components/grapher.c8e10c15.js">
+<link rel="modulepreload" href="../_import/components/sectors.52b5eba3.js">
+<link rel="modulepreload" href="../_npm/d3@7.9.2/172963d6.js">
+<link rel="modulepreload" href="../_npm/htl@1.0.0/11521f02.js">
+<link rel="modulepreload" href="../_observablehq/stdlib/inputs.a358a3bb.js">
+<link rel="modulepreload" href="../_node/hyparquet@1.35.3/index.c684c029.js">
+<link rel="modulepreload" href="../_import/components/worldmap.f82dbe57.js">
+<link rel="modulepreload" href="../_npm/@observablehq/plot@0.6.19/2e9f152c.js">
+<link rel="modulepreload" href="../_import/components/cite.cafd6c10.js">
+<link rel="modulepreload" href="../_node/topojson-client@3.1.0/index.a55369bb.js">
+<link rel="modulepreload" href="../_npm/apache-arrow@21.2.0/63b06f0b.js">
+<link rel="modulepreload" href="../_npm/parquet-wasm@0.9.0/bd2cf640.js">
+<link rel="modulepreload" href="../_npm/isoformat@0.2.1/604cb63b.js">
+<link rel="modulepreload" href="../_npm/d3-array@3.2.5/52d144d7.js">
+<link rel="modulepreload" href="../_npm/d3-axis@3.0.1/c0e5fbdf.js">
+<link rel="modulepreload" href="../_npm/d3-brush@3.0.1/321ca391.js">
+<link rel="modulepreload" href="../_npm/d3-chord@3.0.2/468a53d3.js">
+<link rel="modulepreload" href="../_npm/d3-color@3.1.1/91613843.js">
+<link rel="modulepreload" href="../_npm/d3-contour@4.0.3/8e79d948.js">
+<link rel="modulepreload" href="../_npm/d3-delaunay@6.0.6/d6c84ddb.js">
+<link rel="modulepreload" href="../_npm/d3-dispatch@3.0.2/a70bd0ef.js">
+<link rel="modulepreload" href="../_npm/d3-drag@3.0.1/47229f37.js">
+<link rel="modulepreload" href="../_npm/d3-dsv@3.0.2/4a4147a2.js">
+<link rel="modulepreload" href="../_npm/d3-ease@3.0.2/ca4f77fd.js">
+<link rel="modulepreload" href="../_npm/d3-fetch@3.0.2/eef84249.js">
+<link rel="modulepreload" href="../_npm/d3-force@3.0.1/c1b23a7b.js">
+<link rel="modulepreload" href="../_npm/d3-format@3.1.3/b1442952.js">
+<link rel="modulepreload" href="../_npm/d3-geo@3.1.2/e07dc79e.js">
+<link rel="modulepreload" href="../_npm/d3-hierarchy@3.1.3/d3b0a1aa.js">
+<link rel="modulepreload" href="../_npm/d3-interpolate@3.0.2/6de199be.js">
+<link rel="modulepreload" href="../_npm/d3-path@3.1.1/9eb769d3.js">
+<link rel="modulepreload" href="../_npm/d3-polygon@3.0.2/93595b54.js">
+<link rel="modulepreload" href="../_npm/d3-quadtree@3.0.2/80bafd54.js">
+<link rel="modulepreload" href="../_npm/d3-random@3.0.2/8bf3f736.js">
+<link rel="modulepreload" href="../_npm/d3-scale@4.0.3/d15d690b.js">
+<link rel="modulepreload" href="../_npm/d3-scale-chromatic@3.1.1/287966da.js">
+<link rel="modulepreload" href="../_npm/d3-selection@3.0.1/c4158eb5.js">
+<link rel="modulepreload" href="../_npm/d3-shape@3.2.1/a41eab18.js">
+<link rel="modulepreload" href="../_npm/d3-time@3.1.1/acaa76bc.js">
+<link rel="modulepreload" href="../_npm/d3-time-format@4.1.1/d561e9cd.js">
+<link rel="modulepreload" href="../_npm/d3-timer@3.0.2/ea7e7cf7.js">
+<link rel="modulepreload" href="../_npm/d3-transition@3.0.2/f861168f.js">
+<link rel="modulepreload" href="../_npm/d3-zoom@3.0.1/c1f09323.js">
+<link rel="modulepreload" href="../_npm/tslib@2.9.1/2dc082bf.js">
+<link rel="modulepreload" href="../_npm/flatbuffers@25.9.23/c8db6147.js">
+<meta name="description" content="The State of MDB Financing in the 21st Century: lending by 25 multilateral development banks and four other multilateral lenders, 2002-2026. An open data explorer accompanying the thesis The Grand Bazaar of Development Finance.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%252312355b'/%3E%3Cpath%20d='M7%2023V9h3l6%208%206-8h3v14h-3v-9l-6%208-6-8v9z'%20fill='%2523fff'/%3E%3C/svg%3E">
+<script type="module">
+
+import {define} from "../_observablehq/client.72605b69.js";
+import {registerFile} from "../_observablehq/stdlib.8ab8c2e4.js";
+
+registerFile("../data/bank_stats.parquet", {"name":"../data/bank_stats.parquet","path":"../_file/data/bank_stats.3b5f7871.parquet","lastModified":1798495290559,"size":37861});
+registerFile("../data/banks.json", {"name":"../data/banks.json","mimeType":"application/json","path":"../_file/data/banks.20c75cce.json","lastModified":1798495289132,"size":36854});
+registerFile("../data/cabei_private.parquet", {"name":"../data/cabei_private.parquet","path":"../_file/data/cabei_private.5902fb42.parquet","lastModified":1798495290560,"size":3905});
+registerFile("../data/countries.json", {"name":"../data/countries.json","mimeType":"application/json","path":"../_file/data/countries.3bfc4be7.json","lastModified":1798495290993,"size":34565});
+registerFile("../data/currency_year.parquet", {"name":"../data/currency_year.parquet","path":"../_file/data/currency_year.a14a3bbb.parquet","lastModified":1798495290579,"size":27182});
+registerFile("../data/dyad.parquet", {"name":"../data/dyad.parquet","path":"../_file/data/dyad.3007a090.parquet","lastModified":1798495290539,"size":477460});
+registerFile("../data/influence.parquet", {"name":"../data/influence.parquet","path":"../_file/data/influence.365cc449.parquet","lastModified":1798495290557,"size":801946});
+registerFile("../data/membership.parquet", {"name":"../data/membership.parquet","path":"../_file/data/membership.0bc231dd.parquet","lastModified":1798495290552,"size":448739});
+registerFile("../data/meta.json", {"name":"../data/meta.json","mimeType":"application/json","path":"../_file/data/meta.8e6c75d5.json","lastModified":1798495291262,"size":29513});
+registerFile("../data/projects.parquet", {"name":"../data/projects.parquet","path":"../_file/data/projects.237cb946.parquet","lastModified":1798495290517,"size":2592175});
+registerFile("../data/sector_cy.parquet", {"name":"../data/sector_cy.parquet","path":"../_file/data/sector_cy.e0008293.parquet","lastModified":1798495290577,"size":1031512});
+registerFile("../data/sectors.json", {"name":"../data/sectors.json","mimeType":"application/json","path":"../_file/data/sectors.182f8fe2.json","lastModified":1798495289132,"size":1795});
+registerFile("../data/thesis_baseline.json", {"name":"../data/thesis_baseline.json","mimeType":"application/json","path":"../_file/data/thesis_baseline.282b7fb1.json","lastModified":1798495288992,"size":5160});
+registerFile("../data/unallocated.parquet", {"name":"../data/unallocated.parquet","path":"../_file/data/unallocated.a8101180.parquet","lastModified":1798495290542,"size":17832});
+registerFile("../data/world/countries-110m.json", {"name":"../data/world/countries-110m.json","mimeType":"application/json","path":"../_file/data/world/countries-110m.2516c915.json","lastModified":1798495288984,"size":107761});
+registerFile("../data/world/countries-50m.json", {"name":"../data/world/countries-50m.json","mimeType":"application/json","path":"../_file/data/world/countries-50m.04342cdc.json","lastModified":1798495288981,"size":756420});
+
+define({id: "a477c20d", outputs: ["CREDIT","load","getBanks","getCountries","getSectors","getWorld","getWorldLow","bankFilter","bankNote","lending","splitActive","inSplit","splitNote","BASES","money","count","share","PARTIAL_YEAR_NOTE","basisInput","bankInput","splitEibInput","yearInput","countryInput","lendingInput","controlRow","FIRST_YEAR","LAST_YEAR","WORLD","thresholds","thresholdLegend","miniBars","globe","grapher","dataTable","sectorSeries"], body: async () => {
+const [{CREDIT}, {load, getBanks, getCountries, getSectors, getWorld, getWorldLow, bankFilter, bankNote, lending, splitActive, inSplit, splitNote}, {BASES, money, count, share, PARTIAL_YEAR_NOTE}, {basisInput, bankInput, splitEibInput, yearInput, countryInput, lendingInput, controlRow, FIRST_YEAR, LAST_YEAR, WORLD}, {thresholds, thresholdLegend, miniBars}, {globe}, {grapher, dataTable}, {sectorSeries}] = await Promise.all([import("../_import/components/site.6e33f6a8.js"), import("../_import/components/data.021bc1cf.js"), import("../_import/components/format.5cb2580b.js"), import("../_import/components/controls.b0ed5baf.js"), import("../_import/components/charts.552ad8b2.js"), import("../_import/components/globe.338b54d1.js"), import("../_import/components/grapher.c8e10c15.js"), import("../_import/components/sectors.52b5eba3.js")]);
+
+return {CREDIT,load,getBanks,getCountries,getSectors,getWorld,getWorldLow,bankFilter,bankNote,lending,splitActive,inSplit,splitNote,BASES,money,count,share,PARTIAL_YEAR_NOTE,basisInput,bankInput,splitEibInput,yearInput,countryInput,lendingInput,controlRow,FIRST_YEAR,LAST_YEAR,WORLD,thresholds,thresholdLegend,miniBars,globe,grapher,dataTable,sectorSeries};
+}});
+
+define({id: "5ece096d", inputs: ["getBanks","getCountries","getSectors","getWorld","getWorldLow","load","sectorSeries"], outputs: ["banks","countries","sectors","world","worldLow","dyad","unallocated","sectorCy","names","sectorList","NO_DATA","ZERO"], body: async (getBanks,getCountries,getSectors,getWorld,getWorldLow,load,sectorSeries) => {
+const [banks, countries, sectors, world, worldLow, dyad, unallocated, sectorCy] = await Promise.all([
+  getBanks(), getCountries(), getSectors(), getWorld(), getWorldLow(), load("dyad"), load("unallocated"), load("sector_cy")
+]);
+const names = new Map(countries.map((c) => [c.iso3, c.name]));
+const sectorList = sectorSeries(sectors);
+// Fixed fills. They live here, not in the cell that recolours for each year:
+// the globe cell uses NO_DATA, and depending on that cell would rebuild the
+// globe (and reset its view) at every year, price or bank-set change.
+const NO_DATA = "#e9ecef";
+const ZERO = "#cfd6dd";
+return {banks,countries,sectors,world,worldLow,dyad,unallocated,sectorCy,names,sectorList,NO_DATA,ZERO};
+}});
+
+define({id: "aa1dd778", inputs: ["yearInput","html","basisInput","bankInput","banks","splitEibInput","countryInput","countries","lendingInput","display","controlRow"], outputs: ["yearEl","play","basisEl","setEl","eibEl","countryEl","splitEl"], body: (yearInput,html,basisInput,bankInput,banks,splitEibInput,countryInput,countries,lendingInput,display,controlRow) => {
+const yearEl = yearInput({value: 2025});
+const play = html`<button type="button" class="button button-plain" aria-pressed="false" style="padding:.45rem .8rem">▶ Play</button>`;
+const basisEl = basisInput();
+const setEl = bankInput(banks);
+const eibEl = splitEibInput();
+const countryEl = countryInput(countries, {label: "Country", allowWorld: true, value: ""});
+const splitEl = lendingInput();
+display(controlRow(yearEl, play, basisEl, splitEl, eibEl, countryEl, setEl));
+return {yearEl,play,basisEl,setEl,eibEl,countryEl,splitEl};
+}});
+
+define({id: "476c0384", inputs: ["play","yearEl","Event","LAST_YEAR","FIRST_YEAR","invalidation"], outputs: ["timer","stop","step"], body: (play,yearEl,Event,LAST_YEAR,FIRST_YEAR,invalidation) => {
+// Play steps through the years; pressing again pauses.
+let timer = null;
+function stop() {
+  clearInterval(timer);
+  timer = null;
+  play.textContent = "▶ Play";
+  play.setAttribute("aria-pressed", "false");
+}
+function step(to) {
+  yearEl.value = to;
+  yearEl.dispatchEvent(new Event("input", {bubbles: true}));
+}
+play.onclick = () => {
+  if (timer) return stop();
+  play.textContent = "❚❚ Pause";
+  play.setAttribute("aria-pressed", "true");
+  if (yearEl.value >= LAST_YEAR) step(FIRST_YEAR);
+  timer = setInterval(() => (yearEl.value >= LAST_YEAR ? stop() : step(yearEl.value + 1)), 1200);
+};
+invalidation.then(stop);
+return {timer,stop,step};
+}});
+
+define({id: "e0503bc9", inputs: ["Generators","yearEl","basisEl","setEl","eibEl","countryEl","splitEl"], outputs: ["year","basisChoice","set","splitEib","country","split"], body: (Generators,yearEl,basisEl,setEl,eibEl,countryEl,splitEl) => {
+const year = Generators.input(yearEl);
+const basisChoice = Generators.input(basisEl);
+const set = Generators.input(setEl);
+const splitEib = Generators.input(eibEl);
+const country = Generators.input(countryEl);
+const split = Generators.input(splitEl);
+return {year,basisChoice,set,splitEib,country,split};
+}});
+
+define({id: "f408fe4e", inputs: ["year","BASES","basisChoice","bankFilter","banks","set","splitEib","lending","dyad","unallocated","sectorCy","split","d3","thresholds","NO_DATA","ZERO","names","money"], outputs: ["basis","banksOn","lent","byCountryYear","positive","cuts","colors","scale","fillFor","describe"], body: (year,BASES,basisChoice,bankFilter,banks,set,splitEib,lending,dyad,unallocated,sectorCy,split,d3,thresholds,NO_DATA,ZERO,names,money) => {
+// 2026 has no constant-price or PPP figures yet: the globe falls back to nominal US$.
+const basis = year > BASES[basisChoice].lastYear ? "usd_nominal" : basisChoice;
+const banksOn = bankFilter(banks, set, {splitEib});
+// Lending under the guarantee and recipient filter (the full tables when both are All).
+const lent = lending({dyad, unallocated, cube: sectorCy, split});
+const byCountryYear = d3.rollup(
+  lent.dyad.filter((d) => banksOn.has(d) && d.n_operations != null),
+  (v) => ({value: d3.sum(v, (d) => d[basis] ?? 0), n: d3.sum(v, (d) => d.n_operations ?? 0), eligible: v.filter((d) => d.eligible === 1).length}),
+  (d) => d.iso3,
+  (d) => d.year
+);
+const positive = [];
+for (const years of byCountryYear.values()) for (const s of years.values()) if (s.value > 0) positive.push(s.value);
+const cuts = thresholds(positive);
+const colors = d3.quantize(d3.interpolateRgb("#d6e6f4", "#08306b"), cuts.length + 1);
+const scale = d3.scaleThreshold(cuts, colors);
+function fillFor(iso3) {
+  const s = byCountryYear.get(iso3)?.get(year);
+  if (!s) return NO_DATA;
+  return s.value > 0 ? scale(s.value) : ZERO;
+}
+function describe(iso3, fallback) {
+  const s = byCountryYear.get(iso3)?.get(year);
+  const name = names.get(iso3) ?? fallback ?? iso3;
+  if (!s) return `${name}: not in any bank’s data in ${year}`;
+  return s.value > 0 ? `${name}, ${year}: ${money(s.value, basis)}` : `${name}, ${year}: no lending`;
+}
+return {basis,banksOn,lent,byCountryYear,positive,cuts,colors,scale,fillFor,describe};
+}});
+
+define({id: "223f8e60", inputs: ["width","names","globe","world","worldLow","countries","NO_DATA","WORLD","countryEl","Event","invalidation","html","display"], outputs: ["globeWidth","tooltip","g","panel","legendBox"], body: (width,names,globe,world,worldLow,countries,NO_DATA,WORLD,countryEl,Event,invalidation,html,display) => {
+const globeWidth = Math.max(200, Math.min(720, width >= 960 ? width - 390 : width));
+const tooltip = {fn: (iso3, name) => names.get(iso3) ?? name};
+const g = globe({
+  world,
+  worldLow,
+  countries,
+  width: globeWidth,
+  fill: () => NO_DATA,
+  label: (iso3, name) => tooltip.fn(iso3, name),
+  onSelect: (iso3) => {
+    // null: the selected country was clicked again, back to the world view.
+    const pick = iso3 ? countries.find((c) => c.iso3 === iso3) : WORLD;
+    if (!pick) return;
+    countryEl.value = pick;
+    countryEl.dispatchEvent(new Event("input", {bubbles: true}));
+  }
+});
+invalidation.then(() => g.destroy());
+const panel = html`<div class="side-panel" aria-live="polite" aria-atomic="true"></div>`;
+const legendBox = html`<div></div>`;
+display(html`<div class="globe-layout"><div>${g.node}${legendBox}</div>${panel}</div>`);
+return {globeWidth,tooltip,g,panel,legendBox};
+}});
+
+define({id: "7cc4697e", inputs: ["g","fillFor","tooltip","describe","legendBox","thresholdLegend","cuts","colors","year","BASES","basis","money"], body: (g,fillFor,tooltip,describe,legendBox,thresholdLegend,cuts,colors,year,BASES,basis,money) => {
+// Recolour when the year, prices or banks change.
+g.setFill(fillFor);
+tooltip.fn = describe;
+legendBox.replaceChildren(thresholdLegend(cuts, colors, {label: `${year}, ${BASES[basis].label}`, format: (v) => money(v, basis).replace(/\.0+(?=[a-z])/, "")}));
+}});
+
+define({id: "7fc05d88", inputs: ["g","country"], body: (g,country) => {
+// Turn the globe to the chosen country; "All countries" only clears the outline.
+g.select(country.iso3 || null, {rotate: Boolean(country.iso3)});
+}});
+
+define({id: "a2bf2f8f", inputs: ["banksOn","country","lent","BASES","basis","d3","year","byCountryYear","names","sectorCy","splitActive","split","inSplit","sectorList","countries","bankNote","banks","set","splitNote","html","basisChoice","PARTIAL_YEAR_NOTE","miniBars","money","share","panel","count","FIRST_YEAR"], outputs: ["series","colorOf","iso3","rows","lastPriced","allYears","allOps","yearRows","inYear","opsYear","byLender","lenders","eligibleBanks","recipients","sec","secTotal","secInferred","bySector","sectorRows","regional","info","shownNote","splitText","banksLine","partialNote","lenderBlock","sectorBlock"], body: (banksOn,country,lent,BASES,basis,d3,year,byCountryYear,names,sectorCy,splitActive,split,inSplit,sectorList,countries,bankNote,banks,set,splitNote,html,basisChoice,PARTIAL_YEAR_NOTE,miniBars,money,share,panel,count,FIRST_YEAR) => {
+const series = banksOn.series;
+const colorOf = new Map(series.map((s) => [s.key, s.color]));
+// One country, or every country when "All countries" is chosen.
+const iso3 = country.iso3;
+const rows = lent.dyad.filter((d) => (!iso3 || d.iso3 === iso3) && banksOn.has(d));
+const lastPriced = BASES[basis].lastYear;
+const allYears = d3.sum(rows.filter((d) => d.year <= lastPriced), (d) => d[basis] ?? 0);
+const allOps = d3.sum(rows.filter((d) => d.year <= lastPriced), (d) => d.n_operations ?? 0);
+const yearRows = rows.filter((d) => d.year === year);
+const inYear = d3.sum(yearRows, (d) => d[basis] ?? 0);
+const opsYear = d3.sum(yearRows, (d) => d.n_operations ?? 0);
+const byLender = new Map();
+for (const d of yearRows) for (const [key, value] of banksOn.values(d, basis)) if (value > 0) byLender.set(key, (byLender.get(key) ?? 0) + value);
+const lenders = [...byLender].map(([key, value]) => ({label: key, value, color: colorOf.get(key)})).sort((a, b) => b.value - a.value);
+const eligibleBanks = yearRows.filter((d) => d.eligible === 1).map((d) => d.bank);
+const recipients = [...byCountryYear]
+  .map(([code, years]) => ({label: names.get(code) ?? code, value: years.get(year)?.value ?? 0}))
+  .filter((d) => d.value > 0)
+  .sort((a, b) => b.value - a.value);
+const sec = sectorCy.filter((d) => (!iso3 || d.iso3 === iso3) && d.year === year && banksOn.has(d) && (!splitActive(split) || inSplit(d, split)));
+const secTotal = d3.sum(sec, (d) => d[basis] ?? 0);
+const secInferred = d3.sum(sec, (d) => d[`${basis}_inferred`] ?? 0);
+const bySector = d3.rollup(sec, (v) => d3.sum(v, (d) => d[basis] ?? 0), (d) => d.sector_group);
+const sectorRows = sectorList.filter((s) => bySector.get(s.key) > 0).map((s) => ({label: s.label, value: bySector.get(s.key), color: s.color})).sort((a, b) => b.value - a.value);
+const regional = d3.sum(lent.unallocated.filter((u) => u.year === year && banksOn.has(u)), (u) => banksOn.value(u, basis) ?? 0);
+const info = iso3 ? countries.find((c) => c.iso3 === iso3) : null;
+const shownNote = bankNote(banks, set);
+const splitText = splitNote(sectorCy, split, {has: banksOn.has, years: [year], iso3: iso3 || undefined, basis});
+// Only one of the two panels below is built, so each node is inserted once.
+const banksLine = shownNote || splitText ? html`<p class="note-inline">${[shownNote, splitText].filter(Boolean).join(" ")}</p>` : "";
+const partialNote = year === 2026 ? html`<p class="note-inline">${year > BASES[basisChoice].lastYear ? `Shown in nominal US$: constant-price and PPP series end in ${BASES[basisChoice].lastYear}. ` : ""}${PARTIAL_YEAR_NOTE}</p>` : "";
+const lenderBlock = lenders.length ? miniBars(lenders, {format: (v) => money(v, basis)}) : html`<p class="note-inline">No lending recorded this year.</p>`;
+const sectorBlock = html`<h3>Sectors in ${year}</h3>
+  ${sectorRows.length ? miniBars(sectorRows, {format: (v) => `${money(v, basis)} · ${share(v / secTotal, 0)}`}) : html`<p class="note-inline">No sector data this year.</p>`}
+  ${secInferred > 0 ? html`<p class="note-inline"><span class="badge">inferred</span> ${secInferred / secTotal < 0.01 ? "Under 1%" : share(secInferred / secTotal, 0)} of this amount has a DAC sector inferred from the loan’s own text (the bank gave none).</p>` : ""}
+  <p class="note-inline">Not shown on the globe: ${money(regional, basis)} of regional operations in ${year} that name no single country.</p>`;
+panel.replaceChildren(iso3 ? html`<div>
+  <h2>${country.name}</h2>
+  <p class="note-inline">${[info?.region, info?.income_group].filter(Boolean).join(" · ") || "—"}</p>
+  ${banksLine}
+  <div class="stat"><span>Approved in ${year}</span><b>${money(inYear, basis)}</b></div>
+  <div class="stat"><span>Operations in ${year}</span><b>${count(opsYear)}</b></div>
+  <div class="stat"><span>All years, ${FIRST_YEAR}–${lastPriced}</span><b>${money(allYears, basis)}</b></div>
+  <div class="stat"><span>Operations, all years</span><b>${count(allOps)}</b></div>
+  <div class="stat"><span>Eligible to borrow from</span><b>${eligibleBanks.length} bank${eligibleBanks.length === 1 ? "" : "s"}</b></div>
+  ${partialNote}
+  <h3>Lenders in ${year}</h3>
+  ${lenderBlock}
+  ${sectorBlock}
+  <p class="note-inline">Click ${country.name} again, or choose “All countries” in the list, to see the whole world.</p>
+  <p><a class="button button-plain" href=${`./country?iso3=${iso3}&year=${year}`}>Open the country page →</a></p>
+</div>` : html`<div>
+  <h2>All countries</h2>
+  <p class="note-inline">Click a country on the globe, or pick it from the list, for its own figures; click it again to come back here.</p>
+  ${banksLine}
+  <div class="stat"><span>Approved to countries in ${year}</span><b>${money(inYear, basis)}</b></div>
+  <div class="stat"><span>Operations in ${year}</span><b>${count(opsYear)}</b></div>
+  <div class="stat"><span>Countries borrowing in ${year}</span><b>${count(recipients.length)}</b></div>
+  <div class="stat"><span>All years, ${FIRST_YEAR}–${lastPriced}</span><b>${money(allYears, basis)}</b></div>
+  ${partialNote}
+  <h3>Largest recipients in ${year}</h3>
+  ${recipients.length ? miniBars(recipients.slice(0, 10), {format: (v) => money(v, basis)}) : html`<p class="note-inline">No lending recorded this year.</p>`}
+  <h3>Lenders in ${year}</h3>
+  ${lenderBlock}
+  ${sectorBlock}
+</div>`);
+return {series,colorOf,iso3,rows,lastPriced,allYears,allOps,yearRows,inYear,opsYear,byLender,lenders,eligibleBanks,recipients,sec,secTotal,secInferred,bySector,sectorRows,regional,info,shownNote,splitText,banksLine,partialNote,lenderBlock,sectorBlock};
+}});
+
+define({id: "446e2dad", inputs: ["byCountryYear","names","year","display","grapher","BASES","basis","Inputs","html","money","count","CREDIT","shownNote"], outputs: ["tableRows"], body: (byCountryYear,names,year,display,grapher,BASES,basis,Inputs,html,money,count,CREDIT,shownNote) => {
+const tableRows = [...byCountryYear.entries()]
+  .map(([iso3, years]) => ({iso3, country: names.get(iso3) ?? iso3, value: years.get(year)?.value ?? null, operations: years.get(year)?.n ?? null, eligible_banks: years.get(year)?.eligible ?? null}))
+  .filter((d) => d.value != null)
+  .sort((a, b) => (b.value ?? 0) - (a.value ?? 0));
+display(grapher({
+  title: `All countries, ${year}`,
+  subtitle: `Lending approved per country, ${BASES[basis].label}; the same figures as the globe. Click a column to sort.`,
+  filename: `mdb-lending-by-country-${year}-${basis}`,
+  rows: tableRows,
+  tabs: [{id: "table", label: "Table", render: () => Inputs.table(tableRows, {
+    columns: ["country", "value", "operations", "eligible_banks"],
+    header: {country: "Country", value: BASES[basis].label, operations: "Operations", eligible_banks: "Eligible banks"},
+    format: {
+      country: (v, i, data) => html`<a href=${`./country?iso3=${data[i].iso3}&year=${year}`}>${v}</a>`,
+      value: (v) => money(v, basis),
+      operations: count,
+      eligible_banks: count
+    },
+    align: {value: "right", operations: "right", eligible_banks: "right"},
+    rows: 16,
+    select: false,
+    layout: "auto"
+  })}],
+  source: `${CREDIT.both}; map: Natural Earth via world-atlas.`,
+  notes: [shownNote || null, "Grey: no lending that year although the country is in at least one bank’s data; light grey: no bank covers it that year."]
+}));
+return {tableRows};
+}});
+
+</script>
+</head>
+<body>
+<input id="observablehq-sidebar-toggle" type="checkbox" title="Toggle sidebar">
+<label id="observablehq-sidebar-backdrop" for="observablehq-sidebar-toggle"></label>
+<nav id="observablehq-sidebar">
+  <ol role="none">
+    <label id="observablehq-sidebar-close" for="observablehq-sidebar-toggle"></label>
+    <li class="observablehq-link" role="none"><a href="../">The State of MDB Financing in the 21st Century</a></li>
+  </ol>
+  <div id="observablehq-search"><input type="search" placeholder="Search"></div>
+  <div id="observablehq-search-results"></div>
+  <script>{const o=document.querySelector("#observablehq-search");o.setAttribute("data-shortcut",`${/Mac|iPhone/.test(navigator.platform)?"\u2318":"Alt-"}K`);const t=o.querySelector("input"),r=()=>import("../_observablehq/search.91e5c3b3.js");t.addEventListener("focus",r,{once:!0}),t.addEventListener("keydown",r,{once:!0});const c=document.querySelector("#observablehq-sidebar-toggle");addEventListener("keydown",e=>{(e.code==="KeyK"&&e.metaKey&&!e.altKey&&!e.ctrlKey||e.key==="/"&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&e.target===document.body)&&(c.checked?t.focus():(c.click(),t.focus(),c.click()),t.select(),e.preventDefault())});}</script>
+  <details open class="observablehq-section-active">
+    <summary>Explorer</summary>
+    <ol>
+    <li class="observablehq-link"><a href="./">Overview</a></li>
+    <li class="observablehq-link observablehq-link-active"><a href="./globe">Globe</a></li>
+    <li class="observablehq-link"><a href="./country">Country profile</a></li>
+    <li class="observablehq-link"><a href="./finance">Sources of finance</a></li>
+    <li class="observablehq-link"><a href="./eligibility">Eligibility &amp; membership</a></li>
+    <li class="observablehq-link"><a href="./sectors">Sectors</a></li>
+    <li class="observablehq-link"><a href="./currencies">Currencies</a></li>
+    <li class="observablehq-link"><a href="./eib">EIB and EIB Global</a></li>
+    <li class="observablehq-link"><a href="./shareholders">Shareholders &amp; influence</a></li>
+    <li class="observablehq-link"><a href="./statistics">Bank statistics</a></li>
+    </ol>
+  </details>
+  <details open>
+    <summary>Data</summary>
+    <ol>
+    <li class="observablehq-link"><a href="../data/downloads">Downloads</a></li>
+    <li class="observablehq-link"><a href="../data/methodology">Methodology</a></li>
+    <li class="observablehq-link"><a href="../data/sources">Sources &amp; licences</a></li>
+    </ol>
+  </details>
+  <details>
+    <summary>About</summary>
+    <ol>
+    <li class="observablehq-link"><a href="../about/privacy">Privacy notice</a></li>
+    <li class="observablehq-link"><a href="../about/legal">Legal notice</a></li>
+    <li class="observablehq-link"><a href="../about/accessibility">Accessibility</a></li>
+    </ol>
+  </details>
+</nav>
+<script>{const e=document.querySelector("#observablehq-sidebar"),o=document.querySelector("#observablehq-sidebar-toggle"),r=sessionStorage.getItem("observablehq-sidebar");r?o.checked=r==="true":o.indeterminate=!0;for(const t of document.querySelectorAll("#observablehq-sidebar summary")){const s=t.parentElement;switch(sessionStorage.getItem(`observablehq-sidebar:${t.textContent}`)){case"true":s.open=!0;break;case"false":s.classList.contains("observablehq-section-active")||(s.open=!1);break}}addEventListener("beforeunload",()=>sessionStorage.setItem("observablehq-sidebar-scrolly",`${e.scrollTop}`));const a=sessionStorage.getItem("observablehq-sidebar-scrolly");a!=null&&(e.style.cssText="overflow: hidden;",e.scrollTop=+a,e.style.cssText="");}</script>
+<div id="observablehq-center">
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:a477c20d:--></div>
+<h1 id="mdb-lending-around-the-globe" tabindex="-1"><a class="observablehq-header-anchor" href="#mdb-lending-around-the-globe">MDB lending around the globe</a></h1>
+<p class="prose">Each country is shaded by what the multilateral development banks approved for it in the chosen year. Drag to turn the globe, scroll or use the buttons to zoom, and click a country (or pick it from the list) for its figures; click it again to come back to the whole world. Press play to watch the years go by, and switch banks on or off to see what each one lends.</p>
+<div class="observablehq observablehq--block"><!--:5ece096d:--></div>
+<div class="observablehq observablehq--block"><!--:aa1dd778:--></div>
+<div class="observablehq observablehq--block"><!--:476c0384:--></div>
+<div class="observablehq observablehq--block"><!--:e0503bc9:--></div>
+<div class="observablehq observablehq--block"><!--:f408fe4e:--></div>
+<div class="observablehq observablehq--block"><!--:223f8e60:--></div>
+<div class="observablehq observablehq--block"><!--:7cc4697e:--></div>
+<div class="observablehq observablehq--block"><!--:7fc05d88:--></div>
+<div class="observablehq observablehq--block"><!--:a2bf2f8f:--></div>
+<div class="observablehq observablehq--block"><!--:446e2dad:--></div>
+</main>
+<footer id="observablehq-footer">
+<div><div class="site-footer">
+  <span>The State of MDB Financing in the 21st Century is a project by Luuk Hakvoort, author of the thesis “The Grand Bazaar of Development Finance”. <a href="../#contact">Support my research</a> or write to <a href="mailto:luuk.hakvoort@hetnet.nl?subject=MDB%20Explorer" target="_blank" rel="noopener noreferrer">luuk.hakvoort@hetnet.nl</a>.</span>
+  <span>Licence: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> for my own work; the banks’ records keep their publishers’ terms (<a href="../data/sources">sources &amp; licences</a>).</span>
+  <span><a href="../about/privacy">Privacy</a> · <a href="../about/legal">Legal notice</a> · <a href="../about/accessibility">Accessibility</a> · <a href="https://github.com/LuukHakvoort/mdb-explorer" target="_blank" rel="noopener noreferrer">Source code</a></span>
+  <span>Covers 26 of the 28 multilateral development banks that Ray (2021) counts, plus BADEA, and four other multilateral lenders (<a href="../data/methodology#coverage-by-bank">coverage by bank</a>).</span>
+  <span>No cookies, no tracking, no third-party requests.</span>
+</div></div>
+</footer>
+</div>
+</body>
+</html>

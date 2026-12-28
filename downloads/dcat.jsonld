@@ -1,0 +1,631 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "vcard": "http://www.w3.org/2006/vcard/ns#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/",
+  "@type": "dcat:Dataset",
+  "dct:title": {
+    "@language": "en",
+    "@value": "The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026"
+  },
+  "dct:description": {
+    "@language": "en",
+    "@value": "There are more multilateral development banks than the ones shown here: Rebecca Ray (2021) counts 28. This site covers 26 of them, plus BADEA, in differing detail. Most publish their lending operation by operation; BADEA gives totals per country and year, and eight banks (BSTDB, ETDB, EADB, BOAD, EBID, BDEAC, the EDB and the ICD) only the totals in their annual reports. The IIB and the TDB are not covered. Four other multilateral lenders (MIGA, IFAD, the OPEC Fund and the Arab Fund) are shown as a group of their own. The site’s totals are totals for these banks, not for all multilateral development finance. Companion data to the thesis “The Grand Bazaar of Development Finance” by Luuk Hakvoort. The CC BY 4.0 licence covers the compilation, the eligibility coding, the sector mapping, the prices and other derived fields. The records published by the banks keep their publishers’ terms, some of which allow personal or non-commercial use only. See https://luukhakvoort.github.io/mdb-explorer/data/sources."
+  },
+  "dct:creator": {
+    "@type": "foaf:Person",
+    "foaf:name": "Luuk Hakvoort",
+    "foaf:homepage": {
+      "@id": "https://github.com/LuukHakvoort"
+    }
+  },
+  "dct:publisher": {
+    "@type": "foaf:Agent",
+    "foaf:name": "Luuk Hakvoort"
+  },
+  "dcat:contactPoint": {
+    "@type": "vcard:Kind",
+    "vcard:fn": "Luuk Hakvoort",
+    "vcard:hasEmail": {
+      "@id": "mailto:luuk.hakvoort@hetnet.nl"
+    }
+  },
+  "dct:issued": {
+    "@type": "xsd:date",
+    "@value": "2026-12-28"
+  },
+  "dct:modified": {
+    "@type": "xsd:dateTime",
+    "@value": "2026-12-28T22:01:31+00:00"
+  },
+  "dct:temporal": {
+    "@type": "dct:PeriodOfTime",
+    "dcat:startDate": {
+      "@type": "xsd:date",
+      "@value": "2002-01-01"
+    },
+    "dcat:endDate": {
+      "@type": "xsd:date",
+      "@value": "2026-12-31"
+    }
+  },
+  "dct:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "dct:rights": {
+    "@type": "dct:RightsStatement",
+    "rdfs:label": {
+      "@language": "en",
+      "@value": "CC BY 4.0 covers the compilation, the eligibility coding, the sector mapping, the prices and other derived fields. The records published by the banks keep their publishers’ terms, some of which allow personal or non-commercial use only. See https://luukhakvoort.github.io/mdb-explorer/data/sources."
+    }
+  },
+  "dct:accessRights": {
+    "@id": "http://publications.europa.eu/resource/authority/access-right/PUBLIC"
+  },
+  "dcat:theme": [
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/ECON"
+    },
+    {
+      "@id": "http://publications.europa.eu/resource/authority/data-theme/INTR"
+    }
+  ],
+  "dcat:keyword": [
+    {
+      "@language": "en",
+      "@value": "multilateral development banks"
+    },
+    {
+      "@language": "en",
+      "@value": "development finance"
+    },
+    {
+      "@language": "en",
+      "@value": "loans"
+    },
+    {
+      "@language": "en",
+      "@value": "eligibility"
+    },
+    {
+      "@language": "en",
+      "@value": "shareholders"
+    },
+    {
+      "@language": "en",
+      "@value": "OECD DAC"
+    }
+  ],
+  "dcat:landingPage": {
+    "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+  },
+  "dct:isReferencedBy": {
+    "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/hakvoort-2026-grand-bazaar-of-development-finance.pdf"
+  },
+  "dct:source": [
+    {
+      "@id": "https://www.worldbank.org"
+    },
+    {
+      "@id": "https://www.worldbank.org"
+    },
+    {
+      "@id": "https://www.ifc.org"
+    },
+    {
+      "@id": "https://www.afdb.org"
+    },
+    {
+      "@id": "https://www.adb.org"
+    },
+    {
+      "@id": "https://www.iadb.org"
+    },
+    {
+      "@id": "https://www.idbinvest.org"
+    },
+    {
+      "@id": "https://www.ebrd.com"
+    },
+    {
+      "@id": "https://www.eib.org"
+    },
+    {
+      "@id": "https://www.isdb.org"
+    },
+    {
+      "@id": "https://icd-ps.org"
+    },
+    {
+      "@id": "https://www.caf.com"
+    },
+    {
+      "@id": "https://www.fonplata.org"
+    },
+    {
+      "@id": "https://www.caribank.org"
+    },
+    {
+      "@id": "https://www.aiib.org"
+    },
+    {
+      "@id": "https://www.badea.org"
+    },
+    {
+      "@id": "https://www.ndb.int"
+    },
+    {
+      "@id": "https://www.bcie.org"
+    },
+    {
+      "@id": "https://coebank.org"
+    },
+    {
+      "@id": "https://www.nib.int"
+    },
+    {
+      "@id": "https://www.bstdb.org"
+    },
+    {
+      "@id": "https://www.etdb.org"
+    },
+    {
+      "@id": "https://eabr.org"
+    },
+    {
+      "@id": "https://eadb.org"
+    },
+    {
+      "@id": "https://www.boad.org"
+    },
+    {
+      "@id": "https://www.bidc-ebid.org"
+    },
+    {
+      "@id": "https://www.bdeac.org"
+    },
+    {
+      "@id": "https://www.miga.org"
+    },
+    {
+      "@id": "https://www.ifad.org"
+    },
+    {
+      "@id": "https://opecfund.org"
+    },
+    {
+      "@id": "https://www.arabfund.org"
+    },
+    {
+      "@id": "https://data.imf.org"
+    },
+    {
+      "@id": "https://fred.stlouisfed.org/series/A191RD3A086NBEA"
+    },
+    {
+      "@id": "https://datacatalog.worldbank.org"
+    },
+    {
+      "@id": "https://doi.org/10.7910/DVN/LEJUQZ"
+    },
+    {
+      "@id": "https://www.oecd.org/en/data/insights/data-explainers/2024/10/purpose-codes-sector-classification.html"
+    }
+  ],
+  "dcat:distribution": [
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-operations.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Operations (one row per loan or other operation) (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-operations.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "17591507"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "41f28afbcfe58a5a6ddde9155349fac67b9124589e72ad23e4a23858de6674eb"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-operations.parquet",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Operations (one row per loan or other operation) (PARQUET)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-operations.parquet"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/application/vnd.apache.parquet"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/PARQUET"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "2592175"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "237cb94609af2be34bed3210a977f3811f23331ff349701aeab893260179eeb3"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-country-year-bank.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Country × year × bank (with eligibility) (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-country-year-bank.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "6140760"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "71388be728f638225782d43e5feb50f9cf8d38faa044f36553e42ba65e405230"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-country-year-bank.parquet",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Country × year × bank (with eligibility) (PARQUET)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-country-year-bank.parquet"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/application/vnd.apache.parquet"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/PARQUET"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "477460"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "3007a090fd1e80c71baf255a727de860915a38e37e8bec94b8fb8681cc865cc8"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-regional-bank-year.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Regional and multi-country operations, bank × year (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-regional-bank-year.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "41805"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "2ddc080caca2bfabfd30479ba3bea875653161f2892df5de36d70ad4efe7f271"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-bank-year.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Bank × year totals (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-bank-year.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "74855"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "a27f0a57ca51541de1241ee68f29a5f6844786b9b7f865deb3638d0a0c77fe85"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-shareholders.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Shareholders: membership, votes and capital, bank × country × year (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-shareholders.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "2888493"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "d4d29cf6bb621ed119a899820b6768e0269210d64708e6d7362ddfbef3a88ca2"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-shareholders.parquet",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Shareholders: membership, votes and capital, bank × country × year (PARQUET)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-shareholders.parquet"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/application/vnd.apache.parquet"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/PARQUET"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "448739"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "0bc231dddedd9412db6f3a4b4c470cc0961c4ab069bbe497e954d0a2931356e7"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-influence.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Influence: vote weight × bank lending, country × bank × year (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-influence.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "1982380"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "4bfba506f2ae760026fb3a9867890325027bf286f62c192feff29dcc43c1fcb1"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-bank-statistics.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Bank statistics, bank × year (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-bank-statistics.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "91470"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "d028be895587a4c8228bd6aa1765d13f87596a56f9a486584807ab5d0fa4cd3c"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-cabei-private-sector.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "CABEI private-sector approvals, country × year (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-cabei-private-sector.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "5193"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "22bd4ea50aec5ff5be3974f98c1c801f937d74a9ce9eeacce90c61492ce43a9a"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/countries.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Countries (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/countries.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "14500"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "e2575a10312bfade3997ff1a54d60385759d3be71147cc7705e6cc6eae395a92"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    }
+  ]
+}

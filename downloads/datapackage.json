@@ -1,0 +1,1300 @@
+{
+  "profile": "tabular-data-package",
+  "name": "mdb-explorer",
+  "title": "The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026",
+  "description": "There are more multilateral development banks than the ones shown here: Rebecca Ray (2021) counts 28. This site covers 26 of them, plus BADEA, in differing detail. Most publish their lending operation by operation; BADEA gives totals per country and year, and eight banks (BSTDB, ETDB, EADB, BOAD, EBID, BDEAC, the EDB and the ICD) only the totals in their annual reports. The IIB and the TDB are not covered. Four other multilateral lenders (MIGA, IFAD, the OPEC Fund and the Arab Fund) are shown as a group of their own. The site’s totals are totals for these banks, not for all multilateral development finance. Companion data to the thesis “The Grand Bazaar of Development Finance” by Luuk Hakvoort. The CC BY 4.0 licence covers the compilation, the eligibility coding, the sector mapping, the prices and other derived fields. The records published by the banks keep their publishers’ terms, some of which allow personal or non-commercial use only. See https://luukhakvoort.github.io/mdb-explorer/data/sources.",
+  "version": "2026-12-28",
+  "created": "2026-12-28T22:01:31+00:00",
+  "homepage": "https://luukhakvoort.github.io/mdb-explorer/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Luuk Hakvoort",
+      "role": "author",
+      "email": "luuk.hakvoort@hetnet.nl",
+      "path": "https://github.com/LuukHakvoort"
+    }
+  ],
+  "citation": "Hakvoort, L. J. R. (2026). The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026 (Version 2026-12-28) [Data set]. https://luukhakvoort.github.io/mdb-explorer/",
+  "keywords": [
+    "multilateral development banks",
+    "development finance",
+    "loans",
+    "eligibility",
+    "shareholders",
+    "OECD DAC"
+  ],
+  "sources": [
+    {
+      "title": "International Bank for Reconstruction and Development (IBRD): project data",
+      "path": "https://www.worldbank.org"
+    },
+    {
+      "title": "International Development Association (IDA): project data",
+      "path": "https://www.worldbank.org"
+    },
+    {
+      "title": "International Finance Corporation (IFC): project data",
+      "path": "https://www.ifc.org"
+    },
+    {
+      "title": "African Development Bank (AfDB): project data",
+      "path": "https://www.afdb.org"
+    },
+    {
+      "title": "Asian Development Bank (ADB): project data",
+      "path": "https://www.adb.org"
+    },
+    {
+      "title": "Inter-American Development Bank (IDB): project data",
+      "path": "https://www.iadb.org"
+    },
+    {
+      "title": "IDB Invest (IDB Invest): project data",
+      "path": "https://www.idbinvest.org"
+    },
+    {
+      "title": "European Bank for Reconstruction and Development (EBRD): project data",
+      "path": "https://www.ebrd.com"
+    },
+    {
+      "title": "European Investment Bank (EIB): project data",
+      "path": "https://www.eib.org"
+    },
+    {
+      "title": "Islamic Development Bank (IsDB): project data",
+      "path": "https://www.isdb.org"
+    },
+    {
+      "title": "Islamic Corporation for the Development of the Private Sector (ICD): project data",
+      "path": "https://icd-ps.org"
+    },
+    {
+      "title": "Development Bank of Latin America and the Caribbean (CAF): project data",
+      "path": "https://www.caf.com"
+    },
+    {
+      "title": "FONPLATA Development Bank (FONPLATA): project data",
+      "path": "https://www.fonplata.org"
+    },
+    {
+      "title": "Caribbean Development Bank (CDB): project data",
+      "path": "https://www.caribank.org"
+    },
+    {
+      "title": "Asian Infrastructure Investment Bank (AIIB): project data",
+      "path": "https://www.aiib.org"
+    },
+    {
+      "title": "Arab Bank for Economic Development in Africa (BADEA): project data",
+      "path": "https://www.badea.org"
+    },
+    {
+      "title": "New Development Bank (NDB): project data",
+      "path": "https://www.ndb.int"
+    },
+    {
+      "title": "Central American Bank for Economic Integration (CABEI): project data",
+      "path": "https://www.bcie.org"
+    },
+    {
+      "title": "Council of Europe Development Bank (CEB): project data",
+      "path": "https://coebank.org"
+    },
+    {
+      "title": "Nordic Investment Bank (NIB): project data",
+      "path": "https://www.nib.int"
+    },
+    {
+      "title": "Black Sea Trade and Development Bank (BSTDB): project data",
+      "path": "https://www.bstdb.org"
+    },
+    {
+      "title": "ECO Trade and Development Bank (ETDB): project data",
+      "path": "https://www.etdb.org"
+    },
+    {
+      "title": "Eurasian Development Bank (EDB): project data",
+      "path": "https://eabr.org"
+    },
+    {
+      "title": "East African Development Bank (EADB): project data",
+      "path": "https://eadb.org"
+    },
+    {
+      "title": "West African Development Bank (BOAD): project data",
+      "path": "https://www.boad.org"
+    },
+    {
+      "title": "ECOWAS Bank for Investment and Development (EBID): project data",
+      "path": "https://www.bidc-ebid.org"
+    },
+    {
+      "title": "Central African States Development Bank (BDEAC): project data",
+      "path": "https://www.bdeac.org"
+    },
+    {
+      "title": "Multilateral Investment Guarantee Agency (MIGA): project data",
+      "path": "https://www.miga.org"
+    },
+    {
+      "title": "International Fund for Agricultural Development (IFAD): project data",
+      "path": "https://www.ifad.org"
+    },
+    {
+      "title": "OPEC Fund for International Development (OPEC Fund): project data",
+      "path": "https://opecfund.org"
+    },
+    {
+      "title": "Arab Fund for Economic and Social Development (Arab Fund): project data",
+      "path": "https://www.arabfund.org"
+    },
+    {
+      "title": "IMF: exchange rates (annual averages)",
+      "path": "https://data.imf.org"
+    },
+    {
+      "title": "U.S. Bureau of Economic Analysis via FRED: GDP implicit price deflator (A191RD3A086NBEA)",
+      "path": "https://fred.stlouisfed.org/series/A191RD3A086NBEA"
+    },
+    {
+      "title": "World Bank: World Development Indicators (NY.GDP.MKTP.CD, NY.GDP.MKTP.PP.CD) and country classifications",
+      "path": "https://datacatalog.worldbank.org"
+    },
+    {
+      "title": "Bailey, Strezhnev and Voeten: United Nations General Assembly ideal points",
+      "path": "https://doi.org/10.7910/DVN/LEJUQZ"
+    },
+    {
+      "title": "OECD: DAC and CRS purpose codes",
+      "path": "https://www.oecd.org/en/data/insights/data-explainers/2024/10/purpose-codes-sector-classification.html"
+    }
+  ],
+  "resources": [
+    {
+      "profile": "tabular-data-resource",
+      "name": "mdb-operations",
+      "path": "mdb-operations.csv",
+      "title": "Operations (one row per loan or other operation)",
+      "description": "Every operation approved by the banks and other multilateral lenders on this site from 2002 on, as published by the bank, with its amount in nominal, constant-2025 and PPP dollars, its OECD DAC sector and, for the EIB, whether it was inside or outside the EU. Projects still in the banks’ pipeline (not yet approved) are left out. Rows with a record_level are not operations: they hold totals from annual reports.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 42973,
+      "bytes": 17591507,
+      "hash": "sha256:41f28afbcfe58a5a6ddde9155349fac67b9124589e72ad23e4a23858de6674eb",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "bank",
+            "type": "string",
+            "description": "Bank: IBRD, IDA, IFC, AfDB, ADB, IDB, IDB Invest, EBRD, EIB, IsDB, ICD, CAF, FONPLATA, CDB, AIIB, BADEA, NDB, CABEI, CEB, NIB, BSTDB, ETDB, EDB, EADB, BOAD, EBID or BDEAC; or one of the other multilateral lenders, MIGA, IFAD, OPEC Fund or Arab Fund."
+          },
+          {
+            "name": "bank_id",
+            "type": "string",
+            "description": "The collection code’s identifier for the bank (lower case)."
+          },
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": "The bank’s own identifier for the operation. The CEB publishes none; its rows use the address of the project page."
+          },
+          {
+            "name": "project_name",
+            "type": "string",
+            "description": "Name of the operation as published by the bank."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Recipient country, ISO 3166-1 alpha-3 (XKX for Kosovo). Empty for regional and multi-country operations."
+          },
+          {
+            "name": "country_text",
+            "type": "string",
+            "description": "Recipient as the bank writes it."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Approval year."
+          },
+          {
+            "name": "approval_date",
+            "type": "date",
+            "description": "Approval date (YYYY-MM-DD) where the bank gives one; some banks give only the year."
+          },
+          {
+            "name": "dac_code",
+            "type": "string",
+            "description": "OECD DAC sector code (three digits)."
+          },
+          {
+            "name": "dac_name",
+            "type": "string",
+            "description": "Name of the DAC sector code."
+          },
+          {
+            "name": "sector_group",
+            "type": "string",
+            "description": "Sector group used on the site: education, health, water, government, social, transport, energy, finance, production, multisector, programme, humanitarian, other or unallocated."
+          },
+          {
+            "name": "dac_inferred",
+            "type": "boolean",
+            "description": "true when the sector was inferred from the operation’s name or description because the bank publishes no sector for it."
+          },
+          {
+            "name": "instrument",
+            "type": "string",
+            "description": "loan, grant, guarantee, equity, trade_finance, technical_assistance, other, or unspecified where the bank does not say."
+          },
+          {
+            "name": "concessional",
+            "type": "string",
+            "description": "yes, no or blended where the bank says whether the terms are concessional; empty otherwise."
+          },
+          {
+            "name": "loan_type",
+            "type": "string",
+            "description": "Sovereign, Non-sovereign or Quasi-sovereign as the thesis coded it, which also counts a public recipient as sovereign and a private one as non-sovereign. Use guarantee and recipient_sector instead."
+          },
+          {
+            "name": "guarantee",
+            "type": "string",
+            "description": "Sovereign (lent to a government or under its guarantee) or Non-sovereign; empty where neither the bank nor a rule says (see Methodology)."
+          },
+          {
+            "name": "guarantee_basis",
+            "type": "string",
+            "description": "Where the guarantee label comes from: bank field: … (the bank’s own column), bank file: …, bank rule: … or inferred: …."
+          },
+          {
+            "name": "recipient_sector",
+            "type": "string",
+            "description": "Public (a government, public body or state-owned entity) or Private (a company, bank, fund or non-profit); empty where not stated."
+          },
+          {
+            "name": "recipient_basis",
+            "type": "string",
+            "description": "Where the recipient label comes from, as for guarantee_basis."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "Currency the bank reports the amount in (ISO 4217). Not always the loan’s own currency: most banks publish US-dollar equivalents."
+          },
+          {
+            "name": "amount_original",
+            "type": "number",
+            "description": "Approved amount in that currency."
+          },
+          {
+            "name": "usd_nominal",
+            "type": "number",
+            "description": "Approved amount in current US dollars, at the IMF annual average exchange rate of the approval year (amounts the bank reports in dollars are used as reported)."
+          },
+          {
+            "name": "usd_2025",
+            "type": "number",
+            "description": "Approved amount in constant 2025 US dollars (US GDP deflator, FRED series A191RD3A086NBEA). Empty for 2026, which has no deflator or PPP value yet."
+          },
+          {
+            "name": "ppp_2025",
+            "type": "number",
+            "description": "Approved amount in constant 2025 international dollars at the recipient’s purchasing power parity (World Bank GDP at PPP over GDP in US$). Empty for regional operations, for countries without PPP data and for 2026."
+          },
+          {
+            "name": "usd_conversion",
+            "type": "string",
+            "description": "How the dollar amount was obtained: source-usd (reported in dollars), imf-annual-average (converted), unconverted (no exchange rate yet, as for most non-dollar amounts in 2026) or excluded-currency-suspect (implausible currency or amount, left out of sums)."
+          },
+          {
+            "name": "eib_arm",
+            "type": "string",
+            "description": "EIB only: EU when the recipient was an EU member state in the approval year or the operation is booked to an EU-wide grouping; Outside EU otherwise (EIB Global from 2022)."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Status as published by the bank (for instance Active, Closed, Signed)."
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Address of the operation on the bank’s website."
+          },
+          {
+            "name": "record_level",
+            "type": "string",
+            "description": "Empty for an operation. Otherwise what the row holds: bank-year total or country-year total (the approvals an annual report states, for banks that publish no list of operations), or unlisted remainder (the approvals a bank’s annual report shows beyond its list of operations, by country where the report gives countries)."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "mdb-operations-parquet",
+      "path": "mdb-operations.parquet",
+      "title": "Operations (one row per loan or other operation)",
+      "description": "Every operation approved by the banks and other multilateral lenders on this site from 2002 on, as published by the bank, with its amount in nominal, constant-2025 and PPP dollars, its OECD DAC sector and, for the EIB, whether it was inside or outside the EU. Projects still in the banks’ pipeline (not yet approved) are left out. Rows with a record_level are not operations: they hold totals from annual reports.",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "rows": 42973,
+      "bytes": 2592175,
+      "hash": "sha256:237cb94609af2be34bed3210a977f3811f23331ff349701aeab893260179eeb3",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "mdb-country-year-bank",
+      "path": "mdb-country-year-bank.csv",
+      "title": "Country × year × bank (with eligibility)",
+      "description": "One row per bank, country and year from 2002 to 2026 for every country that was eligible for, or received lending from, the bank: the five eligibility tests, whether the country was eligible, and the lending it received. Years outside a bank’s data coverage have empty lending, never zero.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 48507,
+      "bytes": 6140760,
+      "hash": "sha256:71388be728f638225782d43e5feb50f9cf8d38faa044f36553e42ba65e405230",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "bank",
+            "type": "string",
+            "description": "Bank: IBRD, IDA, IFC, AfDB, ADB, IDB, IDB Invest, EBRD, EIB, IsDB, ICD, CAF, FONPLATA, CDB, AIIB, BADEA, NDB, CABEI, CEB, NIB, BSTDB, ETDB, EDB, EADB, BOAD, EBID or BDEAC; or one of the other multilateral lenders, MIGA, IFAD, OPEC Fund or Arab Fund."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Recipient or member country, ISO 3166-1 alpha-3 (XKX for Kosovo)."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year (for lending: the approval year)."
+          },
+          {
+            "name": "in_coverage",
+            "type": "boolean",
+            "description": "true when the year is inside the bank’s country data coverage. Outside it lending is unknown, not zero. Banks whose annual reports give only bank-wide totals (EBID, ETDB, BOAD, BSTDB, ICD) have no country coverage: their lending is in mdb-regional-bank-year."
+          },
+          {
+            "name": "bank_exists",
+            "type": "integer",
+            "description": "Test A: the bank existed (1) or not (0)."
+          },
+          {
+            "name": "member",
+            "type": "integer",
+            "description": "Test B: the country was a borrowing member of the bank (recipient status), 1 or 0; empty if unknown. Shareholding is in mdb-shareholders."
+          },
+          {
+            "name": "in_mandate",
+            "type": "integer",
+            "description": "Test C: inside the bank’s mandate area (1/0, empty if unknown)."
+          },
+          {
+            "name": "window_ok",
+            "type": "integer",
+            "description": "Test D: the bank’s lending window for the country was open (1/0, empty if unknown)."
+          },
+          {
+            "name": "barred",
+            "type": "integer",
+            "description": "Test E: barred by sanctions, arrears or a suspension (1 = barred)."
+          },
+          {
+            "name": "eligible",
+            "type": "integer",
+            "description": "1 when all five tests pass, 0 when one fails, empty when a test has no data."
+          },
+          {
+            "name": "eligible_strict",
+            "type": "integer",
+            "description": "As eligible, but counting ‘not barred’ only where the absence of a bar is documented; mostly empty."
+          },
+          {
+            "name": "member_since",
+            "type": "string",
+            "description": "Year the country joined the bank, where known."
+          },
+          {
+            "name": "elig_source",
+            "type": "string",
+            "description": "Source of the eligibility coding."
+          },
+          {
+            "name": "elig_note",
+            "type": "string",
+            "description": "Note on the eligibility coding."
+          },
+          {
+            "name": "eligibility_basis",
+            "type": "string",
+            "description": "rule (eligible by the tests) or revealed (the bank lent although the tests say not eligible; the thesis keeps these in its eligible sample). Empty otherwise."
+          },
+          {
+            "name": "n_operations",
+            "type": "integer",
+            "description": "Operations approved that year (empty outside coverage). Totals from annual reports are not counted."
+          },
+          {
+            "name": "n_records",
+            "type": "integer",
+            "description": "Rows behind the amounts: operations, plus totals from annual reports and approvals not listed individually. 0 means no lending (empty outside coverage)."
+          },
+          {
+            "name": "n_not_priced",
+            "type": "integer",
+            "description": "Of these, operations whose amount could not be converted to dollars."
+          },
+          {
+            "name": "usd_nominal",
+            "type": "number",
+            "description": "Lending in current US dollars, at the IMF annual average exchange rate of the approval year (amounts the bank reports in dollars are used as reported)."
+          },
+          {
+            "name": "usd_2025",
+            "type": "number",
+            "description": "Lending in constant 2025 US dollars (US GDP deflator, FRED series A191RD3A086NBEA). Empty for 2026, which has no deflator or PPP value yet."
+          },
+          {
+            "name": "ppp_2025",
+            "type": "number",
+            "description": "Lending in constant 2025 international dollars at the recipient’s purchasing power parity (World Bank GDP at PPP over GDP in US$). Empty for regional operations, for countries without PPP data and for 2026."
+          },
+          {
+            "name": "usd_nominal_unlisted",
+            "type": "number",
+            "description": "Of the lending in usd_nominal: approvals that the bank’s annual report shows but its list of operations does not (CAF, CDB, BADEA and FONPLATA; see Methodology), included in the amounts above. Empty when none."
+          },
+          {
+            "name": "usd_2025_unlisted",
+            "type": "number",
+            "description": "Of the lending in usd_2025: approvals that the bank’s annual report shows but its list of operations does not (CAF, CDB, BADEA and FONPLATA; see Methodology), included in the amounts above. Empty when none."
+          },
+          {
+            "name": "ppp_2025_unlisted",
+            "type": "number",
+            "description": "Of the lending in ppp_2025: approvals that the bank’s annual report shows but its list of operations does not (CAF, CDB, BADEA and FONPLATA; see Methodology), included in the amounts above. Empty when none."
+          },
+          {
+            "name": "usd_2025_concessional",
+            "type": "number",
+            "description": "Constant-2025 lending on concessional terms."
+          },
+          {
+            "name": "usd_nominal_eib_eu",
+            "type": "number",
+            "description": "EIB only: nominal lending inside the EU."
+          },
+          {
+            "name": "usd_2025_eib_eu",
+            "type": "number",
+            "description": "EIB only: constant-2025 lending inside the EU."
+          },
+          {
+            "name": "ppp_2025_eib_eu",
+            "type": "number",
+            "description": "EIB only: PPP lending inside the EU."
+          },
+          {
+            "name": "eib_arm",
+            "type": "string",
+            "description": "EIB only: EU when the country was an EU member state that year, Outside EU otherwise (EIB Global from 2022). The same rule as eib_arm in mdb-operations, so all of a row’s lending is in one arm."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "mdb-country-year-bank-parquet",
+      "path": "mdb-country-year-bank.parquet",
+      "title": "Country × year × bank (with eligibility)",
+      "description": "One row per bank, country and year from 2002 to 2026 for every country that was eligible for, or received lending from, the bank: the five eligibility tests, whether the country was eligible, and the lending it received. Years outside a bank’s data coverage have empty lending, never zero.",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "rows": 48507,
+      "bytes": 477460,
+      "hash": "sha256:3007a090fd1e80c71baf255a727de860915a38e37e8bec94b8fb8681cc865cc8",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "mdb-regional-bank-year",
+      "path": "mdb-regional-bank-year.csv",
+      "title": "Regional and multi-country operations, bank × year",
+      "description": "Lending that names no single recipient country, per bank and year. Together with mdb-country-year-bank it adds up to mdb-operations.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 395,
+      "bytes": 41805,
+      "hash": "sha256:2ddc080caca2bfabfd30479ba3bea875653161f2892df5de36d70ad4efe7f271",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "bank",
+            "type": "string",
+            "description": "Bank: IBRD, IDA, IFC, AfDB, ADB, IDB, IDB Invest, EBRD, EIB, IsDB, ICD, CAF, FONPLATA, CDB, AIIB, BADEA, NDB, CABEI, CEB, NIB, BSTDB, ETDB, EDB, EADB, BOAD, EBID or BDEAC; or one of the other multilateral lenders, MIGA, IFAD, OPEC Fund or Arab Fund."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year (for lending: the approval year)."
+          },
+          {
+            "name": "n_operations",
+            "type": "integer",
+            "description": "Operations approved. Totals from annual reports are not counted."
+          },
+          {
+            "name": "n_records",
+            "type": "integer",
+            "description": "Rows behind the amounts: operations, plus totals from annual reports and approvals not listed individually."
+          },
+          {
+            "name": "n_not_priced",
+            "type": "integer",
+            "description": "Of these, operations whose amount could not be converted to dollars."
+          },
+          {
+            "name": "usd_nominal",
+            "type": "number",
+            "description": "Lending in current US dollars, at the IMF annual average exchange rate of the approval year (amounts the bank reports in dollars are used as reported)."
+          },
+          {
+            "name": "usd_2025",
+            "type": "number",
+            "description": "Lending in constant 2025 US dollars (US GDP deflator, FRED series A191RD3A086NBEA). Empty for 2026, which has no deflator or PPP value yet."
+          },
+          {
+            "name": "ppp_2025",
+            "type": "number",
+            "description": "Lending in constant 2025 international dollars at the recipient’s purchasing power parity (World Bank GDP at PPP over GDP in US$). Empty for regional operations, for countries without PPP data and for 2026."
+          },
+          {
+            "name": "usd_nominal_unlisted",
+            "type": "number",
+            "description": "Of the lending in usd_nominal: approvals that the bank’s annual report shows but its list of operations does not (CAF, CDB, BADEA and FONPLATA; see Methodology), included in the amounts above. Empty when none."
+          },
+          {
+            "name": "usd_2025_unlisted",
+            "type": "number",
+            "description": "Of the lending in usd_2025: approvals that the bank’s annual report shows but its list of operations does not (CAF, CDB, BADEA and FONPLATA; see Methodology), included in the amounts above. Empty when none."
+          },
+          {
+            "name": "ppp_2025_unlisted",
+            "type": "number",
+            "description": "Of the lending in ppp_2025: approvals that the bank’s annual report shows but its list of operations does not (CAF, CDB, BADEA and FONPLATA; see Methodology), included in the amounts above. Empty when none."
+          },
+          {
+            "name": "usd_nominal_bank_total",
+            "type": "number",
+            "description": "Of the lending in usd_nominal: bank-wide totals from annual reports, for the banks and years whose reports give no country split (see Methodology), included in the amounts above. Empty when none."
+          },
+          {
+            "name": "usd_2025_bank_total",
+            "type": "number",
+            "description": "Of the lending in usd_2025: bank-wide totals from annual reports, for the banks and years whose reports give no country split (see Methodology), included in the amounts above. Empty when none."
+          },
+          {
+            "name": "ppp_2025_bank_total",
+            "type": "number",
+            "description": "Of the lending in ppp_2025: bank-wide totals from annual reports, for the banks and years whose reports give no country split (see Methodology), included in the amounts above. Empty when none."
+          },
+          {
+            "name": "usd_nominal_eib_eu",
+            "type": "number",
+            "description": "EIB only: nominal lending booked to EU-wide groupings."
+          },
+          {
+            "name": "usd_2025_eib_eu",
+            "type": "number",
+            "description": "EIB only: constant-2025 lending booked to EU-wide groupings."
+          },
+          {
+            "name": "ppp_2025_eib_eu",
+            "type": "number",
+            "description": "EIB only: PPP lending booked to EU-wide groupings (always empty: PPP needs a single country)."
+          },
+          {
+            "name": "n_operations_eib_eu",
+            "type": "integer",
+            "description": "EIB only: of the operations, those booked to EU-wide groupings."
+          },
+          {
+            "name": "n_not_priced_eib_eu",
+            "type": "integer",
+            "description": "EIB only: of the operations booked to EU-wide groupings, those whose amount could not be converted to dollars."
+          },
+          {
+            "name": "groupings",
+            "type": "string",
+            "description": "The groupings or regions the bank names."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "mdb-bank-year",
+      "path": "mdb-bank-year.csv",
+      "title": "Bank × year totals",
+      "description": "Each bank’s total approvals per year: all operations, the regional part, and lending to eligible countries (the thesis view), with the number of eligible and recipient countries.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 598,
+      "bytes": 74855,
+      "hash": "sha256:a27f0a57ca51541de1241ee68f29a5f6844786b9b7f865deb3638d0a0c77fe85",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "bank",
+            "type": "string",
+            "description": "Bank: IBRD, IDA, IFC, AfDB, ADB, IDB, IDB Invest, EBRD, EIB, IsDB, ICD, CAF, FONPLATA, CDB, AIIB, BADEA, NDB, CABEI, CEB, NIB, BSTDB, ETDB, EDB, EADB, BOAD, EBID or BDEAC; or one of the other multilateral lenders, MIGA, IFAD, OPEC Fund or Arab Fund."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year (for lending: the approval year)."
+          },
+          {
+            "name": "in_coverage",
+            "type": "boolean",
+            "description": "true when the bank’s total approvals are known for the year (its country figures may cover fewer years: see Methodology)."
+          },
+          {
+            "name": "n_operations",
+            "type": "integer",
+            "description": "All operations approved (country-allocated and regional). Totals from annual reports are not counted."
+          },
+          {
+            "name": "n_records",
+            "type": "integer",
+            "description": "Rows behind the amounts: operations, plus totals from annual reports and approvals not listed individually."
+          },
+          {
+            "name": "n_not_priced",
+            "type": "integer",
+            "description": "Of these, operations whose amount could not be converted to dollars."
+          },
+          {
+            "name": "usd_nominal",
+            "type": "number",
+            "description": "All approvals in current US dollars, at the IMF annual average exchange rate of the approval year (amounts the bank reports in dollars are used as reported)."
+          },
+          {
+            "name": "usd_2025",
+            "type": "number",
+            "description": "All approvals in constant 2025 US dollars (US GDP deflator, FRED series A191RD3A086NBEA). Empty for 2026, which has no deflator or PPP value yet."
+          },
+          {
+            "name": "ppp_2025",
+            "type": "number",
+            "description": "All approvals in constant 2025 international dollars at the recipient’s purchasing power parity (World Bank GDP at PPP over GDP in US$). Empty for regional operations, for countries without PPP data and for 2026."
+          },
+          {
+            "name": "usd_nominal_unlisted",
+            "type": "number",
+            "description": "Of usd_nominal: approvals that the bank’s annual report shows but its list of operations does not (CAF, CDB, BADEA and FONPLATA; see Methodology), included in the amounts above."
+          },
+          {
+            "name": "usd_2025_unlisted",
+            "type": "number",
+            "description": "Of usd_2025: approvals that the bank’s annual report shows but its list of operations does not (CAF, CDB, BADEA and FONPLATA; see Methodology), included in the amounts above. Empty for 2026, which has no deflator or PPP value yet."
+          },
+          {
+            "name": "regional_usd_nominal",
+            "type": "number",
+            "description": "Part of usd_nominal with no single recipient country."
+          },
+          {
+            "name": "regional_usd_2025",
+            "type": "number",
+            "description": "Part of usd_2025 with no single recipient country."
+          },
+          {
+            "name": "eligible_usd_nominal",
+            "type": "number",
+            "description": "Lending to eligible countries (eligible by the rules or revealed), current US$."
+          },
+          {
+            "name": "eligible_usd_2025",
+            "type": "number",
+            "description": "Lending to eligible countries, constant 2025 US$. Empty for 2026, which has no deflator or PPP value yet."
+          },
+          {
+            "name": "eligible_ppp_2025",
+            "type": "number",
+            "description": "Lending to eligible countries, constant 2025 international $. Empty for 2026, which has no deflator or PPP value yet."
+          },
+          {
+            "name": "n_eligible_countries",
+            "type": "integer",
+            "description": "Countries passing all five eligibility tests."
+          },
+          {
+            "name": "n_recipient_countries",
+            "type": "integer",
+            "description": "Countries with any lending that year (an operation, or a total from an annual report)."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "mdb-shareholders",
+      "path": "mdb-shareholders.csv",
+      "title": "Shareholders: membership, votes and capital, bank × country × year",
+      "description": "Each bank’s member countries per year, with their capital and voting shares as published in the bank’s annual reports and financial statements, and the weight the thesis uses.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 48050,
+      "bytes": 2888493,
+      "hash": "sha256:d4d29cf6bb621ed119a899820b6768e0269210d64708e6d7362ddfbef3a88ca2",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "bank",
+            "type": "string",
+            "description": "Bank: IBRD, IDA, IFC, AfDB, ADB, IDB, IDB Invest, EBRD, EIB, IsDB, ICD, CAF, FONPLATA, CDB, AIIB, BADEA, NDB, CABEI, CEB, NIB, BSTDB, ETDB, EDB, EADB, BOAD, EBID or BDEAC; or one of the other multilateral lenders, MIGA, IFAD, OPEC Fund or Arab Fund."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Recipient or member country, ISO 3166-1 alpha-3 (XKX for Kosovo)."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year (for lending: the approval year)."
+          },
+          {
+            "name": "member",
+            "type": "integer",
+            "description": "1 when the country was a shareholder that year."
+          },
+          {
+            "name": "recipient_status",
+            "type": "integer",
+            "description": "1 when the member can borrow from the bank (borrowing member), 0 when it cannot."
+          },
+          {
+            "name": "capital_share_pct",
+            "type": "number",
+            "description": "Share of subscribed capital, %."
+          },
+          {
+            "name": "voting_power_pct",
+            "type": "number",
+            "description": "Share of votes, % (empty where the bank publishes none)."
+          },
+          {
+            "name": "accession_date",
+            "type": "string",
+            "description": "Date or year the country joined."
+          },
+          {
+            "name": "imf_group",
+            "type": "string",
+            "description": "IMF country group: advanced or emde (emerging market and developing economy)."
+          },
+          {
+            "name": "recipient_placeholder",
+            "type": "boolean",
+            "description": "true where recipient status only mirrors membership for lack of better information."
+          },
+          {
+            "name": "weight_pct",
+            "type": "number",
+            "description": "Weight used in the thesis: voting power where published, else capital, carried forward from the latest year with data where a year is missing, %."
+          },
+          {
+            "name": "weight_basis",
+            "type": "string",
+            "description": "voting, capital, voting_carried_forward or capital_carried_forward."
+          },
+          {
+            "name": "weight_source_year",
+            "type": "integer",
+            "description": "Year the weight comes from."
+          },
+          {
+            "name": "sanctioned",
+            "type": "boolean",
+            "description": "true while the bank sanctioned or suspended the country (the eligibility data’s bar events: suspensions and sanctions, not arrears), from the year the measure began through the year before it ended. The site then counts the country as having no influence over the bank’s lending, though it still holds its shares. Not set for the NDB’s hold on new transactions in Russia from 2022, as Russia kept its votes there."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "data-resource",
+      "name": "mdb-shareholders-parquet",
+      "path": "mdb-shareholders.parquet",
+      "title": "Shareholders: membership, votes and capital, bank × country × year",
+      "description": "Each bank’s member countries per year, with their capital and voting shares as published in the bank’s annual reports and financial statements, and the weight the thesis uses.",
+      "format": "parquet",
+      "mediatype": "application/vnd.apache.parquet",
+      "rows": 48050,
+      "bytes": 448739,
+      "hash": "sha256:0bc231dddedd9412db6f3a4b4c470cc0961c4ab069bbe497e954d0a2931356e7",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ]
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "mdb-influence",
+      "path": "mdb-influence.csv",
+      "title": "Influence: vote weight × bank lending, country × bank × year",
+      "description": "A shareholder’s weight in a bank times everything the bank approved that year (country-allocated and regional), in each price basis.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 27671,
+      "bytes": 1982380,
+      "hash": "sha256:4bfba506f2ae760026fb3a9867890325027bf286f62c192feff29dcc43c1fcb1",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Recipient or member country, ISO 3166-1 alpha-3 (XKX for Kosovo)."
+          },
+          {
+            "name": "bank",
+            "type": "string",
+            "description": "Bank: IBRD, IDA, IFC, AfDB, ADB, IDB, IDB Invest, EBRD, EIB, IsDB, ICD, CAF, FONPLATA, CDB, AIIB, BADEA, NDB, CABEI, CEB, NIB, BSTDB, ETDB, EDB, EADB, BOAD, EBID or BDEAC; or one of the other multilateral lenders, MIGA, IFAD, OPEC Fund or Arab Fund."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year (for lending: the approval year)."
+          },
+          {
+            "name": "weight_pct",
+            "type": "number",
+            "description": "The country’s weight in the bank that year, % (see mdb-shareholders)."
+          },
+          {
+            "name": "weight_basis",
+            "type": "string",
+            "description": "Basis of the weight."
+          },
+          {
+            "name": "sanctioned",
+            "type": "boolean",
+            "description": "true while the bank sanctioned or suspended the country (see mdb-shareholders); its influence is then 0."
+          },
+          {
+            "name": "influence_usd_nominal",
+            "type": "number",
+            "description": "weight_pct / 100 × the bank’s approvals that year, current US$; 0 while sanctioned."
+          },
+          {
+            "name": "influence_usd_2025",
+            "type": "number",
+            "description": "The same in constant 2025 US$. Empty for 2026, which has no deflator or PPP value yet."
+          },
+          {
+            "name": "influence_ppp_2025",
+            "type": "number",
+            "description": "The same in constant 2025 international $. Empty for 2026, which has no deflator or PPP value yet."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "mdb-bank-statistics",
+      "path": "mdb-bank-statistics.csv",
+      "title": "Bank statistics, bank × year",
+      "description": "Ownership concentration, vote shares of country groups, UN General Assembly ideal points of the shareholders, and lending indicators per bank and year.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 767,
+      "bytes": 91470,
+      "hash": "sha256:d028be895587a4c8228bd6aa1765d13f87596a56f9a486584807ab5d0fa4cd3c",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "bank",
+            "type": "string",
+            "description": "Bank: IBRD, IDA, IFC, AfDB, ADB, IDB, IDB Invest, EBRD, EIB, IsDB, ICD, CAF, FONPLATA, CDB, AIIB, BADEA, NDB, CABEI, CEB, NIB, BSTDB, ETDB, EDB, EADB, BOAD, EBID or BDEAC; or one of the other multilateral lenders, MIGA, IFAD, OPEC Fund or Arab Fund."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year (for lending: the approval year)."
+          },
+          {
+            "name": "gini",
+            "type": "number",
+            "description": "Gini coefficient of shareholders’ vote shares (0 = equal; capital shares for CAF and the EIB; AIIB years without published votes use votes computed from its Articles, Art. 28)."
+          },
+          {
+            "name": "gini_adj",
+            "type": "number",
+            "description": "Gini × n/(n−1), comparable across banks with few shareholders."
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "Share basis of the Gini: voting, voting (computed, Art. 28) or capital."
+          },
+          {
+            "name": "n_members",
+            "type": "integer",
+            "description": "Member countries."
+          },
+          {
+            "name": "n_shareholders",
+            "type": "integer",
+            "description": "Members with a positive share on the basis used."
+          },
+          {
+            "name": "top_share_pct",
+            "type": "number",
+            "description": "Largest shareholder’s share, %."
+          },
+          {
+            "name": "top_shareholder",
+            "type": "string",
+            "description": "Largest shareholder, ISO alpha-3."
+          },
+          {
+            "name": "g7_vote_pct",
+            "type": "number",
+            "description": "Share held by the G7 (CAN, FRA, DEU, ITA, JPN, GBR, USA), %."
+          },
+          {
+            "name": "emde_vote_pct",
+            "type": "number",
+            "description": "Share held by emerging market and developing economies (IMF groups), %."
+          },
+          {
+            "name": "advanced_vote_pct",
+            "type": "number",
+            "description": "Share held by advanced economies (IMF groups), %."
+          },
+          {
+            "name": "usd_2025",
+            "type": "number",
+            "description": "Lending to eligible countries, constant 2025 US$. Empty outside the bank’s country data coverage."
+          },
+          {
+            "name": "concessional_pct",
+            "type": "number",
+            "description": "Concessional share of that lending, %."
+          },
+          {
+            "name": "n_eligible",
+            "type": "integer",
+            "description": "Countries passing all five eligibility tests. Empty before the bank existed."
+          },
+          {
+            "name": "n_recipients",
+            "type": "integer",
+            "description": "Countries with any lending that year: an operation, or a total from an annual report. Empty outside the bank’s country data coverage."
+          },
+          {
+            "name": "lending_incidence_pct",
+            "type": "number",
+            "description": "Share of eligible countries with any lending that year, %. Empty outside the bank’s country data coverage."
+          },
+          {
+            "name": "borrower_vote_pct",
+            "type": "number",
+            "description": "Share of votes held by members the bank can lend to (thesis Table 4), %."
+          },
+          {
+            "name": "borrower_vote_unknown_pct",
+            "type": "number",
+            "description": "Share of votes held by members whose borrower status is unknown, %."
+          },
+          {
+            "name": "data_error_year",
+            "type": "boolean",
+            "description": "true for the five bank-years with known errors in the source shareholder tables."
+          },
+          {
+            "name": "typology",
+            "type": "string",
+            "description": "Governance typology as in the thesis (Ray 2021): creditor-led, core borrower-led or mutual aid-oriented."
+          },
+          {
+            "name": "typology_source",
+            "type": "string",
+            "description": "Ray (2021), or assigned in the thesis for the NDB and BADEA."
+          },
+          {
+            "name": "ray_governance_type",
+            "type": "string",
+            "description": "Typology as coded in the eligibility data set (the NDB differs from the thesis there)."
+          },
+          {
+            "name": "unga_coalition_ip",
+            "type": "number",
+            "description": "Vote-weighted mean UN General Assembly ideal point of the shareholders (Voeten)."
+          },
+          {
+            "name": "unga_hegemon_ip",
+            "type": "number",
+            "description": "UN General Assembly ideal point of the largest shareholder."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "mdb-cabei-private-sector",
+      "path": "mdb-cabei-private-sector.csv",
+      "title": "CABEI private-sector approvals, country × year",
+      "description": "CABEI publishes its private-sector approvals only as totals, not operation by operation; they are kept apart from the other tables.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 117,
+      "bytes": 5193,
+      "hash": "sha256:22bd4ea50aec5ff5be3974f98c1c801f937d74a9ce9eeacce90c61492ce43a9a",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Recipient or member country, ISO 3166-1 alpha-3 (XKX for Kosovo)."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year (for lending: the approval year)."
+          },
+          {
+            "name": "n",
+            "type": "integer",
+            "description": "Approvals counted."
+          },
+          {
+            "name": "usd_nominal",
+            "type": "number",
+            "description": "Approved amount in current US dollars, at the IMF annual average exchange rate of the approval year (amounts the bank reports in dollars are used as reported)."
+          },
+          {
+            "name": "usd_2025",
+            "type": "number",
+            "description": "Approved amount in constant 2025 US dollars (US GDP deflator, FRED series A191RD3A086NBEA). Empty for 2026, which has no deflator or PPP value yet."
+          },
+          {
+            "name": "ppp_2025",
+            "type": "number",
+            "description": "Approved amount in constant 2025 international dollars at the recipient’s purchasing power parity (World Bank GDP at PPP over GDP in US$). Empty for regional operations, for countries without PPP data and for 2026."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "countries",
+      "path": "countries.csv",
+      "title": "Countries",
+      "description": "Names and groups of every country in the tables.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 208,
+      "bytes": 14500,
+      "hash": "sha256:e2575a10312bfade3997ff1a54d60385759d3be71147cc7705e6cc6eae395a92",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 (XKX for Kosovo)."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name (World Bank spelling)."
+          },
+          {
+            "name": "iso_numeric",
+            "type": "string",
+            "description": "ISO 3166-1 numeric code."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "World Bank region."
+          },
+          {
+            "name": "income_group",
+            "type": "string",
+            "description": "World Bank income group, latest year."
+          },
+          {
+            "name": "income_year",
+            "type": "integer",
+            "description": "Year of that income group."
+          },
+          {
+            "name": "eu_member",
+            "type": "boolean",
+            "description": "true for countries that were EU member states at some point from 2002 on."
+          },
+          {
+            "name": "eu_from",
+            "type": "integer",
+            "description": "Year of EU accession, for countries that joined after 2002 (empty for earlier members)."
+          },
+          {
+            "name": "eu_to",
+            "type": "integer",
+            "description": "Year the country left the EU, where it did (the United Kingdom, 2020)."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    }
+  ]
+}

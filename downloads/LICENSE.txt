@@ -1,0 +1,12 @@
+The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026
+Copyright 2026 Luuk Hakvoort.
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+The licence covers the work of Luuk Hakvoort in these files: the compilation, the eligibility coding, the sector mapping, the prices and other derived fields.
+The records published by the banks keep their publishers’ terms, some of which allow personal or non-commercial use only. Their terms: https://luukhakvoort.github.io/mdb-explorer/data/sources
+
+Please cite as:
+Hakvoort, L. J. R. (2026). The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026 (Version 2026-12-28) [Data set]. https://luukhakvoort.github.io/mdb-explorer/
+
+In the text: Hakvoort (2026) or (Hakvoort, 2026).

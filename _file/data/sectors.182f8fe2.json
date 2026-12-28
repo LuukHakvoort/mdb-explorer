@@ -1,0 +1,130 @@
+[
+ {
+  "group_id": "education",
+  "group_name": "Education",
+  "dac_codes": [
+   "111",
+   "112",
+   "113",
+   "114"
+  ]
+ },
+ {
+  "group_id": "health",
+  "group_name": "Health & population",
+  "dac_codes": [
+   "121",
+   "122",
+   "123",
+   "130"
+  ]
+ },
+ {
+  "group_id": "water",
+  "group_name": "Water & sanitation",
+  "dac_codes": [
+   "140"
+  ]
+ },
+ {
+  "group_id": "government",
+  "group_name": "Government & civil society",
+  "dac_codes": [
+   "151",
+   "152"
+  ]
+ },
+ {
+  "group_id": "social",
+  "group_name": "Other social infrastructure",
+  "dac_codes": [
+   "160"
+  ]
+ },
+ {
+  "group_id": "transport",
+  "group_name": "Transport & communications",
+  "dac_codes": [
+   "210",
+   "220"
+  ]
+ },
+ {
+  "group_id": "energy",
+  "group_name": "Energy",
+  "dac_codes": [
+   "230",
+   "231",
+   "232",
+   "233",
+   "234",
+   "235",
+   "236"
+  ]
+ },
+ {
+  "group_id": "finance",
+  "group_name": "Banking, finance & business",
+  "dac_codes": [
+   "240",
+   "250"
+  ]
+ },
+ {
+  "group_id": "production",
+  "group_name": "Agriculture, industry & trade",
+  "dac_codes": [
+   "311",
+   "312",
+   "313",
+   "321",
+   "322",
+   "323",
+   "331",
+   "332"
+  ]
+ },
+ {
+  "group_id": "multisector",
+  "group_name": "Environment & multisector",
+  "dac_codes": [
+   "410",
+   "430"
+  ]
+ },
+ {
+  "group_id": "programme",
+  "group_name": "Budget support, commodities & debt",
+  "dac_codes": [
+   "510",
+   "520",
+   "530",
+   "600"
+  ]
+ },
+ {
+  "group_id": "humanitarian",
+  "group_name": "Humanitarian & disasters",
+  "dac_codes": [
+   "720",
+   "730",
+   "740"
+  ]
+ },
+ {
+  "group_id": "other",
+  "group_name": "Administrative, NGOs & refugees",
+  "dac_codes": [
+   "910",
+   "920",
+   "930"
+  ]
+ },
+ {
+  "group_id": "unallocated",
+  "group_name": "Unallocated / unspecified",
+  "dac_codes": [
+   "998"
+  ]
+ }
+]

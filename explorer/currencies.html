@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Currencies | The State of MDB Financing in the 21st Century</title>
+
+<link rel="preload" as="style" href="../_import/style.51f6946c.css">
+<link rel="preload" as="style" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="stylesheet" type="text/css" href="../_import/style.51f6946c.css">
+<link rel="stylesheet" type="text/css" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="modulepreload" href="../_observablehq/client.72605b69.js">
+<link rel="modulepreload" href="../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../_observablehq/stdlib.8ab8c2e4.js">
+<link rel="modulepreload" href="../_import/components/site.6e33f6a8.js">
+<link rel="modulepreload" href="../_import/components/data.021bc1cf.js">
+<link rel="modulepreload" href="../_import/components/format.5cb2580b.js">
+<link rel="modulepreload" href="../_import/components/controls.b0ed5baf.js">
+<link rel="modulepreload" href="../_import/components/grapher.c8e10c15.js">
+<link rel="modulepreload" href="../_import/components/charts.552ad8b2.js">
+<link rel="modulepreload" href="../_npm/d3@7.9.2/172963d6.js">
+<link rel="modulepreload" href="../_npm/htl@1.0.0/11521f02.js">
+<link rel="modulepreload" href="../_observablehq/stdlib/inputs.a358a3bb.js">
+<link rel="modulepreload" href="../_node/hyparquet@1.35.3/index.c684c029.js">
+<link rel="modulepreload" href="../_import/components/cite.cafd6c10.js">
+<link rel="modulepreload" href="../_import/components/worldmap.f82dbe57.js">
+<link rel="modulepreload" href="../_npm/@observablehq/plot@0.6.19/2e9f152c.js">
+<link rel="modulepreload" href="../_node/topojson-client@3.1.0/index.a55369bb.js">
+<link rel="modulepreload" href="../_npm/apache-arrow@21.2.0/63b06f0b.js">
+<link rel="modulepreload" href="../_npm/parquet-wasm@0.9.0/bd2cf640.js">
+<link rel="modulepreload" href="../_npm/isoformat@0.2.1/604cb63b.js">
+<link rel="modulepreload" href="../_npm/d3-array@3.2.5/52d144d7.js">
+<link rel="modulepreload" href="../_npm/d3-axis@3.0.1/c0e5fbdf.js">
+<link rel="modulepreload" href="../_npm/d3-brush@3.0.1/321ca391.js">
+<link rel="modulepreload" href="../_npm/d3-chord@3.0.2/468a53d3.js">
+<link rel="modulepreload" href="../_npm/d3-color@3.1.1/91613843.js">
+<link rel="modulepreload" href="../_npm/d3-contour@4.0.3/8e79d948.js">
+<link rel="modulepreload" href="../_npm/d3-delaunay@6.0.6/d6c84ddb.js">
+<link rel="modulepreload" href="../_npm/d3-dispatch@3.0.2/a70bd0ef.js">
+<link rel="modulepreload" href="../_npm/d3-drag@3.0.1/47229f37.js">
+<link rel="modulepreload" href="../_npm/d3-dsv@3.0.2/4a4147a2.js">
+<link rel="modulepreload" href="../_npm/d3-ease@3.0.2/ca4f77fd.js">
+<link rel="modulepreload" href="../_npm/d3-fetch@3.0.2/eef84249.js">
+<link rel="modulepreload" href="../_npm/d3-force@3.0.1/c1b23a7b.js">
+<link rel="modulepreload" href="../_npm/d3-format@3.1.3/b1442952.js">
+<link rel="modulepreload" href="../_npm/d3-geo@3.1.2/e07dc79e.js">
+<link rel="modulepreload" href="../_npm/d3-hierarchy@3.1.3/d3b0a1aa.js">
+<link rel="modulepreload" href="../_npm/d3-interpolate@3.0.2/6de199be.js">
+<link rel="modulepreload" href="../_npm/d3-path@3.1.1/9eb769d3.js">
+<link rel="modulepreload" href="../_npm/d3-polygon@3.0.2/93595b54.js">
+<link rel="modulepreload" href="../_npm/d3-quadtree@3.0.2/80bafd54.js">
+<link rel="modulepreload" href="../_npm/d3-random@3.0.2/8bf3f736.js">
+<link rel="modulepreload" href="../_npm/d3-scale@4.0.3/d15d690b.js">
+<link rel="modulepreload" href="../_npm/d3-scale-chromatic@3.1.1/287966da.js">
+<link rel="modulepreload" href="../_npm/d3-selection@3.0.1/c4158eb5.js">
+<link rel="modulepreload" href="../_npm/d3-shape@3.2.1/a41eab18.js">
+<link rel="modulepreload" href="../_npm/d3-time@3.1.1/acaa76bc.js">
+<link rel="modulepreload" href="../_npm/d3-time-format@4.1.1/d561e9cd.js">
+<link rel="modulepreload" href="../_npm/d3-timer@3.0.2/ea7e7cf7.js">
+<link rel="modulepreload" href="../_npm/d3-transition@3.0.2/f861168f.js">
+<link rel="modulepreload" href="../_npm/d3-zoom@3.0.1/c1f09323.js">
+<link rel="modulepreload" href="../_npm/tslib@2.9.1/2dc082bf.js">
+<link rel="modulepreload" href="../_npm/flatbuffers@25.9.23/c8db6147.js">
+<meta name="description" content="The State of MDB Financing in the 21st Century: lending by 25 multilateral development banks and four other multilateral lenders, 2002-2026. An open data explorer accompanying the thesis The Grand Bazaar of Development Finance.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%252312355b'/%3E%3Cpath%20d='M7%2023V9h3l6%208%206-8h3v14h-3v-9l-6%208-6-8v9z'%20fill='%2523fff'/%3E%3C/svg%3E">
+<script type="module">
+
+import {define} from "../_observablehq/client.72605b69.js";
+import {registerFile} from "../_observablehq/stdlib.8ab8c2e4.js";
+
+registerFile("../data/bank_stats.parquet", {"name":"../data/bank_stats.parquet","path":"../_file/data/bank_stats.3b5f7871.parquet","lastModified":1798495290559,"size":37861});
+registerFile("../data/banks.json", {"name":"../data/banks.json","mimeType":"application/json","path":"../_file/data/banks.20c75cce.json","lastModified":1798495289132,"size":36854});
+registerFile("../data/cabei_private.parquet", {"name":"../data/cabei_private.parquet","path":"../_file/data/cabei_private.5902fb42.parquet","lastModified":1798495290560,"size":3905});
+registerFile("../data/countries.json", {"name":"../data/countries.json","mimeType":"application/json","path":"../_file/data/countries.3bfc4be7.json","lastModified":1798495290993,"size":34565});
+registerFile("../data/currency_year.parquet", {"name":"../data/currency_year.parquet","path":"../_file/data/currency_year.a14a3bbb.parquet","lastModified":1798495290579,"size":27182});
+registerFile("../data/dyad.parquet", {"name":"../data/dyad.parquet","path":"../_file/data/dyad.3007a090.parquet","lastModified":1798495290539,"size":477460});
+registerFile("../data/influence.parquet", {"name":"../data/influence.parquet","path":"../_file/data/influence.365cc449.parquet","lastModified":1798495290557,"size":801946});
+registerFile("../data/membership.parquet", {"name":"../data/membership.parquet","path":"../_file/data/membership.0bc231dd.parquet","lastModified":1798495290552,"size":448739});
+registerFile("../data/meta.json", {"name":"../data/meta.json","mimeType":"application/json","path":"../_file/data/meta.8e6c75d5.json","lastModified":1798495291262,"size":29513});
+registerFile("../data/projects.parquet", {"name":"../data/projects.parquet","path":"../_file/data/projects.237cb946.parquet","lastModified":1798495290517,"size":2592175});
+registerFile("../data/sector_cy.parquet", {"name":"../data/sector_cy.parquet","path":"../_file/data/sector_cy.e0008293.parquet","lastModified":1798495290577,"size":1031512});
+registerFile("../data/sectors.json", {"name":"../data/sectors.json","mimeType":"application/json","path":"../_file/data/sectors.182f8fe2.json","lastModified":1798495289132,"size":1795});
+registerFile("../data/thesis_baseline.json", {"name":"../data/thesis_baseline.json","mimeType":"application/json","path":"../_file/data/thesis_baseline.282b7fb1.json","lastModified":1798495288992,"size":5160});
+registerFile("../data/unallocated.parquet", {"name":"../data/unallocated.parquet","path":"../_file/data/unallocated.a8101180.parquet","lastModified":1798495290542,"size":17832});
+registerFile("../data/world/countries-110m.json", {"name":"../data/world/countries-110m.json","mimeType":"application/json","path":"../_file/data/world/countries-110m.2516c915.json","lastModified":1798495288984,"size":107761});
+registerFile("../data/world/countries-50m.json", {"name":"../data/world/countries-50m.json","mimeType":"application/json","path":"../_file/data/world/countries-50m.04342cdc.json","lastModified":1798495288981,"size":756420});
+
+define({id: "4204b55e", outputs: ["CREDIT","load","getBanks","bankFilter","bankNote","BASES","money","count","pct","basisNote","basisInput","bankInput","yearRangeInput","yearsBetween","controlRow","param","sync","grapher","dataTable","connectedBars","shareBars","rankBars"], body: async () => {
+const [{CREDIT}, {load, getBanks, bankFilter, bankNote}, {BASES, money, count, pct, basisNote}, {basisInput, bankInput, yearRangeInput, yearsBetween, controlRow, param, sync}, {grapher, dataTable}, {connectedBars, shareBars, rankBars}] = await Promise.all([import("../_import/components/site.6e33f6a8.js"), import("../_import/components/data.021bc1cf.js"), import("../_import/components/format.5cb2580b.js"), import("../_import/components/controls.b0ed5baf.js"), import("../_import/components/grapher.c8e10c15.js"), import("../_import/components/charts.552ad8b2.js")]);
+
+return {CREDIT,load,getBanks,bankFilter,bankNote,BASES,money,count,pct,basisNote,basisInput,bankInput,yearRangeInput,yearsBetween,controlRow,param,sync,grapher,dataTable,connectedBars,shareBars,rankBars};
+}});
+
+define({id: "11a6bc81", inputs: ["getBanks","load"], outputs: ["banks","rowsAll"], body: async (getBanks,load) => {
+const [banks, rowsAll] = await Promise.all([getBanks(), load("currency_year")]);
+return {banks,rowsAll};
+}});
+
+define({id: "f2a1c0b6", inputs: ["sync","Inputs","param","basisInput","bankInput","banks","yearRangeInput","display","controlRow"], outputs: ["measureEl","basisEl","setEl","rangeEl","showEl"], body: (sync,Inputs,param,basisInput,bankInput,banks,yearRangeInput,display,controlRow) => {
+const measureEl = sync(Inputs.radio(["value", "count"], {label: "Measure", value: param("measure") === "count" ? "count" : "value", format: (k) => (k === "value" ? "Value" : "Number of operations")}), "measure", (v) => (v === "value" ? null : v));
+const basisEl = basisInput();
+const setEl = bankInput(banks);
+const rangeEl = yearRangeInput();
+const showEl = sync(Inputs.radio(["amount", "share"], {label: "Show", value: param("show") === "share" ? "share" : "amount", format: (k) => (k === "amount" ? "Totals" : "Shares (%)")}), "show", (v) => (v === "amount" ? null : v));
+display(controlRow(measureEl, basisEl, rangeEl, showEl, setEl));
+return {measureEl,basisEl,setEl,rangeEl,showEl};
+}});
+
+define({id: "8a24f862", inputs: ["Generators","measureEl","basisEl","setEl","rangeEl","showEl"], outputs: ["measure","basis","set","range","show"], body: (Generators,measureEl,basisEl,setEl,rangeEl,showEl) => {
+const measure = Generators.input(measureEl);
+const basis = Generators.input(basisEl);
+const set = Generators.input(setEl);
+const range = Generators.input(rangeEl);
+const show = Generators.input(showEl);
+return {measure,basis,set,range,show};
+}});
+
+define({id: "531d94bf", inputs: ["bankFilter","banks","set"], outputs: ["banksOn","bankList"], body: (bankFilter,banks,set) => {
+const banksOn = bankFilter(banks, set);
+const bankList = banksOn.series;
+return {banksOn,bankList};
+}});
+
+define({id: "4c701d37", inputs: ["measure","basis","yearsBetween","range","BASES","rowsAll","banksOn","count","money","d3"], outputs: ["PALETTE","NAMES","GROUP","CURRENCY_NAMES","colorOf","valueOf","years","yearSet","chosen","keyOf","series","rows","used","fmt","byCurrency","grand","tableRows","notPriced","otherCurrencies"], body: (measure,basis,yearsBetween,range,BASES,rowsAll,banksOn,count,money,d3) => {
+// Seven named groups, validated in this order with the dataviz palette script
+// (lightness, chroma, CVD and normal-vision separation of neighbours), then
+// Other and Not reported in neutral greys. The two CFA francs share a colour:
+// both are pegged to the euro at the same rate.
+const PALETTE = {USD: "#2f6db5", EUR: "#e3a31c", CFA: "#6d3e91", XDR: "#d36ba6", CNY: "#c91d2b", INR: "#38aaba", ZAR: "#4f9a3a"};
+const NAMES = {USD: "US dollar", EUR: "Euro", CFA: "CFA franc (XOF, XAF)", XDR: "SDR", CNY: "Chinese renminbi", INR: "Indian rupee", ZAR: "South African rand", other: "Other currencies", "not reported": "Not reported"};
+const GROUP = {XOF: "CFA", XAF: "CFA"};
+const CURRENCY_NAMES = {USD: "US dollar", EUR: "euro", XOF: "West African CFA franc", XAF: "Central African CFA franc", XDR: "SDR", CNY: "Chinese renminbi", INR: "Indian rupee", ZAR: "South African rand", CHF: "Swiss franc", KZT: "Kazakh tenge", THB: "Thai baht", PHP: "Philippine peso", UZS: "Uzbek sum", GEL: "Georgian lari", IDR: "Indonesian rupiah", LKR: "Sri Lankan rupee", AZN: "Azerbaijani manat", MNT: "Mongolian tögrög", KGS: "Kyrgyz som"};
+const colorOf = (key) => PALETTE[key] ?? (key === "not reported" ? "#cfcfcf" : "#8c8c8c");
+const valueOf = (d) => (measure === "count" ? d.n_operations : d[basis] ?? 0);
+const years = yearsBetween(range).filter((y) => measure === "count" || y <= BASES[basis].lastYear);
+const yearSet = new Set(years);
+const chosen = rowsAll.filter((d) => banksOn.has(d) && yearSet.has(d.year));
+const keyOf = (c) => (c === "not reported" ? "not reported" : PALETTE[GROUP[c] ?? c] ? GROUP[c] ?? c : "other");
+const series = [...Object.keys(PALETTE), "other", "not reported"].map((key) => ({key, label: NAMES[key], color: colorOf(key)}));
+const rows = chosen.map((d) => ({year: d.year, key: keyOf(d.currency), value: valueOf(d)}));
+const used = series.filter((s) => rows.some((d) => d.key === s.key && d.value > 0));
+const fmt = measure === "count" ? (v) => count(v) : (v) => money(v, basis);
+const byCurrency = d3.rollups(chosen, (v) => ({value: d3.sum(v, valueOf), n: d3.sum(v, (d) => d.n_operations), original: d3.sum(v, (d) => d.amount_original ?? 0), banks: [...new Set(v.map((d) => banksOn.key(d)))].join(", ")}), (d) => d.currency)
+  .map(([currency, s]) => ({currency, ...s})).sort((a, b) => b.value - a.value);
+const grand = d3.sum(byCurrency, (d) => d.value);
+const tableRows = years.map((y) => Object.fromEntries([["year", y], ...used.map((s) => [s.label, d3.sum(rows.filter((d) => d.year === y && d.key === s.key), (d) => d.value)])]));
+const notPriced = d3.sum(chosen, (d) => d.n_not_priced ?? 0);
+// The currencies folded into "Other currencies" in this selection, with the banks that report them.
+const otherCurrencies = d3.rollups(chosen.filter((d) => keyOf(d.currency) === "other" && valueOf(d) > 0), (v) => [...new Set(v.map((d) => d.currency))].sort().map((code) => CURRENCY_NAMES[code] ?? code).join(", "), (d) => banksOn.key(d))
+  .sort((a, b) => d3.ascending(a[0], b[0]))
+  .map(([bank, names]) => `${bank}, ${names}`);
+return {PALETTE,NAMES,GROUP,CURRENCY_NAMES,colorOf,valueOf,years,yearSet,chosen,keyOf,series,rows,used,fmt,byCurrency,grand,tableRows,notPriced,otherCurrencies};
+}});
+
+define({id: "9bf8af63", mode: "inline", inputs: ["measure","basisNote","basis","yearsBetween","range","html","display"], body: async (measure,basisNote,basis,yearsBetween,range,html,display) => {
+display(await(
+measure === "value" && basisNote(basis, yearsBetween(range)) ? html`<p class="note-inline">${basisNote(basis, yearsBetween(range))}</p>` : ""
+))
+}});
+
+define({id: "382b774a", inputs: ["bankNote","banks","set","measure","otherCurrencies","notPriced","count","display","grapher","years","BASES","basis","show","tableRows","resize","used","connectedBars","rows","fmt","html","rankBars","byCurrency","CURRENCY_NAMES","colorOf","keyOf","pct","grand","shareBars","chosen","banksOn","valueOf","bankList","dataTable","d3","CREDIT"], outputs: ["footnotes"], body: (bankNote,banks,set,measure,otherCurrencies,notPriced,count,display,grapher,years,BASES,basis,show,tableRows,resize,used,connectedBars,rows,fmt,html,rankBars,byCurrency,CURRENCY_NAMES,colorOf,keyOf,pct,grand,shareBars,chosen,banksOn,valueOf,bankList,dataTable,d3,CREDIT) => {
+const footnotes = [
+  bankNote(banks, set) || null,
+  "This is the currency each bank’s source reports the amount in, which is not always the loan’s own currency: most banks publish only US-dollar figures. Banks known only from their annual reports appear in the unit of those reports (see below the chart).",
+  measure === "count" ? "Totals from annual reports are not operations, so banks known only from their reports do not appear in this count." : null,
+  otherCurrencies.length ? `Other currencies here: ${otherCurrencies.join("; ")}.` : null,
+  notPriced ? `${count(notPriced)} operations in this selection have an amount that could not be converted (an unknown or suspect currency code); they are counted but carry no value.` : null
+];
+display(grapher({
+  title: `MDB lending by reported currency, ${years[0]}–${years.at(-1)}`,
+  subtitle: `${measure === "count" ? "Number of operations" : `Value, ${BASES[basis].long}`}${show === "share" ? ", as a share of each year" : ""}.`,
+  filename: `currencies-${measure}-${basis}`,
+  rows: tableRows,
+  tabs: [
+    {id: "chart", label: "Per year", render: () => resize((width) => used.length ? connectedBars(rows, {series: used, basis, width, years, percent: show === "share", format: fmt, tickFormat: measure === "count" ? (v) => count(v) : undefined}) : html`<p class="note-inline">No operations match.</p>`)},
+    {id: "overall", label: "Overall", render: () => resize((width) => rankBars(byCurrency.map((d) => ({label: d.currency === "not reported" ? "Not reported" : `${d.currency}${CURRENCY_NAMES[d.currency] ? ` (${CURRENCY_NAMES[d.currency]})` : ""}`, value: d.value, color: colorOf(keyOf(d.currency)), note: `${pct((100 * d.value) / grand, 1)} of the total; ${count(d.n)} operations; ${d.banks}`})), {width, format: (v) => `${fmt(v)} (${pct((100 * v) / grand, v / grand < 0.01 ? 2 : 1)})`}))},
+    {id: "bank", label: "By bank", render: () => resize((width) => shareBars(chosen.map((d) => ({group: banksOn.key(d), key: keyOf(d.currency), value: valueOf(d)})), {series: used, groups: bankList.map((s) => s.key), keepEmpty: true, emptyText: "no operations in these years", width, format: fmt}))},
+    {id: "table", label: "Table", render: () => dataTable(byCurrency, [
+      {key: "currency", label: "Currency"},
+      {key: "value", label: measure === "count" ? "Operations" : BASES[basis].label, num: true, format: fmt},
+      {key: "value", label: "Share", num: true, format: (v) => pct((100 * v) / grand, 2)},
+      {key: "n", label: "Operations", num: true, format: count},
+      {key: "original", label: "Amount in the currency itself", num: true, format: (v, row) => (row.currency === "not reported" || !v ? "–" : `${d3.format(",.0f")(v / 1e6)}m ${row.currency}`)},
+      {key: "banks", label: "Banks"}
+    ], {caption: "All years selected, by currency"})}
+  ],
+  source: `${CREDIT.lending}; exchange rates: IMF exchange rate statistics, annual averages.`,
+  notes: footnotes
+}));
+return {footnotes};
+}});
+
+</script>
+</head>
+<body>
+<input id="observablehq-sidebar-toggle" type="checkbox" title="Toggle sidebar">
+<label id="observablehq-sidebar-backdrop" for="observablehq-sidebar-toggle"></label>
+<nav id="observablehq-sidebar">
+  <ol role="none">
+    <label id="observablehq-sidebar-close" for="observablehq-sidebar-toggle"></label>
+    <li class="observablehq-link" role="none"><a href="../">The State of MDB Financing in the 21st Century</a></li>
+  </ol>
+  <div id="observablehq-search"><input type="search" placeholder="Search"></div>
+  <div id="observablehq-search-results"></div>
+  <script>{const o=document.querySelector("#observablehq-search");o.setAttribute("data-shortcut",`${/Mac|iPhone/.test(navigator.platform)?"\u2318":"Alt-"}K`);const t=o.querySelector("input"),r=()=>import("../_observablehq/search.91e5c3b3.js");t.addEventListener("focus",r,{once:!0}),t.addEventListener("keydown",r,{once:!0});const c=document.querySelector("#observablehq-sidebar-toggle");addEventListener("keydown",e=>{(e.code==="KeyK"&&e.metaKey&&!e.altKey&&!e.ctrlKey||e.key==="/"&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&e.target===document.body)&&(c.checked?t.focus():(c.click(),t.focus(),c.click()),t.select(),e.preventDefault())});}</script>
+  <details open class="observablehq-section-active">
+    <summary>Explorer</summary>
+    <ol>
+    <li class="observablehq-link"><a href="./">Overview</a></li>
+    <li class="observablehq-link"><a href="./globe">Globe</a></li>
+    <li class="observablehq-link"><a href="./country">Country profile</a></li>
+    <li class="observablehq-link"><a href="./finance">Sources of finance</a></li>
+    <li class="observablehq-link"><a href="./eligibility">Eligibility &amp; membership</a></li>
+    <li class="observablehq-link"><a href="./sectors">Sectors</a></li>
+    <li class="observablehq-link observablehq-link-active"><a href="./currencies">Currencies</a></li>
+    <li class="observablehq-link"><a href="./eib">EIB and EIB Global</a></li>
+    <li class="observablehq-link"><a href="./shareholders">Shareholders &amp; influence</a></li>
+    <li class="observablehq-link"><a href="./statistics">Bank statistics</a></li>
+    </ol>
+  </details>
+  <details open>
+    <summary>Data</summary>
+    <ol>
+    <li class="observablehq-link"><a href="../data/downloads">Downloads</a></li>
+    <li class="observablehq-link"><a href="../data/methodology">Methodology</a></li>
+    <li class="observablehq-link"><a href="../data/sources">Sources &amp; licences</a></li>
+    </ol>
+  </details>
+  <details>
+    <summary>About</summary>
+    <ol>
+    <li class="observablehq-link"><a href="../about/privacy">Privacy notice</a></li>
+    <li class="observablehq-link"><a href="../about/legal">Legal notice</a></li>
+    <li class="observablehq-link"><a href="../about/accessibility">Accessibility</a></li>
+    </ol>
+  </details>
+</nav>
+<script>{const e=document.querySelector("#observablehq-sidebar"),o=document.querySelector("#observablehq-sidebar-toggle"),r=sessionStorage.getItem("observablehq-sidebar");r?o.checked=r==="true":o.indeterminate=!0;for(const t of document.querySelectorAll("#observablehq-sidebar summary")){const s=t.parentElement;switch(sessionStorage.getItem(`observablehq-sidebar:${t.textContent}`)){case"true":s.open=!0;break;case"false":s.classList.contains("observablehq-section-active")||(s.open=!1);break}}addEventListener("beforeunload",()=>sessionStorage.setItem("observablehq-sidebar-scrolly",`${e.scrollTop}`));const a=sessionStorage.getItem("observablehq-sidebar-scrolly");a!=null&&(e.style.cssText="overflow: hidden;",e.scrollTop=+a,e.style.cssText="");}</script>
+<div id="observablehq-center">
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:4204b55e:--></div>
+<h1 id="which-currencies-mdb-lending-is-reported-in" tabindex="-1"><a class="observablehq-header-anchor" href="#which-currencies-mdb-lending-is-reported-in">Which currencies MDB lending is reported in</a></h1>
+<p class="prose">The value and number of operations per year, by the currency each bank reports the amount in. Amounts are converted to US dollars at the IMF’s annual average exchange rate for the approval year before they are compared.</p>
+<div class="observablehq observablehq--block"><!--:11a6bc81:--></div>
+<div class="observablehq observablehq--block"><!--:f2a1c0b6:--></div>
+<div class="observablehq observablehq--block"><!--:8a24f862:--></div>
+<div class="observablehq observablehq--block"><!--:531d94bf:--></div>
+<div class="observablehq observablehq--block"><!--:4c701d37:--></div>
+<p><observablehq-loading></observablehq-loading><!--:9bf8af63:--></p>
+<div class="observablehq observablehq--block"><!--:382b774a:--></div>
+<h2 id="reading-the-currencies" tabindex="-1"><a class="observablehq-header-anchor" href="#reading-the-currencies">Reading the currencies</a></h2>
+<ul>
+<li><strong>Reported, not lent.</strong> The currency is the one in which a bank’s source reports the amount. Most banks publish only US-dollar figures, even for loans in euros or local currency. IDB Invest’s file, for one, names a local currency for about 250 loans but gives their amounts in dollars, so they count as dollars here. The EBRD, the EIB, the CEB and the NIB publish euros, and the ADB, the AIIB and the NDB report some operations in other currencies, local ones included.</li>
+<li><strong>Banks known from their annual reports</strong> appear in the unit their reports use, so each shows a single currency. BOAD reports in West African CFA francs (XOF) and BDEAC in Central African CFA francs (XAF), both pegged to the euro at 655.957 francs. EBID and ETDB report in their unit of account, which equals one SDR: the IMF’s Special Drawing Right, a basket of the US dollar, euro, renminbi, yen and pound sterling. BSTDB reported in US dollars in 2002, in SDR from 2003 to 2009 and in euros since 2010. These amounts are converted to US dollars like any other.</li>
+<li><strong>Approvals not listed individually</strong>, which CAF, the CDB, BADEA and FONPLATA report beyond their lists of operations, are in US dollars, the unit of those reports.</li>
+</ul>
+</main>
+<footer id="observablehq-footer">
+<div><div class="site-footer">
+  <span>The State of MDB Financing in the 21st Century is a project by Luuk Hakvoort, author of the thesis “The Grand Bazaar of Development Finance”. <a href="../#contact">Support my research</a> or write to <a href="mailto:luuk.hakvoort@hetnet.nl?subject=MDB%20Explorer" target="_blank" rel="noopener noreferrer">luuk.hakvoort@hetnet.nl</a>.</span>
+  <span>Licence: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> for my own work; the banks’ records keep their publishers’ terms (<a href="../data/sources">sources &amp; licences</a>).</span>
+  <span><a href="../about/privacy">Privacy</a> · <a href="../about/legal">Legal notice</a> · <a href="../about/accessibility">Accessibility</a> · <a href="https://github.com/LuukHakvoort/mdb-explorer" target="_blank" rel="noopener noreferrer">Source code</a></span>
+  <span>Covers 26 of the 28 multilateral development banks that Ray (2021) counts, plus BADEA, and four other multilateral lenders (<a href="../data/methodology#coverage-by-bank">coverage by bank</a>).</span>
+  <span>No cookies, no tracking, no third-party requests.</span>
+</div></div>
+</footer>
+</div>
+</body>
+</html>

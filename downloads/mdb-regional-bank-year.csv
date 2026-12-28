@@ -1,0 +1,396 @@
+bank,year,n_operations,n_records,n_not_priced,usd_nominal,usd_2025,ppp_2025,usd_nominal_unlisted,usd_2025_unlisted,ppp_2025_unlisted,usd_nominal_bank_total,usd_2025_bank_total,ppp_2025_bank_total,usd_nominal_eib_eu,usd_2025_eib_eu,ppp_2025_eib_eu,n_operations_eib_eu,n_not_priced_eib_eu,groupings
+ADB,2002,7,7,0,7456000,12726295.55,,,,,,,,,,,,,Regional
+ADB,2003,17,17,0,16233000,27170870.72,,,,,,,,,,,,,Regional
+ADB,2004,26,26,0,12505000,20382753.09,,,,,,,,,,,,,Regional
+ADB,2005,41,41,0,35531968,56155548.93,,,,,,,,,,,,,Regional
+ADB,2006,63,63,0,202605500,310623528.96,,,,,,,,,,,,,Regional
+ADB,2007,58,58,0,264689157,395101037.84,,,,,,,,,,,,,Regional
+ADB,2008,77,77,0,90454000,132467788.02,,,,,,,,,,,,,Regional
+ADB,2009,88,88,0,1195545948,1740113644.13,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2010,107,107,0,395528000,568778901.48,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2011,84,84,0,135743891.33,191257609.67,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2012,77,77,0,504632969,698005658.29,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2013,92,92,0,110884000,150807434.81,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2014,79,79,0,193441226,258587029.13,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2015,63,63,0,114768000,152007807.81,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2016,63,63,0,367545000,482222062.89,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2017,61,61,0,451895408.5,582461548.88,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2018,84,84,0,466029100,587225550.56,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2019,95,95,0,433129367,536909794.35,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2020,106,106,0,608720044.21,744562406.08,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2021,80,80,0,1314028183.88,1537496116.52,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2022,78,78,0,328055380,358260401.08,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2023,71,71,0,190971678.31,201018468.92,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2024,109,109,0,596204784.31,611899506.03,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2025,100,100,0,421108825.05,421108825.05,,,,,,,,,,,,,"Asia, regional; Regional"
+ADB,2026,2,2,0,1000000,,,,,,,,,,,,,,Regional
+AIIB,2017,1,1,0,150000000,193339500,,,,,,,,,,,,,Multicountry
+AIIB,2018,1,1,0,500000000,630030990.02,,,,,,,,,,,,,Multicountry
+AIIB,2019,4,4,0,800000000,991684859.44,,,,,,,,,,,,,Multicountry
+AIIB,2020,3,3,0,280000000,342484982.49,,,,,,,,,,,,,Multicountry
+AIIB,2021,6,6,0,750000000,877547454.15,,,,,,,,,,,,,Multicountry
+AIIB,2022,7,7,0,360000000,393146255.91,,,,,,,,,,,,,Multicountry
+AIIB,2023,6,6,0,1160000000,1221026206.4,,,,,,,,,,,,,Multicountry
+AIIB,2024,5,5,0,450416582.03,462273519.6,,,,,,,,,,,,,Multicountry
+AIIB,2025,3,3,0,135500000,135500000,,,,,,,,,,,,,Multicountry
+AIIB,2026,7,7,0,1025680000,,,,,,,,,,,,,,Multicountry
+AfDB,2002,15,15,0,59537567.41,101621872.16,,,,,,,,,,,,,Multinational
+AfDB,2003,24,24,0,382228207.79,639775347.2,,,,,,,,,,,,,Multinational
+AfDB,2004,40,40,0,416736155.53,679266705.78,,,,,,,,,,,,,Multinational
+AfDB,2005,7,7,0,536411565.68,847757319.33,,,,,,,,,,,,,Multinational
+AfDB,2006,34,34,0,670240177.06,1027575110.83,,,,,,,,,,,,,Multinational
+AfDB,2007,15,15,0,269765442.67,402678400.47,,,,,,,,,,,,,Multinational
+AfDB,2008,27,27,0,2073426568.36,3036485186,,,,,,,,,,,,,Multinational
+AfDB,2009,45,45,0,1335080101.36,1943205197.9,,,,,,,,,,,,,Multinational
+AfDB,2010,29,29,0,1687853490.88,2427174446.64,,,,,,,,,,,,,Multinational
+AfDB,2011,34,34,0,817693066.14,1152096198.93,,,,,,,,,,,,,Multinational
+AfDB,2012,31,31,0,1505406362.32,2082270132.08,,,,,,,,,,,,,Multinational
+AfDB,2013,58,58,0,3059833768.34,4161517277.5,,,,,,,,,,,,,Multinational
+AfDB,2014,52,52,0,1541395385.65,2060495902.83,,,,,,,,,,,,,Multinational
+AfDB,2015,48,48,0,1862788623.57,2467224444.69,,,,,,,,,,,,,Multinational
+AfDB,2016,49,49,0,1764841758.13,2315486901.9,,,,,,,,,,,,,Multinational
+AfDB,2017,37,37,0,3317358355.93,4275842705.66,,,,,,,,,,,,,Multinational
+AfDB,2018,51,51,0,1374434884.26,1731873141.7,,,,,,,,,,,,,Multinational
+AfDB,2019,49,49,0,1674125305.6,2075255897.97,,,,,,,,,,,,,Multinational
+AfDB,2020,62,62,0,2025157497.36,2477092964.32,,,,,,,,,,,,,Multinational
+AfDB,2021,41,41,0,1545831640.54,1808720827.56,,,,,,,,,,,,,Multinational
+AfDB,2022,73,73,0,2556364333.23,2791736295.39,,,,,,,,,,,,,Multinational
+AfDB,2023,50,50,0,4233162946.83,4455864563.83,,,,,,,,,,,,,Multinational
+AfDB,2024,63,63,0,2402186217.51,2465422281.98,,,,,,,,,,,,,Multinational
+AfDB,2025,38,38,0,628553818.46,628553818.46,,,,,,,,,,,,,Multinational
+AfDB,2026,14,14,0,413902654.83,,,,,,,,,,,,,,Multinational
+Arab Fund,2008,13,13,0,9542411,13974639.9,,,,,,,,,,,,,"Bilateral, unspecified"
+Arab Fund,2009,13,13,0,7906130,11507349.17,,,,,,,,,,,,,"Bilateral, unspecified"
+Arab Fund,2010,12,12,0,9292236,13362461.78,,,,,,,,,,,,,"Bilateral, unspecified"
+Arab Fund,2011,13,13,0,8778987,12369234.84,,,,,,,,,,,,,"Bilateral, unspecified"
+Arab Fund,2012,11,11,0,6321429,8743767.22,,,,,,,,,,,,,"Bilateral, unspecified; Middle East, regional"
+Arab Fund,2013,10,10,0,7398099,10061761.24,,,,,,,,,,,,,"Bilateral, unspecified"
+Arab Fund,2014,9,9,0,7964912,10647280.2,,,,,,,,,,,,,"Middle East, regional"
+Arab Fund,2015,13,13,0,9747340,12910147.3,,,,,,,,,,,,,"Middle East, regional"
+Arab Fund,2016,9,9,0,6866997,9009556.54,,,,,,,,,,,,,"Bilateral, unspecified"
+Arab Fund,2017,11,11,0,6639195,8557457.59,,,,,,,,,,,,,"Middle East, regional"
+Arab Fund,2018,20,20,0,15233526,19195186.95,,,,,,,,,,,,,"Middle East, regional"
+Arab Fund,2019,17,17,0,7006580,8685399.12,,,,,,,,,,,,,"Middle East, regional"
+Arab Fund,2020,12,12,0,8197258,10026563.44,,,,,,,,,,,,,"Middle East, regional"
+BADEA,2003,0,1,0,89790000,150290918.5,,89790000,150290918.5,,,,,,,,,,
+BADEA,2004,0,1,0,77070000,125621653.7,,77070000,125621653.7,,,,,,,,,,
+BADEA,2005,0,1,0,103539000,163635444.69,,103539000,163635444.69,,,,,,,,,,
+BADEA,2006,1,2,0,127045000,194778356.22,,120645000,184966230.75,,,,,,,,,,Regional
+BADEA,2007,1,1,0,1700000,2537587,,,,,,,,,,,,,Regional
+BADEA,2008,0,1,0,136450000,199827864.63,,136450000,199827864.63,,,,,,,,,,
+BADEA,2009,0,1,0,102600000,149334001.08,,102600000,149334001.08,,,,,,,,,,
+BADEA,2010,0,1,0,174600000,251079054.36,,174600000,251079054.36,,,,,,,,,,
+BADEA,2011,1,2,0,117900000,166116294.09,,117600000,165693606.32,,,,,,,,,,BDEAC
+BADEA,2012,2,3,0,189000000,261423802.12,,185600000,256720940.07,,,,,,,,,,Regional; Speaking Countries - Regional
+BADEA,2013,0,1,0,161800000,220055580.29,,161800000,220055580.29,,,,,,,,,,
+BADEA,2014,0,1,0,171500000,229256588.3,,171500000,229256588.3,,,,,,,,,,
+BADEA,2015,0,1,0,409800000,542771501.09,,409800000,542771501.09,,,,,,,,,,
+BADEA,2016,1,2,0,495100000,649575272.04,,494800000,649181669.57,,,,,,,,,,BADEA
+BADEA,2017,0,1,0,492500000,634798025,,492500000,634798025,,,,,,,,,,
+BADEA,2018,0,1,0,553450000,697381302.85,,553450000,697381302.85,,,,,,,,,,
+BADEA,2019,0,1,0,599560000,743218217.91,,599560000,743218217.91,,,,,,,,,,
+BADEA,2020,0,1,0,742730000,908478110.88,,742730000,908478110.88,,,,,,,,,,
+BADEA,2021,0,1,0,671000000,785112455.63,,671000000,785112455.63,,,,,,,,,,
+BADEA,2022,0,1,0,1953000000,2132818438.31,,1953000000,2132818438.31,,,,,,,,,,
+BADEA,2023,0,1,0,2241300000,2359212100.35,,2241300000,2359212100.35,,,,,,,,,,
+BADEA,2024,0,1,0,2466800000,2531736982.33,,2466800000,2531736982.33,,,,,,,,,,
+BDEAC,2023,0,1,0,450784101.79,474499311.82,,,,,450784101.79,474499311.82,,,,,,,
+BDEAC,2024,0,1,0,315696354.46,324006865.48,,,,,315696354.46,324006865.48,,,,,,,
+BDEAC,2025,0,1,0,28388368.22,28388368.22,,,,,28388368.22,28388368.22,,,,,,,
+BOAD,2008,0,1,0,232735404.39,340835609.26,,,,,232735404.39,340835609.26,,,,,,,
+BOAD,2009,0,1,0,497774343.38,724509106.57,,,,,497774343.38,724509106.57,,,,,,,
+BOAD,2010,0,1,0,527087761.34,757965043.98,,,,,527087761.34,757965043.98,,,,,,,
+BOAD,2011,0,1,0,608383737.06,857187886.24,,,,,608383737.06,857187886.24,,,,,,,
+BOAD,2012,0,1,0,884721167.83,1223741648.17,,,,,884721167.83,1223741648.17,,,,,,,
+BOAD,2013,0,1,0,1043329403.62,1418976868.67,,,,,1043329403.62,1418976868.67,,,,,,,
+BOAD,2014,0,1,0,568902946.86,760494161.33,,,,,568902946.86,760494161.33,,,,,,,
+BOAD,2015,0,1,0,500497539.22,662898488.66,,,,,500497539.22,662898488.66,,,,,,,
+BOAD,2016,0,1,0,844743936.4,1108310992.3,,,,,844743936.4,1108310992.3,,,,,,,
+BOAD,2017,0,1,0,960291945.97,1237749097.92,,,,,960291945.97,1237749097.92,,,,,,,
+BOAD,2018,0,1,0,768390892.67,968220149.66,,,,,768390892.67,968220149.66,,,,,,,
+BOAD,2019,0,1,0,850299770.43,1054036760.4,,,,,850299770.43,1054036760.4,,,,,,,
+BOAD,2020,0,1,0,1153780659.7,1411259103.7,,,,,1153780659.7,1411259103.7,,,,,,,
+BOAD,2021,0,1,0,792381773.96,927136811.25,,,,,792381773.96,927136811.25,,,,,,,
+BOAD,2022,0,1,0,877741859.89,958558127.42,,,,,877741859.89,958558127.42,,,,,,,
+BOAD,2023,0,1,0,1613499518.78,1698383790.04,,,,,1613499518.78,1698383790.04,,,,,,,
+BSTDB,2002,0,1,0,221000000,377214500.43,,,,,221000000,377214500.43,,,,,,,
+BSTDB,2003,0,1,0,203083367.67,339921882.83,,,,,203083367.67,339921882.83,,,,,,,
+BSTDB,2004,0,1,0,146764634.02,239221694.96,,,,,146764634.02,239221694.96,,,,,,,
+BSTDB,2005,0,1,0,190971478.79,301815768.5,,,,,190971478.79,301815768.5,,,,,,,
+BSTDB,2006,0,1,0,275122575.08,421802691.41,,,,,275122575.08,421802691.41,,,,,,,
+BSTDB,2007,0,1,0,658155415.03,982427427.18,,,,,658155415.03,982427427.18,,,,,,,
+BSTDB,2008,0,1,0,470877346.87,689588968.34,,,,,470877346.87,689588968.34,,,,,,,
+BSTDB,2009,0,1,0,147936413.1,215321018.27,,,,,147936413.1,215321018.27,,,,,,,
+BSTDB,2010,0,1,0,285029083.33,409878766.93,,,,,285029083.33,409878766.93,,,,,,,
+BSTDB,2011,0,1,0,500129522.37,704662110.46,,,,,500129522.37,704662110.46,,,,,,,
+BSTDB,2012,0,1,0,207107933.91,286470600.69,,,,,207107933.91,286470600.69,,,,,,,
+BSTDB,2013,0,1,0,354474704.67,482102205.41,,,,,354474704.67,482102205.41,,,,,,,
+BSTDB,2014,0,1,0,463513923.65,619612949.06,,,,,463513923.65,619612949.06,,,,,,,
+BSTDB,2015,0,1,0,540554680.31,715953331.51,,,,,540554680.31,715953331.51,,,,,,,
+BSTDB,2016,0,1,0,479621118.79,629266852.58,,,,,479621118.79,629266852.58,,,,,,,
+BSTDB,2017,0,1,0,593082617.65,764441978.37,,,,,593082617.65,764441978.37,,,,,,,
+BSTDB,2018,0,1,0,672789784.24,847756827.68,,,,,672789784.24,847756827.68,,,,,,,
+BSTDB,2019,0,1,0,1191120878.43,1476520676.13,,,,,1191120878.43,1476520676.13,,,,,,,
+BSTDB,2020,0,1,0,881090078.44,1077714714.6,,,,,881090078.44,1077714714.6,,,,,,,
+BSTDB,2021,0,1,0,868013113.57,1015630263.96,,,,,868013113.57,1015630263.96,,,,,,,
+BSTDB,2022,0,1,0,74450538.72,81305418.19,,,,,74450538.72,81305418.19,,,,,,,
+BSTDB,2023,0,1,0,172786726.67,181876828.78,,,,,172786726.67,181876828.78,,,,,,,
+CABEI,2025,1,1,0,37187480,37187480,,,,,,,,,,,,,Regional
+CAF,2002,0,1,0,9100000,15532361.78,,9100000,15532361.78,,,,,,,,,,
+CAF,2003,0,1,0,9900000,16570665.92,,9900000,16570665.92,,,,,,,,,,
+CAF,2004,0,1,0,12000000,19559619.11,,12000000,19559619.11,,,,,,,,,,
+CAF,2005,0,1,0,7000000,11062962.87,,7000000,11062962.87,,,,,,,,,,
+CAF,2006,0,1,0,46000000,70524651.78,,46000000,70524651.78,,,,,,,,,,
+CAF,2007,1,2,0,69000000,102996178.3,,54000000,80605704.76,,,,,,,,,,"America, regional"
+CAF,2008,1,2,0,113000000,165485882.77,,98000000,143518730.19,,,,,,,,,,"America, regional"
+CAF,2009,1,2,0,134000000,195036609.61,,117300000,170729808.26,,,,,,,,,,"Caribbean & Central America, regional"
+CAF,2010,1,2,0,783000000,1125973078.81,,774950000,1114396982.66,,,,,,,,,,"America, regional"
+CAF,2011,0,1,0,272000000,383236912.58,,272000000,383236912.58,,,,,,,,,,
+CAF,2012,1,2,0,1027000000,1420540977.63,,1022052121,1413697097.52,,,,,,,,,,"South America, regional"
+CAF,2013,2,3,0,851000000,1157399869.16,,815750000,1109458217.7,,,,,,,,,,"America, regional"
+CAF,2014,1,2,0,1431150000,1913122835.79,,1411050000,1886253696.29,,,,,,,,,,"America, regional"
+CAF,2015,0,1,0,1290385000,1709087856.11,,1290385000,1709087856.11,,,,,,,,,,
+CAF,2016,1,2,0,1255000000,1646570321.97,,1245000000,1633450239.72,,,,,,,,,,"America, regional"
+CAF,2017,0,1,0,1353000000,1743922290,,1353000000,1743922290,,,,,,,,,,
+CAF,2018,0,1,0,1564000000,1970736936.78,,1564000000,1970736936.78,,,,,,,,,,
+CAF,2019,0,1,0,1898000000,2352772329.03,,1898000000,2352772329.03,,,,,,,,,,
+CAF,2020,0,1,0,260000000,318021769.46,,260000000,318021769.46,,,,,,,,,,
+CAF,2021,1,2,0,423000000,494936764.13,,413000000,483236131.41,,,,,,,,,,"America, regional"
+CAF,2022,1,2,0,400000000,436829173.23,,250000000,273018233.27,,,,,,,,,,"America, regional"
+CAF,2023,2,3,0,335000000,352623947.54,,194900000,205153454.85,,,,,,,,,,"America, regional; South America, regional"
+CAF,2024,0,1,0,500000000,513162190.35,,500000000,513162190.35,,,,,,,,,,
+CAF,2025,0,1,0,797000000,797000000,,797000000,797000000,,,,,,,,,,
+CDB,2002,0,1,0,128811000,219861434.46,,128811000,219861434.46,,,,,,,,,,
+CDB,2003,0,1,0,197550000,330660106.36,,197550000,330660106.36,,,,,,,,,,
+CDB,2004,0,1,0,123644000,201535795.39,,123644000,201535795.39,,,,,,,,,,
+CDB,2005,0,1,0,152790000,241472871.03,,152790000,241472871.03,,,,,,,,,,
+CDB,2006,0,1,0,127723000,195817828.25,,127723000,195817828.25,,,,,,,,,,
+CDB,2007,0,1,0,205584000,306874874.2,,205584000,306874874.2,,,,,,,,,,
+CDB,2008,0,1,0,348191000,509917654.93,,348191000,509917654.93,,,,,,,,,,
+CDB,2009,0,1,0,173710000,252834398.91,,173710000,252834398.91,,,,,,,,,,
+CDB,2010,0,1,0,300507000,432136388.24,,300507000,432136388.24,,,,,,,,,,
+CDB,2011,0,1,0,76870000,108306696.58,,76870000,108306696.58,,,,,,,,,,
+CDB,2012,0,1,0,124193000,171783101.88,,124193000,171783101.88,,,,,,,,,,
+CDB,2013,1,2,0,79359000,107931957.95,,59952000,81537528.74,,,,,,,,,,Regional
+CDB,2014,0,1,0,178463000,238564539.46,,178463000,238564539.46,,,,,,,,,,
+CDB,2015,1,2,0,118125071,156454177.9,,76292071,101047247.19,,,,,,,,,,
+CDB,2017,0,1,0,85816269,110611163.6,,85816269,110611163.6,,,,,,,,,,
+CDB,2018,0,1,0,151806400,191285472.97,,151806400,191285472.97,,,,,,,,,,
+CDB,2019,0,1,0,117812322,146040869.98,,117812322,146040869.98,,,,,,,,,,
+CDB,2020,0,1,0,108637650,132881298.78,,108637650,132881298.78,,,,,,,,,,
+CDB,2021,1,2,0,84347791,98692252.34,,75851691,88751277.77,,,,,,,,,,Regional
+CDB,2022,1,2,0,55641020,60764051.91,,47011020,51339462.5,,,,,,,,,,Regional
+CDB,2023,0,1,0,349100000,367465731.6,,349100000,367465731.6,,,,,,,,,,
+CDB,2024,0,1,0,303500000,311489449.54,,303500000,311489449.54,,,,,,,,,,
+CDB,2025,0,1,0,464600000,464600000,,464600000,464600000,,,,,,,,,,
+CEB,2005,2,2,0,36825072.06,58199200.71,,,,,,,,,,,,,Serbia and Montenegro
+CEB,2026,1,1,1,,,,,,,,,,,,,,,
+EBID,2022,0,1,0,648889164.14,708634292.73,,,,,648889164.14,708634292.73,,,,,,,
+EBID,2023,0,1,0,612786278.56,645024228.49,,,,,612786278.56,645024228.49,,,,,,,
+EBID,2024,0,1,0,644100158.08,661055695.86,,,,,644100158.08,661055695.86,,,,,,,
+EBID,2025,0,1,0,1406372695.04,1406372695.04,,,,,1406372695.04,1406372695.04,,,,,,,
+EDB,2014,0,1,0,507970000,679040636.48,,,,,507970000,679040636.48,,,,,,,
+EDB,2015,0,1,0,59211000,78423727.06,,,,,59211000,78423727.06,,,,,,,
+EDB,2016,0,1,0,793802000,1041474752.76,,,,,793802000,1041474752.76,,,,,,,
+EDB,2017,0,1,0,641606000,826985221.58,,,,,641606000,826985221.58,,,,,,,
+EDB,2018,0,1,0,1630000000,2053901027.46,,,,,1630000000,2053901027.46,,,,,,,
+EDB,2023,0,1,0,1710000000,1799961045.64,,,,,1710000000,1799961045.64,,,,,,,
+EDB,2024,0,1,0,2384000000,2446757323.61,,,,,2384000000,2446757323.61,,,,,,,
+EDB,2025,0,1,0,2609000000,2609000000,,,,,2609000000,2609000000,,,,,,,
+EIB,2002,1,1,0,28367211.76,48418658.88,,,,,,,,,,,0,0,Regional - Central America
+EIB,2003,10,10,0,201885453.66,337916808.81,,,,,,,,,,,0,0,Mediterranean Countries; Regional - Africa; Regional - Caribbean; Regional - Central Africa; Regional - Central America; Regional - East Africa; Regional - Indian Ocean; Regional - Southern Africa; Regional - West Africa
+EIB,2004,5,5,0,157295097.16,256386015.64,,,,,,,,,,,0,0,"Africa, Caribbean and Pacific; Mediterranean Countries; Regional - Caribbean; Regional - West Africa"
+EIB,2005,7,7,0,191895136.92,303275539.28,,,,,,,,,,,0,0,"Africa, Caribbean and Pacific; Laos; Regional - Andean Countries; Regional - Caribbean; Regional - Pacific; Regional - West Africa"
+EIB,2006,11,11,0,253616139.95,388830216.45,,,,,,,,,,,0,0,Mediterranean Countries; Regional - Africa; Regional - Caribbean; Regional - Central Africa; Regional - East Africa; Regional - North Africa; Regional - Pacific; Regional - West Africa
+EIB,2007,8,8,0,245952940.18,367133520.01,,,,,,,,,,,0,0,Mediterranean Countries; Regional - Africa; Regional - Caribbean; Regional - Central Africa; Regional - West Africa
+EIB,2008,8,8,0,193477536.05,283343370.36,,,,,,,,,,,0,0,Mediterranean Countries; Regional - Africa; Regional - Caribbean; Regional - Pacific
+EIB,2009,14,14,0,416578050.46,606328138.8,,,,,,,,,,,0,0,"Africa, Caribbean and Pacific; Mediterranean Countries; Regional - Africa; Regional - Central Africa; Regional - West Africa"
+EIB,2010,9,9,0,442197943.17,635891417,,,,,,,,,,,0,0,"Africa, Caribbean and Pacific; Mediterranean Countries; Regional - Africa; Regional - West Africa"
+EIB,2011,9,9,0,503887801.56,709957372.64,,,,,,,,,,,0,0,"Africa, Caribbean and Pacific; Regional - Africa; Regional - Caribbean; Regional - Central America; Regional - East Africa; Regional - Latin America; Regional - North Africa; Regional - West Africa"
+EIB,2012,8,8,0,290362239.84,401627517.08,,,,,,,,,,,0,0,"Africa, Caribbean and Pacific; Regional - Africa; Regional - East Africa; Regional - North Africa; Regional - West Africa"
+EIB,2013,11,11,0,877886023.91,1193966121.27,,,,,,,,,,,0,0,"Africa, Caribbean and Pacific; Mediterranean Countries; Regional - Africa; Regional - Central America; Regional - East Africa; Regional - Latin America; Regional - North Africa"
+EIB,2014,10,10,0,8396124956.88,11223714067.13,,,,,,,,7971004705.88,10655424747.25,,1,0,"Africa, Caribbean and Pacific; EU Countries; Regional - Africa; Regional - Caribbean; Regional - East Africa; Regional - North Africa; Regional - Southern Africa; Regional - West Africa"
+EIB,2015,16,16,0,2113622056.64,2799448063.51,,,,,,,,1724183032.03,2283644247.06,,4,0,"Africa, Caribbean and Pacific; EU Countries; Laos; Mediterranean Countries; Regional - Africa; Regional - Caribbean"
+EIB,2016,20,20,0,2264723768.85,2971336211.34,,,,,,,,2114184945.51,2773828036.99,,12,0,"Africa, Caribbean and Pacific; EU Countries; Regional - Africa"
+EIB,2017,40,40,0,9891535354.96,12749496665.05,,,,,,,,9149287848.23,11792791586.19,,22,0,"Africa, Caribbean and Pacific; EU Countries; Mediterranean Countries; Regional - Africa; Regional - Caribbean; Regional - East Africa; Regional - Latin America; Regional - West Africa"
+EIB,2018,44,44,0,4870455780.4,6137076154.35,,,,,,,,3101186542.75,3907687255.53,,15,0,"Africa, Caribbean and Pacific; EU Countries; Laos; Mediterranean Countries; Regional - Africa; Regional - Asia; Regional - Central Africa; Regional - East Africa; Regional - Latin America; Regional - Southern Africa; Regional - West Africa"
+EIB,2019,47,47,0,4547305458.86,5636867468.54,,,,,,,,3585676854.9,4444826809.85,,21,0,"Africa, Caribbean and Pacific; EU Countries; Laos; Mediterranean Countries; Regional - Africa; Regional - Central Africa; Regional - Latin America; Regional - West Africa"
+EIB,2020,39,39,0,16661328860.83,20379481868.52,,,,,,,,14630389959.52,17895317318.31,,21,0,"Africa, Caribbean and Pacific; EU Countries; Mediterranean Countries; Regional - Africa; Regional - Central Africa; Regional - East Africa; Regional - West Africa"
+EIB,2021,42,42,0,5737177559.08,6712860747.85,,,,,,,,3023084232.56,3537199829.23,,12,0,"Africa, Caribbean and Pacific; EU Countries; Laos; Mediterranean Countries; Regional - Africa; Regional - Asia; Regional - East Africa; Regional - Latin America; Regional - Southern Africa; Regional - West Africa"
+EIB,2022,55,55,0,22942875994.41,25055293880.62,,,,,,,,17840855342.65,19483515222.78,,23,0,"Africa, Caribbean and Pacific; EU Countries; Mediterranean Countries; Regional - Africa; Regional - Asia; Regional - Caribbean; Regional - Latin America; Regional - North Africa; Regional - West Africa"
+EIB,2023,46,46,0,15795172109.8,16626137138.52,,,,,,,,14634970872.57,15404899108.05,,24,0,EU Countries; Mediterranean Countries; Regional - Africa; Regional - Latin America; Regional - West Africa
+EIB,2024,42,42,0,18956811529.61,19455837853.34,,,,,,,,17864689636.67,18334966527.93,,23,0,EU Countries; Laos; Mediterranean Countries; Regional - Africa; Regional - Caribbean; Regional - Central Asia; Regional - East Africa; Regional - Latin America; Regional - West Africa
+EIB,2025,44,44,0,19739675424.73,19739675424.73,,,,,,,,17836783821.59,17836783821.59,,29,0,"Africa, Caribbean and Pacific; EU Countries; Mediterranean Countries; Regional - Africa; Regional - Asia; Regional - Central America; Regional - Latin America; Regional - North Africa"
+EIB,2026,33,33,33,,,,,,,,,,,,,24,24,EU Countries; Regional - Africa; Regional - Central Asia; Regional - Latin America
+ETDB,2015,0,1,0,123122058.6,163072583.12,,,,,123122058.6,163072583.12,,,,,,,
+ETDB,2016,0,1,0,165405768.13,217013728.19,,,,,165405768.13,217013728.19,,,,,,,
+ETDB,2017,0,1,0,99829867.1,128673710.6,,,,,99829867.1,128673710.6,,,,,,,
+ETDB,2018,0,1,0,36811578.2,46384870.11,,,,,36811578.2,46384870.11,,,,,,,
+ETDB,2019,0,1,0,89808102.8,111326669.75,,,,,89808102.8,111326669.75,,,,,,,
+ETDB,2020,0,1,0,196396135.23,240224024.77,,,,,196396135.23,240224024.77,,,,,,,
+ETDB,2021,0,1,0,99715595.42,116673555.86,,,,,99715595.42,116673555.86,,,,,,,
+ETDB,2022,0,1,0,224742051.65,245434711.53,,,,,224742051.65,245434711.53,,,,,,,
+ETDB,2023,0,1,0,154747378.5,162888452.17,,,,,154747378.5,162888452.17,,,,,,,
+ETDB,2024,0,1,0,150013021.69,153962021.58,,,,,150013021.69,153962021.58,,,,,,,
+FONPLATA,2008,0,1,0,1200000,1757372.21,,1200000,1757372.21,,,,,,,,,,
+IBRD,2005,1,1,0,1360805,2150647.88,,,,,,,,,,,,,OECS Countries
+IBRD,2009,1,1,0,1196800,1741938.91,,,,,,,,,,,,,Africa
+IBRD,2011,1,1,0,10000000,14089592.37,,,,,,,,,,,,,Western Balkans
+IBRD,2016,2,2,0,819900000,1075715543.41,,,,,,,,,,,,,Africa; Europe and Central Asia
+IBRD,2017,5,5,0,22370000,28833364.1,,,,,,,,,,,,,Eastern and Southern Africa; OECS Countries
+IBRD,2018,2,2,0,27000000,34021673.46,,,,,,,,,,,,,Eastern and Southern Africa; OECS Countries
+IBRD,2019,2,2,0,150000000,185940911.15,,,,,,,,,,,,,Western Balkans; Western and Central Africa
+IBRD,2020,1,1,0,174430000,213355912.49,,,,,,,,,,,,,Western Balkans
+IBRD,2022,1,1,0,15000000,16381094,,,,,,,,,,,,,Western Balkans
+IBRD,2023,2,2,0,130530000,137397026.49,,,,,,,,,,,,,Western Balkans; Western and Central Africa
+IBRD,2024,1,1,0,90000000,92369194.26,,,,,,,,,,,,,Western and Central Africa
+IBRD,2025,1,1,0,159300000,159300000,,,,,,,,,,,,,Eastern and Southern Africa
+IBRD,2026,1,1,0,407000000,,,,,,,,,,,,,,Central Africa
+ICD,2014,0,1,0,609000000,814094823.74,,,,,609000000,814094823.74,,,,,,,
+ICD,2015,0,1,0,631000000,835746259.61,,,,,631000000,835746259.61,,,,,,,
+ICD,2016,0,1,0,764000000,1002374283.65,,,,,764000000,1002374283.65,,,,,,,
+ICD,2017,0,1,0,841500000,1084634595,,,,,841500000,1084634595,,,,,,,
+ICD,2018,0,1,0,473200000,596261328.95,,,,,473200000,596261328.95,,,,,,,
+ICD,2019,0,1,0,147500000,182841895.96,,,,,147500000,182841895.96,,,,,,,
+ICD,2020,0,1,0,306600000,375021055.83,,,,,306600000,375021055.83,,,,,,,
+ICD,2021,0,1,0,243600000,285027413.1,,,,,243600000,285027413.1,,,,,,,
+ICD,2022,0,1,0,525800000,574211948.21,,,,,525800000,574211948.21,,,,,,,
+ICD,2023,0,1,0,531700000,559672098.23,,,,,531700000,559672098.23,,,,,,,
+ICD,2024,0,1,0,663000000,680453064.41,,,,,663000000,680453064.41,,,,,,,
+ICD,2025,0,1,0,555600000,555600000,,,,,555600000,555600000,,,,,,,
+IDA,2002,1,1,0,14500000,24749367.68,,,,,,,,,,,,,Western and Central Africa
+IDA,2003,3,3,0,577630000,966839773.4,,,,,,,,,,,,,Africa; Eastern and Southern Africa; Western and Central Africa
+IDA,2004,6,6,0,354690000,578133441.72,,,,,,,,,,,,,Africa; Caribbean; Western and Central Africa
+IDA,2005,6,6,0,106854000,168874547.82,,,,,,,,,,,,,Africa; Central America; Central Asia; OECS Countries; Western and Central Africa
+IDA,2006,6,6,0,647570000,992818451.19,,,,,,,,,,,,,Africa; Western and Central Africa
+IDA,2007,8,8,0,1780050000,2657077495.39,,,,,,,,,,,,,Africa; Central Africa; Eastern and Southern Africa; OECS Countries; Western and Central Africa
+IDA,2008,4,4,0,271200000,397166118.64,,,,,,,,,,,,,Africa; Eastern and Southern Africa; OECS Countries; Western and Central Africa
+IDA,2009,11,11,0,987120000,1436750284.12,,,,,,,,,,,,,Africa; Central Africa; Eastern and Southern Africa; OECS Countries; Western and Central Africa
+IDA,2010,4,4,0,775660000,1115417979.97,,,,,,,,,,,,,Africa; Eastern and Southern Africa; Western and Central Africa
+IDA,2011,23,23,0,1278770000,1801734804.03,,,,,,,,,,,,,Africa; Central Africa; Central Asia; Eastern and Southern Africa; OECS Countries; South Asia; Western and Central Africa
+IDA,2012,13,13,0,2239080000,3097083634.07,,,,,,,,,,,,,Africa; Caribbean; Central Africa; Eastern and Southern Africa; Western and Central Africa
+IDA,2013,9,9,0,1089100000,1481227024.09,,,,,,,,,,,,,Africa; Eastern and Southern Africa; Pacific Islands; Western and Central Africa
+IDA,2014,17,17,0,2914430000,3895931653.77,,,,,,,,,,,,,Africa; Central Asia; Eastern and Southern Africa; Multi-Regional; OECS Countries; Pacific Islands; Western and Central Africa
+IDA,2015,17,17,0,1244582000,1648422743.69,,,,,,,,,,,,,Africa; Central Asia; Eastern and Southern Africa; Pacific Islands; Western and Central Africa
+IDA,2016,11,11,0,1187000000,1557353762.69,,,,,,,,,,,,,Africa; Eastern and Southern Africa; Western and Central Africa
+IDA,2017,15,15,0,1059881632,1366113231.93,,,,,,,,,,,,,Africa; Eastern and Southern Africa; OECS Countries; Pacific Islands; Southern Africa; Western and Central Africa
+IDA,2018,20,20,0,1824769277,2299322388.27,,,,,,,,,,,,,Central Asia; Eastern and Southern Africa; OECS Countries; Pacific Islands; Western and Central Africa
+IDA,2019,12,12,0,2031600000,2518383700.58,,,,,,,,,,,,,Eastern and Southern Africa; Multi-Regional; OECS Countries; Southern Africa; Western and Central Africa
+IDA,2020,21,21,0,3262167044,3990154367.7,,,,,,,,,,,,,Caribbean; Central Asia; Eastern and Southern Africa; OECS Countries; Pacific 1; South Asia; Western and Central Africa
+IDA,2021,11,11,0,2848482000,3332904169.66,,,,,,,,,,,,,Eastern and Southern Africa; Southern Africa; Western and Central Africa
+IDA,2022,25,25,0,5426200000,5925806149.49,,,,,,,,,,,,,Caribbean; Central Asia; DRC - Angola; East Asia and Pacific; Eastern and Southern Africa; Middle East and North Africa; OECS Countries; Western and Central Africa
+IDA,2023,22,22,0,5831800000,6138603991.79,,,,,,,,,,,,,Central Africa; Eastern and Southern Africa; Horn of Africa; Multi-Regional; Pacific 2; Southwest Indian Ocean; Western and Central Africa
+IDA,2024,16,16,0,1255600000,1288652892.43,,,,,,,,,,,,,Caribbean; Central Asia; East Asia and Pacific; Eastern and Southern Africa; Southwest Indian Ocean; Western and Central Africa
+IDA,2025,31,31,0,2301667044,2301667044,,,,,,,,,,,,,Caribbean; Central Asia; East Asia and Pacific; Eastern and Southern Africa; Pacific 1; Western and Central Africa
+IDA,2026,35,35,0,2707330000,,,,,,,,,,,,,,Central Africa; Central Asia; DRC - Angola; Eastern and Southern Africa; Pacific 1; West Africa II; Western and Central Africa
+IDB,2002,159,159,0,68453877,116840701.43,,,,,,,,,,,,,Regional
+IDB,2003,140,140,0,91700098,153488049.54,,,,,,,,,,,,,Regional
+IDB,2004,180,180,0,106953157,174330251.1,,,,,,,,,,,,,Regional
+IDB,2005,180,180,0,152589684,241156287.01,,,,,,,,,,,,,Regional
+IDB,2006,144,144,0,136830886,209781534.49,,,,,,,,,,,,,Regional
+IDB,2007,162,162,0,268116322,400216761.09,,,,,,,,,,,,,Regional
+IDB,2008,181,181,0,216110523,316488855.6,,,,,,,,,,,,,Regional
+IDB,2009,150,150,0,180200988,262282012.98,,,,,,,,,,,,,Regional
+IDB,2010,153,153,0,213185059.72,306565310.39,,,,,,,,,,,,,Regional
+IDB,2011,106,106,0,536043304.69,755263165.8,,,,,,,,,,,,,Regional
+IDB,2012,145,145,0,532932499,737149418.86,,,,,,,,,,,,,Regional
+IDB,2013,186,186,0,576487282,784049711.62,,,,,,,,,,,,,Regional
+IDB,2014,171,171,0,127044020,169829029.66,,,,,,,,,,,,,Regional
+IDB,2015,175,175,0,232596150,308068720.16,,,,,,,,,,,,,Regional
+IDB,2016,160,160,0,159625327,209429741.78,,,,,,,,,,,,,Regional
+IDB,2017,158,158,0,496011974,639324713.65,,,,,,,,,,,,,Regional
+IDB,2018,180,180,0,335868598,423215250.69,,,,,,,,,,,,,Regional
+IDB,2019,182,182,0,462540300.12,573367765.57,,,,,,,,,,,,,Regional
+IDB,2020,192,192,0,193754771.18,236993212.29,,,,,,,,,,,,,Regional
+IDB,2021,211,211,0,292958690.12,342780203.46,,,,,,,,,,,,,Regional
+IDB,2022,166,166,0,276333098.02,301775896.89,,,,,,,,,,,,,Regional
+IDB,2023,168,168,0,289768622,305013001.19,,,,,,,,,,,,,Regional
+IDB,2024,232,232,0,159131829.81,163320876.74,,,,,,,,,,,,,Regional
+IDB,2025,221,221,0,157241364.13,157241364.13,,,,,,,,,,,,,Regional
+IDB,2026,195,195,0,249621409,,,,,,,,,,,,,,Regional
+IDB Invest,2002,5,5,0,40000000,68274117.72,,,,,,,,,,,,,
+IDB Invest,2003,1,1,0,30000000,50214139.16,,,,,,,,,,,,,
+IDB Invest,2004,2,2,0,40000000,65198730.36,,,,,,,,,,,,,
+IDB Invest,2005,3,3,0,41000000,64797353.96,,,,,,,,,,,,,
+IDB Invest,2006,3,3,0,31000000,47527482.72,,,,,,,,,,,,,
+IDB Invest,2007,2,2,0,25000000,37317455.9,,,,,,,,,,,,,
+IDB Invest,2008,3,3,0,8500000,12448053.13,,,,,,,,,,,,,
+IDB Invest,2009,2,2,0,18000000,26198947.56,,,,,,,,,,,,,
+IDB Invest,2010,3,3,0,17500000,25165426.41,,,,,,,,,,,,,
+IDB Invest,2011,2,2,0,15000000,21134388.56,,,,,,,,,,,,,
+IDB Invest,2012,1,1,0,3900000,5394459.41,,,,,,,,,,,,,
+IDB Invest,2014,3,3,0,62000000,82879932.79,,,,,,,,,,,,,
+IDB Invest,2015,2,2,0,4000000,5297916.07,,,,,,,,,,,,,
+IDB Invest,2016,1,1,0,10200000,13382483.89,,,,,,,,,,,,,
+IDB Invest,2017,7,7,0,507810000,654531543.3,,,,,,,,,,,,,
+IDB Invest,2018,7,7,0,243000000,306195061.14,,,,,,,,,,,,,
+IDB Invest,2019,3,3,0,112000000,138835880.33,,,,,,,,,,,,,
+IDB Invest,2020,12,12,0,275740000,337274318.11,,,,,,,,,,,,,
+IDB Invest,2021,11,11,0,201250000,235475233.53,,,,,,,,,,,,,
+IDB Invest,2022,20,20,0,421859900,460701778.33,,,,,,,,,,,,,
+IDB Invest,2023,11,11,0,192668000,202804032,,,,,,,,,,,,,
+IDB Invest,2024,14,14,0,542314200,556590285.47,,,,,,,,,,,,,
+IDB Invest,2025,11,11,0,331700000,331700000,,,,,,,,,,,,,
+IDB Invest,2026,8,8,0,166032100,,,,,,,,,,,,,,
+IFC,2002,13,13,0,361730000,617419915.13,,,,,,,,,,,,,Africa Region; Central America Subregion; Central Asia and Turkiye Region; Central Europe Subregion; East Asia and Pacific Region; Eastern Europe Subregion; Latin America and the Caribbean Region; World Region
+IFC,2003,11,11,0,340650000,570181550.14,,,,,,,,,,,,,Africa Region; Caribbean Subregion; East Asia and Pacific Region; World Region
+IFC,2004,17,17,0,7544630000,12297507424.28,,,,,,,,,,,,,Africa Region; Central Europe Subregion; East Asia and Pacific Region; Eastern Europe Subregion; Latin America and the Caribbean Region; South Asia Region; Southern Europe Subregion; World Region
+IFC,2005,22,22,0,1019660000,1611494388.86,,,,,,,,,,,,,"Africa Region; Central America Subregion; Central Asia and Turkiye Region; Central Europe Subregion; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Southeast Asia Subregion; Southern Europe Subregion; World Region"
+IFC,2006,25,25,0,1108880000,1700073388.45,,,,,,,,,,,,,"Africa Region; Central Europe Subregion; East Asia and Pacific Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; South Asia Region; Southern Europe Subregion; World Region"
+IFC,2007,18,18,0,879260000,1312469851.12,,,,,,,,,,,,,"Africa Region; Caribbean Subregion; Central America Subregion; Central Asia and Turkiye Region; Eastern Africa Region; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Southern Africa Region; Western Africa Region; World Region"
+IFC,2008,31,31,0,4190650000,6137109863.89,,,,,,,,,,,,,"Africa Region; Central America Subregion; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Southern Africa Region; Southern Europe Subregion; World Region"
+IFC,2009,29,29,0,2775620000,4039906823.51,,,,,,,,,,,,,"Africa Region; East Asia and Pacific Region; Eastern Africa Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Southern Europe Subregion; Western Africa Region; World Region"
+IFC,2010,69,69,0,3294060000,4736938544.09,,,,,,,,,,,,,"Africa Region; Cen Afr, and Anglophne W Africa Region; East Asia and Pacific Region; Eastern Africa Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; South Asia Region; Southern Africa Region; Southern Europe Subregion; Western Africa Region; World Region"
+IFC,2011,28,28,0,1635470000,2304310564.04,,,,,,,,,,,,,"Africa Region; Caribbean Subregion; Central America Subregion; East Asia and Pacific Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Southern Europe Subregion; Western Africa Region; World Region"
+IFC,2012,37,37,0,2358540000,3262320075.34,,,,,,,,,,,,,"Africa Region; Central America Subregion; East Asia and Pacific Region; Eastern Africa Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Southeast Asia Subregion; Southern Africa Region; Southern Europe Subregion; World Region"
+IFC,2013,40,40,0,1666750000,2266858086.87,,,,,,,,,,,,,"Africa Region; Caribbean Subregion; Central America Subregion; East Asia and Pacific Region; Eastern Africa Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; South Asia Region; Southern Africa Region; World Region"
+IFC,2014,39,39,0,2342180000,3130963241.87,,,,,,,,,,,,,"Africa Region; Country Name Pending; East Asia and Pacific Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Western Africa Region; World Region"
+IFC,2015,34,34,0,2175810000,2881814689.55,,,,,,,,,,,,,"Africa Region; Central America Subregion; Eastern Africa Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Southern Africa Region; Southern Europe Subregion; Western Africa Region; World Region"
+IFC,2016,33,33,0,2922160000,3833897953.81,,,,,,,,,,,,,"Africa Region; Caribbean Subregion; Central America Subregion; East Asia and Pacific Region; Eastern Africa Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Western Africa Region; World Region"
+IFC,2017,56,56,0,1873340000,2414604126.2,,,,,,,,,,,,,"Africa Region; Central America Subregion; Central Asia and Turkiye Region; Central Europe Subregion; East Asia and Pacific Region; Eastern Africa Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Southeast Asia Subregion; Southern Africa Region; Western Africa Region; World Region"
+IFC,2018,23,23,0,2173090000,2738228088.18,,,,,,,,,,,,,"Africa Region; East Asia and Pacific Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Western Africa Region; World Region"
+IFC,2019,31,31,0,2058280000,2551456390.63,,,,,,,,,,,,,"Africa Region; Central Europe Subregion; East Asia and Pacific Region; Eastern Europe Subregion; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; South Asia Region; Southern Europe Subregion; Western Africa Region; World Region"
+IFC,2020,32,32,0,2643450000,3233364024.91,,,,,,,,,,,,,Africa Region; Central America Subregion; Central Europe Subregion; East Asia and Pacific Region; Latin America and the Caribbean Region; North Africa and Horn of Africa Region; Southern Europe Subregion; World Region
+IFC,2021,36,36,0,3018300000,3531601974.44,,,,,,,,,,,,,Africa Region; Central America Subregion; Central Europe Subregion; East Asia and Pacific Region; Eastern Europe Subregion; Latin America and the Caribbean Region; North Africa and Horn of Africa Region; Southern Europe Subregion; Western Africa Region; World Region
+IFC,2022,50,50,0,5945380000,6492788574.89,,,,,,,,,,,,,"Africa Region; Central Europe Subregion; East Asia and Pacific Region; Eastern Africa Region; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; Southern Africa Region; Southern Europe Subregion; Western Africa Region; World Region"
+IFC,2023,48,48,0,3987290000,4197056536.65,,,,,,,,,,,,,"Africa Region; Cen Afr, and Anglophne W Africa Region; Central Europe Subregion; East Asia and Pacific Region; Eastern Europe Subregion; Latin America and the Caribbean Region; North Africa and Horn of Africa Region; South Asia Region; Southeast Asia Subregion; Southern Europe Subregion; Western Africa Region; World Region"
+IFC,2024,48,48,0,6985670000,7169563436.56,,,,,,,,,,,,,Africa Region; Central Asia and Turkiye Region; East Asia and Pacific Region; Eastern Europe Subregion; Europe Region; Latin America and the Caribbean Region; South Asia Region; Southeast Asia Subregion; Southern Europe Subregion; Unknown; World Region
+IFC,2025,47,47,0,3361450000,3361450000,,,,,,,,,,,,,Africa Region; Caribbean Subregion; Central America Subregion; Central Europe Subregion; East Asia and Pacific Region; Eastern Africa Region; Eastern Europe Subregion; Latin America and the Caribbean Region; North Africa and Horn of Africa Region; South Asia Region; Southeast Asia Subregion; Western Africa Region; World Region
+IFC,2026,70,70,0,6421480000,,,,,,,,,,,,,,"Africa Region; Caribbean Subregion; Central Asia and Turkiye Region; Central Europe Subregion; East Asia and Pacific Region; Eastern Europe Subregion; Europe Region; Federal Republic of Somalia; Latin America and the Caribbean Region; Middle East, Pakistan, and Afg Region; North Africa and Horn of Africa Region; Southeast Asia Subregion; Southern Europe Subregion; Western Africa Region; World Region"
+IsDB,2003,1,1,0,287680,481520.12,,,,,,,,,,,,,Multi-National Projects
+IsDB,2018,1,1,0,100000000,126006198,,,,,,,,,,,,,"Developing countries, unspecified"
+IsDB,2020,1,1,0,200000000,244632130.35,,,,,,,,,,,,,"Developing countries, unspecified"
+IsDB,2021,2,2,0,150000000,175509490.82,,,,,,,,,,,,,"Developing countries, unspecified"
+IsDB,2022,1,1,0,250000000,273018233.27,,,,,,,,,,,,,"Developing countries, unspecified"
+IsDB,2023,2,2,0,403189791.82,424401122.39,,,,,,,,,,,,,"Developing countries, unspecified"
+IsDB,2024,2,2,0,208830507.37,214327841.15,,,,,,,,,,,,,"Developing countries, unspecified"
+IsDB,2025,1,1,0,300000000,300000000,,,,,,,,,,,,,"Developing countries, unspecified"
+IsDB,2026,1,1,0,200000000,,,,,,,,,,,,,,"Developing countries, unspecified"
+MIGA,2020,1,1,0,405123161.4,495530710.14,,,,,,,,,,,,,Regional Development Bank
+MIGA,2024,1,1,0,381917511.57,391971253.54,,,,,,,,,,,,,Regional Development Bank
+MIGA,2025,1,1,0,532442867.66,532442867.66,,,,,,,,,,,,,Regional Development Bank
+NIB,2009,2,2,0,97634769.54,142107122.62,,,,,,,,,,,,,International
+NIB,2010,1,1,0,29298338.33,42131724.41,,,,,,,,,,,,,International
+NIB,2011,2,2,0,92286633.27,130028104.43,,,,,,,,,,,,,International
+NIB,2014,1,1,0,61243886.16,81869180.15,,,,,,,,,,,,,International
+NIB,2017,1,1,0,33890435.29,43682398.76,,,,,,,,,,,,,International
+NIB,2018,1,1,0,118095450.98,148807587.8,,,,,,,,,,,,,Multilateral
+NIB,2019,1,1,0,55973725.49,69385370.12,,,,,,,,,,,,,Multilateral
+NIB,2023,1,1,0,27031715.69,28453821.78,,,,,,,,,,,,,Multilateral
+NIB,2026,1,1,1,,,,,,,,,,,,,,,Multilateral
+OPEC Fund,2009,34,34,0,307406274,447428936.18,,,,,,,,,,,,,"Africa, regional; Asia, regional; Bilateral, unspecified; Caribbean & Central America, regional; Central Asia, regional; Middle East, regional; South of Sahara, regional"
+OPEC Fund,2010,26,26,0,332055000,477503180.97,,,,,,,,,,,,,"Africa, regional; Asia, regional; Bilateral, unspecified; South America, regional"
+OPEC Fund,2011,29,29,0,88920000,125284655.36,,,,,,,,,,,,,"America, regional; Bilateral, unspecified; Caribbean & Central America, regional; Caribbean, regional; Middle East, regional; South of Sahara, regional"
+OPEC Fund,2012,26,26,0,308550000,426784730.92,,,,,,,,,,,,,"Africa, regional; America, regional; Asia, regional; Bilateral, unspecified; South & Central Asia, regional; South of Sahara, regional"
+OPEC Fund,2013,41,41,0,383778000,521956059.87,,,,,,,,,,,,,"Africa, regional; America, regional; Asia, regional; Bilateral, unspecified; Caribbean & Central America, regional; Central Asia, regional; Democratic People's Republic of Korea; Far East Asia, regional; South America, regional; South of Sahara, regional"
+OPEC Fund,2014,27,27,0,60768600,81233830.38,,,,,,,,,,,,,"Bilateral, unspecified; South & Central Asia, regional; South Asia, regional; South of Sahara, regional"
+OPEC Fund,2015,31,31,0,64760000,85773261.14,,,,,,,,,,,,,"Africa, regional; America, regional; Bilateral, unspecified; Central Asia, regional; South Asia, regional; South of Sahara, regional"
+OPEC Fund,2016,22,22,0,52960760,69484952.68,,,,,,,,,,,,,"Bilateral, unspecified; Middle East, regional; South & Central Asia, regional; South of Sahara, regional"
+OPEC Fund,2017,36,36,0,150808860,194382063.92,,,,,,,,,,,,,"Africa, regional; Bilateral, unspecified; Central Asia, regional; South & Central Asia, regional; South America, regional; South of Sahara, regional"
+OPEC Fund,2018,20,20,0,32800000,41330032.96,,,,,,,,,,,,,"Bilateral, unspecified; Middle East, regional; South America, regional; South Asia, regional; South of Sahara, regional"
+OPEC Fund,2019,5,5,0,70100000,86896385.81,,,,,,,,,,,,,"Africa, regional; Bilateral, unspecified; Eastern Africa, regional; North of Sahara, regional"
+OPEC Fund,2020,4,4,0,170000000,207937310.81,,,,,,,,,,,,,"Africa, regional; Eastern Africa, regional"
+OPEC Fund,2021,3,3,0,55569843,65020232.33,,,,,,,,,,,,,"Africa, regional; Europe, regional"
+OPEC Fund,2022,3,3,0,105000000,114667657.97,,,,,,,,,,,,,"Africa, regional; America, regional"
+OPEC Fund,2023,1,1,0,55000000,57893483.92,,,,,,,,,,,,,"Africa, regional"
+OPEC Fund,2024,2,2,0,60000000,61579462.84,,,,,,,,,,,,,"Africa, regional"
