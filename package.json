@@ -1,0 +1,30 @@
+{
+  "name": "mdb-explorer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "clean": "rm -rf src/.observablehq/cache dist build-public dist-public",
+    "build": "OBSERVABLE_TELEMETRY_DISABLE=1 observable build && node scripts/postbuild_html.js && node scripts/build_downloads.js",
+    "build:public": "node scripts/build_public.js",
+    "publish:public": "node scripts/publish_public.js",
+    "dev": "OBSERVABLE_TELEMETRY_DISABLE=1 observable preview",
+    "serve": "python3 scripts/serve_local.py",
+    "serve:public": "python3 scripts/serve_local.py --dist dist-public --port 8001",
+    "observable": "OBSERVABLE_TELEMETRY_DISABLE=1 observable",
+    "downloads": "node scripts/build_downloads.js"
+  },
+  "dependencies": {
+    "@observablehq/framework": "^1.13.0",
+    "d3-dsv": "^3.0.1",
+    "d3-time-format": "^4.1.0",
+    "hyparquet": "^1.35.3",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1"
+  }
+}

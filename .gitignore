@@ -1,0 +1,13 @@
+# Dependencies and build output
+node_modules/
+dist/
+# The public edition (npm run build:public): a staged copy of src/ and its build
+build-public/
+dist-public/
+src/.observablehq/cache/
+.venv/
+__pycache__/
+.DS_Store
+
+# Private notes and correspondence: never commit or publish
+private/

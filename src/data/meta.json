@@ -1,0 +1,1493 @@
+{
+ "built_at": "2026-12-28T22:01:31+00:00",
+ "years": [
+  2002,
+  2026
+ ],
+ "priced_last_year": 2025,
+ "eib_global_from": 2022,
+ "sources": {
+  "scraper": {
+   "path_name": "mdbs_scraper_corrected",
+   "commit": "b171667",
+   "branch": "ceb-adapter",
+   "dirty": false,
+   "projects_sha256": "93865f340679252864fe403f0dd5b5c761d4b71d706bfc209fdb5767372fb0b4"
+  },
+  "eligibility": {
+   "path_name": "mdb_eligibility",
+   "commit": "ab66371",
+   "branch": "ceb-eligibility",
+   "dirty": false
+  }
+ },
+ "scraped_at": {},
+ "vintage": {
+  "ADB": {
+   "latest_approval_date": "2026-10-31",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 7749,
+   "n_records": 7749,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "AIIB": {
+   "latest_approval_date": "2026-12-18",
+   "first_year": 2016,
+   "last_year": 2026,
+   "n_operations": 425,
+   "n_records": 425,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 11
+  },
+  "AfDB": {
+   "latest_approval_date": "2026-07-17",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 3917,
+   "n_records": 3917,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "Arab Fund": {
+   "latest_approval_date": null,
+   "first_year": 2008,
+   "last_year": 2020,
+   "n_operations": 493,
+   "n_records": 493,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 13
+  },
+  "BADEA": {
+   "latest_approval_date": "2022-01-01",
+   "first_year": 2002,
+   "last_year": 2024,
+   "n_operations": 115,
+   "n_records": 136,
+   "n_unlisted": 21,
+   "unlisted_years": 21,
+   "usd_nominal_unlisted": 12066134000.0,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 23
+  },
+  "BDEAC": {
+   "latest_approval_date": null,
+   "first_year": 2023,
+   "last_year": 2025,
+   "n_operations": 0,
+   "n_records": 5,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 2,
+   "country_total_years": 1,
+   "n_years": 3
+  },
+  "BOAD": {
+   "latest_approval_date": null,
+   "first_year": 2008,
+   "last_year": 2023,
+   "n_operations": 0,
+   "n_records": 16,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 16
+  },
+  "BSTDB": {
+   "latest_approval_date": null,
+   "first_year": 2002,
+   "last_year": 2023,
+   "n_operations": 0,
+   "n_records": 22,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 22
+  },
+  "CABEI": {
+   "latest_approval_date": "2026-08-19",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 500,
+   "n_records": 500,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "CAF": {
+   "latest_approval_date": "2026-06-03",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 532,
+   "n_records": 841,
+   "n_unlisted": 309,
+   "unlisted_years": 24,
+   "usd_nominal_unlisted": 185379286742.0,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "CDB": {
+   "latest_approval_date": "2023-06-01",
+   "first_year": 2002,
+   "last_year": 2025,
+   "n_operations": 96,
+   "n_records": 119,
+   "n_unlisted": 23,
+   "unlisted_years": 23,
+   "usd_nominal_unlisted": 3978415423.0,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 24
+  },
+  "CEB": {
+   "latest_approval_date": "2026-11-20",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 967,
+   "n_records": 967,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "EADB": {
+   "latest_approval_date": null,
+   "first_year": 2014,
+   "last_year": 2025,
+   "n_operations": 0,
+   "n_records": 39,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 39,
+   "country_total_years": 12,
+   "n_years": 12
+  },
+  "EBID": {
+   "latest_approval_date": null,
+   "first_year": 2022,
+   "last_year": 2025,
+   "n_operations": 0,
+   "n_records": 4,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 4
+  },
+  "EBRD": {
+   "latest_approval_date": "2026-11-27",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 8413,
+   "n_records": 8413,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "EDB": {
+   "latest_approval_date": null,
+   "first_year": 2014,
+   "last_year": 2025,
+   "n_operations": 0,
+   "n_records": 26,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 18,
+   "country_total_years": 4,
+   "n_years": 12
+  },
+  "EIB": {
+   "latest_approval_date": "2026-12-23",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 10297,
+   "n_records": 10297,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "ETDB": {
+   "latest_approval_date": null,
+   "first_year": 2015,
+   "last_year": 2024,
+   "n_operations": 0,
+   "n_records": 10,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 10
+  },
+  "FONPLATA": {
+   "latest_approval_date": "2024-12-05",
+   "first_year": 2002,
+   "last_year": 2024,
+   "n_operations": 126,
+   "n_records": 150,
+   "n_unlisted": 24,
+   "unlisted_years": 13,
+   "usd_nominal_unlisted": 890469245.0,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 21
+  },
+  "IBRD": {
+   "latest_approval_date": "2026-12-22",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 3117,
+   "n_records": 3117,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "ICD": {
+   "latest_approval_date": null,
+   "first_year": 2014,
+   "last_year": 2025,
+   "n_operations": 0,
+   "n_records": 12,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 12
+  },
+  "IDA": {
+   "latest_approval_date": "2026-12-24",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 5709,
+   "n_records": 5709,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "IDB": {
+   "latest_approval_date": "2026-12-22",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 17318,
+   "n_records": 17318,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "IDB Invest": {
+   "latest_approval_date": "2026-12-08",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 1402,
+   "n_records": 1402,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "IFAD": {
+   "latest_approval_date": null,
+   "first_year": 2002,
+   "last_year": 2024,
+   "n_operations": 5344,
+   "n_records": 5344,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 23
+  },
+  "IFC": {
+   "latest_approval_date": "2026-12-22",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 5935,
+   "n_records": 5935,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "IsDB": {
+   "latest_approval_date": "2026-09-28",
+   "first_year": 2002,
+   "last_year": 2026,
+   "n_operations": 2864,
+   "n_records": 2864,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 25
+  },
+  "MIGA": {
+   "latest_approval_date": null,
+   "first_year": 2009,
+   "last_year": 2026,
+   "n_operations": 676,
+   "n_records": 676,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 18
+  },
+  "NDB": {
+   "latest_approval_date": "2026-11-25",
+   "first_year": 2016,
+   "last_year": 2026,
+   "n_operations": 148,
+   "n_records": 148,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 11
+  },
+  "NIB": {
+   "latest_approval_date": "2026-12-23",
+   "first_year": 2007,
+   "last_year": 2026,
+   "n_operations": 1002,
+   "n_records": 1002,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 20
+  },
+  "OPEC Fund": {
+   "latest_approval_date": null,
+   "first_year": 2009,
+   "last_year": 2024,
+   "n_operations": 1488,
+   "n_records": 1488,
+   "n_unlisted": 0,
+   "unlisted_years": 0,
+   "usd_nominal_unlisted": null,
+   "n_country_totals": 0,
+   "country_total_years": 0,
+   "n_years": 16
+  }
+ },
+ "counts": {
+  "collected": 80679,
+  "pipeline_dropped": 1390,
+  "undated_dropped": 145,
+  "out_of_window": 981,
+  "other_banks": 0,
+  "kept": 79144,
+  "operations": 78633,
+  "report_totals": 134,
+  "unlisted_remainders": 377
+ },
+ "headline": {
+  "usd_nominal": 5676226230593.316,
+  "usd_2025_2002_2025": 7091057658197.885,
+  "ppp_2025_2002_2025": 14422655166185.475,
+  "n_operations": 70632,
+  "n_operations_country": 61557,
+  "n_countries": 197,
+  "n_not_priced": 931,
+  "n_banks": 27,
+  "n_other_lenders": 4
+ },
+ "last_year": {
+  "year": 2025,
+  "usd_nominal": 371415953738.14,
+  "n_operations": 3711,
+  "n_banks_lending": 22
+ },
+ "files": {
+  "projects.parquet": {
+   "rows": 42973,
+   "bytes": 2592175,
+   "sha256": "237cb94609af2be34bed3210a977f3811f23331ff349701aeab893260179eeb3"
+  },
+  "dyad.parquet": {
+   "rows": 48507,
+   "bytes": 477460,
+   "sha256": "3007a090fd1e80c71baf255a727de860915a38e37e8bec94b8fb8681cc865cc8"
+  },
+  "unallocated.parquet": {
+   "rows": 395,
+   "bytes": 17832,
+   "sha256": "a8101180d483c4b5f1724b9a84c7235783fcf30cba64283f2aecbe735b6adb47"
+  },
+  "membership.parquet": {
+   "rows": 48050,
+   "bytes": 448739,
+   "sha256": "0bc231dddedd9412db6f3a4b4c470cc0961c4ab069bbe497e954d0a2931356e7"
+  },
+  "influence.parquet": {
+   "rows": 27671,
+   "bytes": 801946,
+   "sha256": "365cc4492fec47a8fb985904d2201caa53c9ffdf33f782afecded9e21a3749ed"
+  },
+  "bank_stats.parquet": {
+   "rows": 767,
+   "bytes": 37861,
+   "sha256": "3b5f7871af2513255aa814ecbe8e6c04961907fa4828a078769a22c7f91e712b"
+  },
+  "cabei_private.parquet": {
+   "rows": 117,
+   "bytes": 3905,
+   "sha256": "5902fb42a815ee3c301e116ae448a0822439abb5d87394453021e2f85b6f6203"
+  },
+  "sector_cy.parquet": {
+   "rows": 43048,
+   "bytes": 1031512,
+   "sha256": "e000829393aefe5825752e68c225050a0dc88b2a25ccb7bdeecba469d72efd75"
+  },
+  "currency_year.parquet": {
+   "rows": 740,
+   "bytes": 27182,
+   "sha256": "a14a3bbb7dd1a19a0c7d7d29257e6e542c272588240e07fcea0c8ed20a5d24f7"
+  }
+ },
+ "splits": {
+  "ADB": {
+   "guarantee": {
+    "n": {
+     "": 558,
+     "Sovereign": 7191
+    },
+    "usd_2025": {
+     "": 37699196837.50004,
+     "Sovereign": 507598545746.93475
+    },
+    "basis_n": {
+     "bank field": 7127,
+     "bank file": 64
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "": 562,
+     "Public": 7187
+    },
+    "usd_2025": {
+     "": 39187568496.49004,
+     "Public": 506110174087.94434
+    },
+    "basis_n": {
+     "inferred": 7187
+    }
+   }
+  },
+  "AIIB": {
+   "guarantee": {
+    "n": {
+     "Non-sovereign": 196,
+     "Sovereign": 229
+    },
+    "usd_2025": {
+     "Non-sovereign": 17370013439.619995,
+     "Sovereign": 59627687307.749985
+    },
+    "basis_n": {
+     "bank field": 425
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "": 196,
+     "Public": 229
+    },
+    "usd_2025": {
+     "": 17370013439.619995,
+     "Public": 59627687307.749985
+    },
+    "basis_n": {
+     "inferred": 229
+    }
+   }
+  },
+  "AfDB": {
+   "guarantee": {
+    "n": {
+     "": 1,
+     "Non-sovereign": 431,
+     "Sovereign": 3485
+    },
+    "usd_2025": {
+     "": 0.0,
+     "Non-sovereign": 37192783615.53996,
+     "Sovereign": 228309011270.36002
+    },
+    "basis_n": {
+     "bank field": 3916
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "": 432,
+     "Public": 3485
+    },
+    "usd_2025": {
+     "": 37192783615.53996,
+     "Public": 228309011270.36002
+    },
+    "basis_n": {
+     "inferred": 3485
+    }
+   }
+  },
+  "Arab Fund": {
+   "guarantee": {
+    "n": {
+     "": 446,
+     "Non-sovereign": 20,
+     "Sovereign": 27
+    },
+    "usd_2025": {
+     "": 17493155823.029987,
+     "Non-sovereign": 213034916.89,
+     "Sovereign": 3720230855.5200005
+    },
+    "basis_n": {
+     "inferred": 20,
+     "bank field": 27
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "": 369,
+     "Private": 20,
+     "Public": 104
+    },
+    "usd_2025": {
+     "": 14107689190.379997,
+     "Private": 213034916.89,
+     "Public": 7105697488.170008
+    },
+    "basis_n": {
+     "bank field": 124
+    }
+   }
+  },
+  "BADEA": {
+   "guarantee": {
+    "n": {
+     "": 115
+    },
+    "usd_2025": {
+     "": 16004077927.630001
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 115
+    },
+    "usd_2025": {
+     "": 16004077927.630001
+    },
+    "basis_n": {}
+   }
+  },
+  "BDEAC": {
+   "guarantee": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 856966969.48
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 856966969.48
+    },
+    "basis_n": {}
+   }
+  },
+  "BOAD": {
+   "guarantee": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 16110263645.57
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 16110263645.57
+    },
+    "basis_n": {}
+   }
+  },
+  "BSTDB": {
+   "guarantee": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 12860507476.27
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 12860507476.27
+    },
+    "basis_n": {}
+   }
+  },
+  "CABEI": {
+   "guarantee": {
+    "n": {
+     "": 334,
+     "Non-sovereign": 35,
+     "Sovereign": 131
+    },
+    "usd_2025": {
+     "": 29346886584.570004,
+     "Non-sovereign": 2984068599.1699996,
+     "Sovereign": 22406596315.950012
+    },
+    "basis_n": {
+     "bank field": 166
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "": 35,
+     "Public": 465
+    },
+    "usd_2025": {
+     "": 2984068599.1699996,
+     "Public": 51753482900.52002
+    },
+    "basis_n": {
+     "bank field": 334,
+     "inferred": 131
+    }
+   }
+  },
+  "CAF": {
+   "guarantee": {
+    "n": {
+     "": 532
+    },
+    "usd_2025": {
+     "": 310054006660.46014
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 532
+    },
+    "usd_2025": {
+     "": 310054006660.46014
+    },
+    "basis_n": {}
+   }
+  },
+  "CDB": {
+   "guarantee": {
+    "n": {
+     "": 96
+    },
+    "usd_2025": {
+     "": 8198150118.719999
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 96
+    },
+    "usd_2025": {
+     "": 8198150118.719999
+    },
+    "basis_n": {}
+   }
+  },
+  "CEB": {
+   "guarantee": {
+    "n": {
+     "": 967
+    },
+    "usd_2025": {
+     "": 112461296627.48012
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 967
+    },
+    "usd_2025": {
+     "": 112461296627.48012
+    },
+    "basis_n": {}
+   }
+  },
+  "EADB": {
+   "guarantee": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 922157227.2700001
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 922157227.2700001
+    },
+    "basis_n": {}
+   }
+  },
+  "EBID": {
+   "guarantee": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 3421086912.12
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 3421086912.12
+    },
+    "basis_n": {}
+   }
+  },
+  "EBRD": {
+   "guarantee": {
+    "n": {
+     "": 974,
+     "Non-sovereign": 7439
+    },
+    "usd_2025": {
+     "": 62395861673.41003,
+     "Non-sovereign": 249662522524.89972
+    },
+    "basis_n": {
+     "inferred": 7439
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "Private": 7439,
+     "Public": 974
+    },
+    "usd_2025": {
+     "Private": 249662522524.89972,
+     "Public": 62395861673.41003
+    },
+    "basis_n": {
+     "bank field": 8413
+    }
+   }
+  },
+  "EDB": {
+   "guarantee": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 19614946733.609993
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 19614946733.609993
+    },
+    "basis_n": {}
+   }
+  },
+  "EIB": {
+   "guarantee": {
+    "n": {
+     "": 10297
+    },
+    "usd_2025": {
+     "": 2694641782314.3813
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 10297
+    },
+    "usd_2025": {
+     "": 2694641782314.3813
+    },
+    "basis_n": {}
+   }
+  },
+  "ETDB": {
+   "guarantee": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 1585654327.68
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 1585654327.68
+    },
+    "basis_n": {}
+   }
+  },
+  "FONPLATA": {
+   "guarantee": {
+    "n": {
+     "": 126
+    },
+    "usd_2025": {
+     "": 7250798539.800001
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 18,
+     "Public": 108
+    },
+    "usd_2025": {
+     "": 2790535965.72,
+     "Public": 4460262574.079999
+    },
+    "basis_n": {
+     "bank field": 108
+    }
+   }
+  },
+  "IBRD": {
+   "guarantee": {
+    "n": {
+     "Sovereign": 3117
+    },
+    "usd_2025": {
+     "Sovereign": 822237314899.7689
+    },
+    "basis_n": {
+     "bank rule": 3117
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "Public": 3117
+    },
+    "usd_2025": {
+     "Public": 822237314899.7689
+    },
+    "basis_n": {
+     "bank rule": 3117
+    }
+   }
+  },
+  "ICD": {
+   "guarantee": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 7545938766.690001
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 0
+    },
+    "usd_2025": {
+     "": 7545938766.690001
+    },
+    "basis_n": {}
+   }
+  },
+  "IDA": {
+   "guarantee": {
+    "n": {
+     "Sovereign": 5709
+    },
+    "usd_2025": {
+     "Sovereign": 711464957654.3083
+    },
+    "basis_n": {
+     "bank rule": 5709
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "Public": 5709
+    },
+    "usd_2025": {
+     "Public": 711464957654.3083
+    },
+    "basis_n": {
+     "bank rule": 5709
+    }
+   }
+  },
+  "IDB": {
+   "guarantee": {
+    "n": {
+     "Non-sovereign": 4011,
+     "Sovereign": 13307
+    },
+    "usd_2025": {
+     "Non-sovereign": 33298451560.650093,
+     "Sovereign": 333474740990.6281
+    },
+    "basis_n": {
+     "bank field": 17318
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "": 13899,
+     "Private": 422,
+     "Public": 2997
+    },
+    "usd_2025": {
+     "": 15693039626.719776,
+     "Private": 23144465161.85,
+     "Public": 327935687762.7081
+    },
+    "basis_n": {
+     "bank field": 454,
+     "inferred": 2965
+    }
+   }
+  },
+  "IDB Invest": {
+   "guarantee": {
+    "n": {
+     "Non-sovereign": 1402
+    },
+    "usd_2025": {
+     "Non-sovereign": 34902694951.06006
+    },
+    "basis_n": {
+     "bank rule": 1402
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "Private": 1400,
+     "Public": 2
+    },
+    "usd_2025": {
+     "Private": 34867910590.380066,
+     "Public": 34784360.68
+    },
+    "basis_n": {
+     "bank rule": 1400,
+     "name": 2
+    }
+   }
+  },
+  "IFAD": {
+   "guarantee": {
+    "n": {
+     "": 1844,
+     "Sovereign": 3500
+    },
+    "usd_2025": {
+     "": 4760363820.790007,
+     "Sovereign": 21296361690.15003
+    },
+    "basis_n": {
+     "bank field": 862,
+     "bank rule": 2638
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "": 1238,
+     "Public": 4106
+    },
+    "usd_2025": {
+     "": 2949988717.450002,
+     "Public": 23106736793.48997
+    },
+    "basis_n": {
+     "bank field": 2369,
+     "inferred": 1737
+    }
+   }
+  },
+  "IFC": {
+   "guarantee": {
+    "n": {
+     "Non-sovereign": 5935
+    },
+    "usd_2025": {
+     "Non-sovereign": 364862658017.34906
+    },
+    "basis_n": {
+     "bank rule": 5935
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "Private": 5898,
+     "Public": 37
+    },
+    "usd_2025": {
+     "Private": 362622948382.769,
+     "Public": 2239709634.5800004
+    },
+    "basis_n": {
+     "bank rule": 5898,
+     "name": 37
+    }
+   }
+  },
+  "IsDB": {
+   "guarantee": {
+    "n": {
+     "": 2864
+    },
+    "usd_2025": {
+     "": 194540001635.47958
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 2864
+    },
+    "usd_2025": {
+     "": 194540001635.47958
+    },
+    "basis_n": {}
+   }
+  },
+  "MIGA": {
+   "guarantee": {
+    "n": {
+     "": 109,
+     "Non-sovereign": 567
+    },
+    "usd_2025": {
+     "": 33204658542.110004,
+     "Non-sovereign": 56400487949.43
+    },
+    "basis_n": {
+     "bank rule": 567
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "": 23,
+     "Private": 567,
+     "Public": 86
+    },
+    "usd_2025": {
+     "": 2005686496.4400003,
+     "Private": 56400487949.43,
+     "Public": 31198972045.670006
+    },
+    "basis_n": {
+     "bank rule": 653
+    }
+   }
+  },
+  "NDB": {
+   "guarantee": {
+    "n": {
+     "": 3,
+     "Non-sovereign": 43,
+     "Sovereign": 102
+    },
+    "usd_2025": {
+     "": 754837.46,
+     "Non-sovereign": 6935094143.19,
+     "Sovereign": 36667126453.759995
+    },
+    "basis_n": {
+     "bank field": 145
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "": 46,
+     "Public": 102
+    },
+    "usd_2025": {
+     "": 6935848980.65,
+     "Public": 36667126453.759995
+    },
+    "basis_n": {
+     "inferred": 102
+    }
+   }
+  },
+  "NIB": {
+   "guarantee": {
+    "n": {
+     "": 1002
+    },
+    "usd_2025": {
+     "": 86553054891.12
+    },
+    "basis_n": {}
+   },
+   "recipient_sector": {
+    "n": {
+     "": 930,
+     "Public": 72
+    },
+    "usd_2025": {
+     "": 81443177552.74998,
+     "Public": 5109877338.369998
+    },
+    "basis_n": {
+     "name": 72
+    }
+   }
+  },
+  "OPEC Fund": {
+   "guarantee": {
+    "n": {
+     "": 1218,
+     "Non-sovereign": 96,
+     "Sovereign": 174
+    },
+    "usd_2025": {
+     "": 18209731955.20001,
+     "Non-sovereign": 2807491880.080001,
+     "Sovereign": 7483464425.159997
+    },
+    "basis_n": {
+     "inferred": 96,
+     "bank field": 174
+    }
+   },
+   "recipient_sector": {
+    "n": {
+     "": 1214,
+     "Private": 96,
+     "Public": 178
+    },
+    "usd_2025": {
+     "": 18098660771.180004,
+     "Private": 2807491880.080001,
+     "Public": 7594535609.179997
+    },
+    "basis_n": {
+     "bank field": 274
+    }
+   }
+  }
+ },
+ "split_checks": [
+  {
+   "bank": "ADB",
+   "rule": "sovereign, so a public recipient",
+   "sampled": 20,
+   "agreed": 20,
+   "kept": true
+  },
+  {
+   "bank": "CABEI",
+   "rule": "sovereign, so a public recipient",
+   "sampled": 20,
+   "agreed": 20,
+   "kept": true
+  },
+  {
+   "bank": "IDB, loans and other operations",
+   "rule": "sovereign, so a public recipient",
+   "sampled": 20,
+   "agreed": 20,
+   "kept": true
+  },
+  {
+   "bank": "IDB, technical cooperation",
+   "rule": "sovereign, so a public recipient",
+   "sampled": 20,
+   "agreed": 15,
+   "kept": false
+  },
+  {
+   "bank": "AfDB",
+   "rule": "sovereign, so a public recipient",
+   "sampled": 20,
+   "agreed": 20,
+   "kept": true
+  },
+  {
+   "bank": "AIIB",
+   "rule": "sovereign, so a public recipient",
+   "sampled": 20,
+   "agreed": 19,
+   "kept": true
+  },
+  {
+   "bank": "NDB",
+   "rule": "sovereign, so a public recipient",
+   "sampled": 20,
+   "agreed": 20,
+   "kept": true
+  },
+  {
+   "bank": "EBRD",
+   "rule": "private recipient, so non-sovereign",
+   "sampled": 20,
+   "agreed": 20,
+   "kept": true
+  },
+  {
+   "bank": "IFC",
+   "rule": "bank rule: a private recipient",
+   "sampled": 20,
+   "agreed": 20,
+   "kept": true
+  },
+  {
+   "bank": "IFC",
+   "rule": "name: a city, region or a company it owns",
+   "sampled": 20,
+   "agreed": 20,
+   "kept": true
+  },
+  {
+   "bank": "IDB Invest",
+   "rule": "bank rule: a private recipient",
+   "sampled": 20,
+   "agreed": 19,
+   "kept": true
+  },
+  {
+   "bank": "IDB Invest",
+   "rule": "name: a city, region or a company it owns",
+   "sampled": 2,
+   "agreed": 2,
+   "kept": true
+  }
+ ],
+ "build": {
+  "public": true,
+  "permissions_checked": "2026-12-27",
+  "records_shown": [
+   "IBRD",
+   "IDA",
+   "IFC",
+   "IDB",
+   "IDB Invest",
+   "CAF",
+   "FONPLATA",
+   "CABEI",
+   "MIGA",
+   "IFAD",
+   "OPEC Fund",
+   "Arab Fund"
+  ],
+  "records_withheld": [
+   "AfDB",
+   "ADB",
+   "EBRD",
+   "EIB",
+   "IsDB",
+   "ICD",
+   "CDB",
+   "AIIB",
+   "BADEA",
+   "NDB",
+   "CEB",
+   "NIB",
+   "BSTDB",
+   "ETDB",
+   "EDB",
+   "EADB",
+   "BOAD",
+   "EBID",
+   "BDEAC"
+  ],
+  "logos_withheld": [
+   "IsDB",
+   "CDB",
+   "BADEA",
+   "NDB",
+   "CABEI",
+   "CEB"
+  ]
+ },
+ "reference_series": {
+  "imf_er_AZN": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/AZE.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:41+00:00"
+  },
+  "imf_er_BRL": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/BRA.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:42+00:00"
+  },
+  "imf_er_CHF": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/CHE.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:43+00:00"
+  },
+  "imf_er_CNY": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/CHN.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:44+00:00"
+  },
+  "imf_er_EUR": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/G163.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:45+00:00"
+  },
+  "imf_er_GEL": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/GEO.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:45+00:00"
+  },
+  "imf_er_IDR": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/IDN.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:46+00:00"
+  },
+  "imf_er_INR": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/IND.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:47+00:00"
+  },
+  "imf_er_KGS": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/KGZ.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:48+00:00"
+  },
+  "imf_er_KZT": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/KAZ.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:48+00:00"
+  },
+  "imf_er_LKR": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/LKA.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:49+00:00"
+  },
+  "imf_er_MNT": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/MNG.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:50+00:00"
+  },
+  "imf_er_PHP": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/PHL.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:51+00:00"
+  },
+  "imf_er_THB": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/THA.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:52+00:00"
+  },
+  "imf_er_UZS": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/UZB.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:53+00:00"
+  },
+  "imf_er_XAF": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/CMR.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-27T21:15:20+00:00"
+  },
+  "imf_er_XDR": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/USA.XDC_XDR.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:53+00:00"
+  },
+  "imf_er_XOF": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/SEN.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-27T21:15:20+00:00"
+  },
+  "imf_er_ZAR": {
+   "url": "https://api.imf.org/external/sdmx/2.1/data/IMF.STA,ER/ZAF.XDC_USD.PA_RT.A?startPeriod=2000",
+   "retrieved_at": "2026-12-26T22:21:54+00:00"
+  },
+  "fred_A191RD3A086NBEA": {
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A191RD3A086NBEA",
+   "retrieved_at": "2026-12-26T22:21:55+00:00"
+  },
+  "wdi_NY_GDP_MKTP_CD": {
+   "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&source=2&date=2000:2025&per_page=20000",
+   "retrieved_at": "2026-12-26T22:21:55+00:00"
+  },
+  "wdi_NY_GDP_MKTP_PP_CD": {
+   "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.PP.CD?format=json&source=2&date=2000:2025&per_page=20000",
+   "retrieved_at": "2026-12-26T22:23:19+00:00"
+  }
+ }
+}

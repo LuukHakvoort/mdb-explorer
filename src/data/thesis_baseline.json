@@ -1,0 +1,185 @@
+{
+  "_comment": "Thesis-vintage totals (The Grand Bazaar of Development Finance, Tables 1-2), frozen from mdb_eligibility data/output/mdb_panel.csv. usd_2025_by_year: the same panel summed per year (rows up to 2025; adds up to total.usd_2025).",
+  "source": "mdb_eligibility/data/output/mdb_panel.csv",
+  "source_commit": "0cbb724",
+  "years": [
+    2002,
+    2025
+  ],
+  "unit": "USD (as in mdb_panel.csv)",
+  "total": {
+    "n_obs": 16083,
+    "usd_2025": 6009828818843.881,
+    "ppp_2025": 13064501744867.543
+  },
+  "usd_2025_by_year": {
+    "2002": 136497734335.58,
+    "2003": 165008400094.75,
+    "2004": 182900196527.26,
+    "2005": 177242046996.84,
+    "2006": 181335817396.62,
+    "2007": 202960065949.57,
+    "2008": 279344692485.53,
+    "2009": 373175799283.12,
+    "2010": 306276723398.37,
+    "2011": 265254014442.63,
+    "2012": 214622525837.0,
+    "2013": 257647940098.47,
+    "2014": 295470360417.9,
+    "2015": 281662397657.87,
+    "2016": 260204445631.79,
+    "2017": 260654389434.53,
+    "2018": 236063274927.1,
+    "2019": 244883198518.69,
+    "2020": 326856771298.72,
+    "2021": 265536729098.94,
+    "2022": 267627173207.82,
+    "2023": 267453837918.07,
+    "2024": 270387080274.64,
+    "2025": 290763203612.08
+  },
+  "banks": {
+    "AIIB": {
+      "n_obs": 590,
+      "n_lending": 145,
+      "usd_2025": 70956089968.09,
+      "ppp_2025": 225858540994.10007,
+      "usd_nominal": 63149775630.96001
+    },
+    "AfDB": {
+      "n_obs": 1296,
+      "n_lending": 1040,
+      "usd_2025": 217599405840.3101,
+      "ppp_2025": 601832699934.3706,
+      "usd_nominal": 165179111668.22006
+    },
+    "AsDB": {
+      "n_obs": 990,
+      "n_lending": 806,
+      "usd_2025": 535551073690.34,
+      "ppp_2025": 1717908026774.7083,
+      "usd_nominal": 415341106360.41
+    },
+    "BADEA": {
+      "n_obs": 1047,
+      "n_lending": 96,
+      "usd_2025": 1906248012.6699996,
+      "ppp_2025": 5277323126.9800005,
+      "usd_nominal": 1311000000.0
+    },
+    "CABEI": {
+      "n_obs": 288,
+      "n_lending": 164,
+      "usd_2025": 54701719892.33001,
+      "ppp_2025": 121354763928.79,
+      "usd_nominal": 43488381328.590004
+    },
+    "CAF": {
+      "n_obs": 552,
+      "n_lending": 181,
+      "usd_2025": 66504367216.649994,
+      "ppp_2025": 146991870047.15994,
+      "usd_nominal": 55222994835.0
+    },
+    "CDB": {
+      "n_obs": 456,
+      "n_lending": 69,
+      "usd_2025": 2788198484.5599995,
+      "ppp_2025": 4493979828.23,
+      "usd_nominal": 2210077977.0
+    },
+    "EBRD": {
+      "n_obs": 844,
+      "n_lending": 766,
+      "usd_2025": 312278180442.8702,
+      "ppp_2025": 827612940436.7197,
+      "usd_nominal": 238243964148.37006
+    },
+    "EIB": {
+      "n_obs": 3487,
+      "n_lending": 1543,
+      "usd_2025": 2583644060184.553,
+      "ppp_2025": 3586344286448.814,
+      "usd_nominal": 1947573892432.09
+    },
+    "IBRD": {
+      "n_obs": 2147,
+      "n_lending": 1024,
+      "usd_2025": 818788847761.1112,
+      "ppp_2025": 2148999326292.449,
+      "usd_nominal": 633545301399.69
+    },
+    "IDA": {
+      "n_obs": 1951,
+      "n_lending": 1585,
+      "usd_2025": 657925405943.5092,
+      "ppp_2025": 2061485793020.222,
+      "usd_nominal": 515657312067.62
+    },
+    "IDB": {
+      "n_obs": 624,
+      "n_lending": 621,
+      "usd_2025": 460655865565.34076,
+      "ppp_2025": 932749852254.9703,
+      "usd_nominal": 349298207482.08997
+    },
+    "IsDB": {
+      "n_obs": 1704,
+      "n_lending": 808,
+      "usd_2025": 183278083091.85007,
+      "ppp_2025": 574020970311.1498,
+      "usd_nominal": 145679055952.42
+    },
+    "NDB": {
+      "n_obs": 107,
+      "n_lending": 45,
+      "usd_2025": 43251272749.71001,
+      "ppp_2025": 109571371468.94,
+      "usd_nominal": 37616957203.060005
+    }
+  },
+  "thesis_tables": {
+    "table1_observations": {
+      "All banks": 16084,
+      "AIIB": 590,
+      "AfDB": 1296,
+      "AsDB": 990,
+      "BADEA": 1048,
+      "CABEI": 288,
+      "CAF": 552,
+      "CDB": 456,
+      "EBRD": 844,
+      "EIB": 3487,
+      "IBRD": 2147,
+      "IDA": 1951,
+      "IDB": 624,
+      "IsDB": 1704,
+      "NDB": 107
+    },
+    "table2_usd_2025_millions": {
+      "All banks": 6009829.0,
+      "AIIB": 70956.09,
+      "AfDB": 217599.41,
+      "AsDB": 535551.06,
+      "BADEA": 1906.25,
+      "CABEI": 54701.72,
+      "CAF": 66504.37,
+      "CDB": 2788.2,
+      "EBRD": 312278.19,
+      "EIB": 2583644.0,
+      "IBRD": 818788.88,
+      "IDA": 657925.38,
+      "IDB": 460655.88,
+      "IsDB": 183278.08,
+      "NDB": 43251.27
+    },
+    "source": "TS3326264.pdf p. 22, Tables 1 and 2"
+  },
+  "reconciliation": [
+    {
+      "item": "Observations 16,083 here vs 16,084 in Table 1 (BADEA 1,047 vs 1,048)",
+      "explanation": "The thesis panel included BADEA-LBY-2011, an eligible dyad-year with zero lending. mdb_eligibility commit 0cbb724 (2026-10-19) recoded Libya as a continuous Arab League member through its Feb-Aug 2011 suspension, so Libya was not BADEA-eligible in 2011 and the row left the panel. Amounts are unchanged (the row had no lending).",
+      "evidence": "git show 0e6c509:data/output/mdb_panel.csv has BADEA,LBY,2011; 0cbb724 does not. docs/coding_decisions.md, 2026-10-19."
+    }
+  ]
+}

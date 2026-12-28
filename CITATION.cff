@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the data set and the thesis as below."
+type: dataset
+title: "The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026"
+abstract: >-
+  Lending approved since 2002 by 27 multilateral development banks (26 of the
+  28 that Ray (2021) counts, plus BADEA) and four other multilateral lenders
+  (MIGA, IFAD, the OPEC Fund and the Arab Fund): operation by operation for
+  most, as country or bank totals for the banks that publish only those.
+  Collected from the banks' own project portals, open-data APIs and annual
+  reports and from the OECD's Creditor Reporting System, priced in nominal,
+  constant-2025 and PPP dollars, and matched to the countries eligible to
+  borrow from each bank, their membership and their shareholders' voting power.
+  Companion data to the thesis "The Grand Bazaar of Development Finance".
+  The CC BY 4.0 licence covers the compilation, the eligibility coding, the
+  sector mapping, the prices and other derived fields; the records published
+  by the banks keep their publishers' terms, set out at
+  https://luukhakvoort.github.io/mdb-explorer/data/sources.
+authors:
+  - family-names: Hakvoort
+    given-names: Luuk Jan Rindert
+    email: luuk.hakvoort@hetnet.nl
+url: "https://luukhakvoort.github.io/mdb-explorer/"
+repository-code: "https://github.com/LuukHakvoort/mdb-explorer"
+license: CC-BY-4.0
+keywords:
+  - multilateral development banks
+  - development finance
+  - loans
+  - eligibility
+  - shareholders
+  - OECD DAC
+preferred-citation:
+  type: thesis
+  title: "The Grand Bazaar of Development Finance"
+  authors:
+    - family-names: Hakvoort
+      given-names: Luuk Jan Rindert
+  thesis-type: "Master's thesis"
+  institution:
+    name: Bocconi University
+  year: 2026
+  url: "https://luukhakvoort.github.io/mdb-explorer/"

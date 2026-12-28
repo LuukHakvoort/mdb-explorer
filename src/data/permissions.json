@@ -1,0 +1,372 @@
+{
+  "about": "What the public edition of the site may show from each bank (npm run build:public). A bank's operation-level records (names, identifiers, links and rows) are shown only when its terms allow reuse (records: open) or the bank has agreed (records: granted); otherwise the public site shows only totals computed from them, by country, year, sector and instrument. A logo is shown only when it is free to use (logo status: free, cc-by) or the bank has agreed (granted). The private, local build shows everything. Update this file when a bank answers, then rebuild.",
+  "checked": "2026-12-27",
+  "banks": {
+    "IBRD": {
+      "records": "open",
+      "terms": "CC BY 4.0",
+      "terms_url": "https://datacatalog.worldbank.org/search/dataset/0037800",
+      "source": "World Bank Projects & Operations; World Bank Finances One",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "IDA": {
+      "records": "open",
+      "terms": "CC BY 4.0",
+      "terms_url": "https://datacatalog.worldbank.org/search/dataset/0037800",
+      "source": "World Bank Projects & Operations; World Bank Finances One",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "AfDB": {
+      "records": "pending",
+      "terms": "MapAfrica states no terms of its own; the AfDB's website terms allow personal, non-commercial use and ask for a request for copyright permission; the AfDB's IATI files: CC BY",
+      "terms_url": "https://www.afdb.org/en/terms-and-conditions",
+      "source": "MapAfrica project list; the AfDB's IATI files",
+      "action": "letter",
+      "asked": "2026-12-27",
+      "reply": null
+    },
+    "ADB": {
+      "records": "pending",
+      "terms": "ADB Data Library: CC BY 3.0 IGO unless a data set says otherwise (the two data sets' own labels not yet seen); the ADB's IATI files: CC BY",
+      "terms_url": "https://data.adb.org/terms-use-data",
+      "source": "ADB Sovereign Projects; Statement of Loans; the ADB's IATI files",
+      "action": "label check",
+      "asked": null,
+      "reply": null
+    },
+    "IDB": {
+      "records": "open",
+      "terms": "CC BY 4.0",
+      "terms_url": "https://data.iadb.org/dataset/idb-projects-dataset",
+      "source": "IDB Projects Dataset (IDB Open Data, doi:10.60966/ihisavwe)",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "EBRD": {
+      "records": "pending",
+      "terms": "Personal, non-commercial use, without any right to redistribute or create derivative works",
+      "terms_url": "https://www.ebrd.com/home/terms-and-conditions.html",
+      "source": "EBRD project workbook",
+      "action": "letter",
+      "asked": "2026-12-27",
+      "reply": null
+    },
+    "EIB": {
+      "records": "pending",
+      "terms": "Publishing the website's content or creating derivative works needs the EIB's prior written permission",
+      "terms_url": "https://www.eib.org/en/terms-of-use.htm",
+      "source": "EIB project database",
+      "action": "letter",
+      "asked": "2026-12-27",
+      "reply": null
+    },
+    "IsDB": {
+      "records": "pending",
+      "terms": "Website: personal, non-commercial use, short extracts with credit; the IsDB's and ITFC's IATI files: CC BY",
+      "terms_url": "https://www.isdb.org/terms-conditions",
+      "source": "IsDB Group Approvals list; the IsDB's and ITFC's IATI files",
+      "action": "letter",
+      "asked": "2026-12-27",
+      "reply": null
+    },
+    "CAF": {
+      "records": "open",
+      "terms": "Open Data Commons Attribution Licence (ODC-BY)",
+      "terms_url": "https://iatiregistry.org/publisher/caf",
+      "source": "CAF's IATI file",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "CDB": {
+      "records": "pending",
+      "terms": "No reuse terms (the legal notice has disclaimers only)",
+      "terms_url": "https://www.caribank.org/legal",
+      "source": "CDB project list",
+      "action": "letter",
+      "asked": "2026-12-28",
+      "reply": null
+    },
+    "AIIB": {
+      "records": "pending",
+      "terms": "CC BY-NC-ND 3.0 IGO: no derivative works",
+      "terms_url": "https://www.aiib.org/en/general/copyright/index.html",
+      "source": "AIIB project list",
+      "action": "letter",
+      "asked": "2026-12-27",
+      "reply": null
+    },
+    "BADEA": {
+      "records": "pending",
+      "terms": "All rights reserved; no reuse terms",
+      "terms_url": "https://www.badea.org/",
+      "source": "BADEA interactive map",
+      "action": "letter",
+      "asked": "2026-12-27",
+      "reply": null
+    },
+    "NDB": {
+      "records": "pending",
+      "terms": "All rights reserved; no reuse terms",
+      "terms_url": "https://www.ndb.int/",
+      "source": "NDB project pages",
+      "action": "letter",
+      "asked": "2026-12-27",
+      "reply": null
+    },
+    "CABEI": {
+      "records": "open",
+      "terms": "Creative Commons Attribution (loan approvals); GNU Free Documentation License (IATI package)",
+      "terms_url": "https://datosabiertos.bcie.org/",
+      "source": "CABEI open-data portal",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "CEB": {
+      "records": "pending",
+      "terms": "Reproduction for personal and non-commercial use only, with the source acknowledged",
+      "terms_url": "https://coebank.org/en/terms-and-conditions/",
+      "source": "CEB list of approved projects; annual reports",
+      "action": "letter",
+      "asked": "2026-12-27",
+      "reply": null
+    },
+    "IFC": {
+      "records": "open",
+      "terms": "CC BY 4.0",
+      "terms_url": "https://financesone.worldbank.org/",
+      "source": "World Bank Finances One: IFC Investment Services Projects (DS00499)",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "IDB Invest": {
+      "records": "open",
+      "terms": "CC BY (IATI Registry licence of the dataset)",
+      "terms_url": "https://iatiregistry.org/dataset/idbinvest-projects",
+      "source": "IDB Invest's IATI file",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "FONPLATA": {
+      "records": "open",
+      "terms": "CC BY (IATI Registry licence of the dataset)",
+      "terms_url": "https://iatiregistry.org/dataset/fonplata_act_trans",
+      "source": "FONPLATA's IATI file",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "MIGA": {
+      "records": "open",
+      "terms": "CC BY 4.0",
+      "terms_url": "https://financesone.worldbank.org/",
+      "source": "World Bank Finances One: MIGA Issued Projects (DS00988)",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "IFAD": {
+      "records": "open",
+      "terms": "OECD data: CC BY 4.0, with the OECD credited",
+      "terms_url": "https://www.oecd.org/en/about/terms-conditions.html",
+      "source": "OECD Creditor Reporting System (the lender's own reports to the OECD)",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "OPEC Fund": {
+      "records": "open",
+      "terms": "OECD data: CC BY 4.0, with the OECD credited",
+      "terms_url": "https://www.oecd.org/en/about/terms-conditions.html",
+      "source": "OECD Creditor Reporting System (the lender's own reports to the OECD)",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "Arab Fund": {
+      "records": "open",
+      "terms": "OECD data: CC BY 4.0, with the OECD credited",
+      "terms_url": "https://www.oecd.org/en/about/terms-conditions.html",
+      "source": "OECD Creditor Reporting System (the lender's own reports to the OECD)",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "NIB": {
+      "records": "pending",
+      "terms": "Copying for personal, non-commercial use",
+      "terms_url": "https://www.nib.int/terms-and-conditions",
+      "source": "NIB signed-loan pages on nib.int",
+      "action": "letter",
+      "asked": "2026-12-28",
+      "reply": null
+    },
+    "BSTDB": {
+      "records": "pending",
+      "terms": "Annual report figures; no reuse terms checked",
+      "terms_url": "https://www.bstdb.org/annual-reports",
+      "source": "BSTDB annual reports 2002-2023",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "ETDB": {
+      "records": "pending",
+      "terms": "Annual report figures; no reuse terms checked",
+      "terms_url": "https://www.etdb.org/annual-reports/",
+      "source": "ETDB annual reports 2019-2024",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "EADB": {
+      "records": "pending",
+      "terms": "Annual report figures; no reuse terms checked",
+      "terms_url": "https://eadb.org/publications/annual-reports/",
+      "source": "EADB annual reports 2015-2025",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "BOAD": {
+      "records": "pending",
+      "terms": "Annual report figures; no reuse terms checked",
+      "terms_url": "https://boad.org/en/our-publications/our-documents/annual-reports-and-leaflets/",
+      "source": "BOAD annual reports (rapports annuels) 2008-2023",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "EBID": {
+      "records": "pending",
+      "terms": "Annual report figures; no reuse terms checked",
+      "terms_url": "https://www.bidc-ebid.org/en/",
+      "source": "EBID annual reports 2023 and 2025",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "BDEAC": {
+      "records": "pending",
+      "terms": "Annual report figures; no reuse terms checked",
+      "terms_url": "https://www.bdeac.org/jcms/spg_31936/tous-les-documents",
+      "source": "BDEAC annual report 2025",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "EDB": {
+      "records": "pending",
+      "terms": "Annual report figures; no reuse terms checked (eabr.org does not answer; reports read from Wayback Machine copies)",
+      "terms_url": "https://web.archive.org/web/20261011095525/https://eabr.org/en/investors/annual-report/",
+      "source": "EDB annual reports 2014-2025 and its 2024 sustainability report, as copied by the Wayback Machine",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    },
+    "ICD": {
+      "records": "pending",
+      "terms": "Annual report figures; no reuse terms checked",
+      "terms_url": "https://icd-ps.org/en/publications",
+      "source": "ICD annual reports 2019, 2024 and 2025",
+      "action": "none",
+      "asked": null,
+      "reply": null
+    }
+  },
+  "logos": {
+    "WB": {
+      "status": "free",
+      "file": "wb.svg",
+      "asked": null
+    },
+    "AfDB": {
+      "status": "free",
+      "file": "afdb.svg",
+      "asked": null
+    },
+    "ADB": {
+      "status": "free",
+      "file": "adb.svg",
+      "asked": null
+    },
+    "IDB": {
+      "status": "free",
+      "file": "idb.svg",
+      "asked": null
+    },
+    "EBRD": {
+      "status": "free",
+      "file": "ebrd.png",
+      "asked": null
+    },
+    "EIB": {
+      "status": "free",
+      "file": "eib.svg",
+      "asked": null
+    },
+    "IsDB": {
+      "status": "fair use",
+      "file": "isdb.svg",
+      "asked": null
+    },
+    "CAF": {
+      "status": "cc-by",
+      "file": "caf.png",
+      "asked": null
+    },
+    "CDB": {
+      "status": "fair use",
+      "file": "cdb.png",
+      "asked": null
+    },
+    "AIIB": {
+      "status": "free",
+      "file": "aiib.svg",
+      "asked": null
+    },
+    "BADEA": {
+      "status": "fair use",
+      "file": "badea.svg",
+      "asked": null
+    },
+    "NDB": {
+      "status": "fair use",
+      "file": "ndb.svg",
+      "asked": null
+    },
+    "CABEI": {
+      "status": "fair use",
+      "file": "cabei.png",
+      "asked": null
+    },
+    "CEB": {
+      "status": "fair use",
+      "file": "ceb.svg",
+      "asked": null
+    },
+    "FONPLATA": {
+      "status": "cc-by-sa",
+      "file": "fonplata.png",
+      "asked": null
+    },
+    "NIB": {
+      "status": "free",
+      "file": "nib.svg",
+      "asked": null
+    },
+    "BOAD": {
+      "status": "free",
+      "file": "boad.svg",
+      "asked": null
+    }
+  }
+}
