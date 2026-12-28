@@ -76,6 +76,7 @@ IATI licences are the ones each bank chose for its files in the [IATI Registry](
 ```js
 const [permissions, banksList, meta] = await Promise.all([FileAttachment("permissions.json").json(), getBanks(), getMeta()]);
 const bankName = new Map(banksList.map((b) => [b.bank, b.name]));
+const mdbs = new Set(banksList.filter((b) => (b.group ?? "MDB") === "MDB").map((b) => b.bank));
 const RECORDS = {open: "Shown: its terms allow reuse", granted: "Shown, with the bank’s permission", pending: "Totals only, until its terms are confirmed or the bank agrees", refused: "Totals only: the bank declined"};
 const LOGO = {free: "Shown", "cc-by": "Shown (CC BY 3.0)", "cc-by-sa": "Shown (CC BY-SA 4.0)", granted: "Shown, with the bank’s permission", "fair use": "Left off the logo wheel, until the bank agrees", refused: "Left off the logo wheel"};
 const month = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", {month: "long", year: "numeric", timeZone: "UTC"});
@@ -96,7 +97,7 @@ display(html`<p>${meta.build?.public
     <td>${RECORDS[p.records] ?? p.records}</td>
     <td><a href=${p.terms_url}>${p.terms}</a></td>
     <td>${nextStep(p)}</td>
-    <td>${LOGO[permissions.logos[logoCode(bank)]?.status] ?? "–"}</td>
+    <td>${LOGO[permissions.logos[logoCode(bank)]?.status] ?? (mdbs.has(bank) ? "Left off the logo wheel: the site keeps no copy" : "–")}</td>
   </tr>`)}</tbody>
 </table></div>`);
 ```
@@ -109,7 +110,7 @@ function dateFmt(iso) {
 
 ## The banks’ logos
 
-The introduction on the home page shows each institution’s logo, to name it. The logos are the banks’ trademarks, and showing them implies no endorsement. The site keeps its own copies of the versions on Wikimedia Commons and English Wikipedia, retrieved on 27 December 2026. Six are copyrighted, so they are not covered by this site’s licence.
+The introduction on the home page shows the institutions’ logos, to name them; a bank whose logo the site may not show, or of which it keeps no copy, is left off. The logos are the banks’ trademarks, and showing them implies no endorsement. The site keeps its own copies of the versions on Wikimedia Commons and English Wikipedia, retrieved on 27 December 2026. Six are copyrighted, so they are not covered by this site’s licence.
 
 ```js
 display(html`<div class="table-scroll"><table>

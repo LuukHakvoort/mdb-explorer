@@ -14,8 +14,9 @@
     Global arm alone, All) and fails on cell errors, NaN or undefined text.
   * Optionally saves a full-page screenshot of each page.
   * With --public, checks the public edition instead (dist-public/, built by
-    npm run build:public). In both editions the banks whose logo is not
-    cleared (meta.build.logos_withheld) must be off the logo wheel.
+    npm run build:public). In both editions the logo wheel must show only
+    the banks with a logo to show: none whose logo is not cleared
+    (meta.build.logos_withheld), and none without a logo file.
   * With --base-url, checks the site served at that address (the live site)
     instead of serving a local build. The numbers it must show come from the
     local data of the edition named, so pass --public for the live site.
@@ -422,7 +423,7 @@ def check_thesis_downloads(page, base: str) -> list[str]:
 
 def check_intro(page, base: str) -> list[str]:
     """The opening figure is last year's total; the wheel shows every development
-    bank but those whose logo is withheld, each with its logo where it has one;
+    bank with a logo to show (a file, not withheld), each with its logo loaded;
     the menu opens and closes from the keyboard; the skip link comes first."""
     problems: list[str] = []
     # A fresh load first: the first Tab of a visitor who has not clicked yet
@@ -452,22 +453,22 @@ def check_intro(page, base: str) -> list[str]:
     mdbs = {b["bank"] for b in banks if b.get("group", "MDB") == "MDB"}
     folded = {"IDA", "IFC"} | ({"IDB Invest"} if "IDB" in mdbs else set())
     codes = {"WB" if b == "IBRD" else b for b in mdbs - folded}
-    # A bank whose logo is not cleared stays off the wheel, in both editions.
+    # Only those with a logo to show, in both editions: a bank whose logo is not
+    # cleared, or that has no logo file, stays off the wheel.
     withheld = set(meta.get("build", {}).get("logos_withheld", []))
+    with_file = set(re.findall(r"^\s+(?:\"([^\"]+)\"|(\w+)): FileAttachment", (ROOT / "src" / "components" / "logos.js").read_text(encoding="utf-8"), re.M))
+    with_file = {x or y for x, y in with_file}
+    want_wheel = (codes & with_file) - withheld
     on_wheel = set(page.locator(".wheel-item").evaluate_all("els => els.map((e) => e.dataset.code)"))
     if on_wheel & withheld:
         problems.append(f"intro: the wheel shows banks whose logo is withheld: {sorted(on_wheel & withheld)}")
-    if on_wheel - withheld != codes - withheld:
-        problems.append(f"intro: the wheel shows {sorted(on_wheel - withheld)}, not {sorted(codes - withheld)}")
-    # An institution without a logo file gets a code tile; every other one on
-    # the wheel shows its logo.
-    with_file = set(re.findall(r"^\s+(?:\"([^\"]+)\"|(\w+)): FileAttachment", (ROOT / "src" / "components" / "logos.js").read_text(encoding="utf-8"), re.M))
-    with_file = {x or y for x, y in with_file}
-    want_logos = len((codes & with_file) - withheld)
-    logos = page.evaluate("""() => [...document.querySelectorAll('.wheel-tile-logo img')]
-      .map((img) => img.complete && img.naturalWidth > 0)""")
-    if len(logos) != want_logos or not all(logos):
-        problems.append(f"intro: {sum(logos)} logos shown on the wheel, not {want_logos}")
+    if on_wheel != want_wheel:
+        problems.append(f"intro: the wheel shows {sorted(on_wheel)}, not {sorted(want_wheel)}")
+    # Each one on the wheel shows its logo, loaded; none is a bare code tile.
+    logos = page.evaluate("""() => [...document.querySelectorAll('.wheel-item')]
+      .map((item) => [...item.querySelectorAll('.wheel-tile-logo img')].some((img) => img.complete && img.naturalWidth > 0))""")
+    if len(logos) != len(want_wheel) or not all(logos):
+        problems.append(f"intro: {sum(logos)} logos shown on the wheel, not {len(want_wheel)}")
     toggle = page.locator("button.menu-toggle")
     toggle.click()
     page.wait_for_timeout(400)

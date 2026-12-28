@@ -24,9 +24,9 @@ import {findingsLegend, bankEffects, selectionVsAmount, betweenWithin, westernSh
 // The small files first, so the introduction shows at once.
 const meta = await getMeta();
 const banks = await getBanks();
-// The banks whose logo is not cleared stay off the wheel, in both editions.
-const logosWithheld = meta.build?.logos_withheld ?? [];
-const logos = await logoUrls({omit: logosWithheld});
+// The wheel shows only the banks with a logo to show, in both editions: a bank
+// whose logo is not cleared, or of which the site keeps no logo, is left off.
+const logos = await logoUrls({omit: meta.build?.logos_withheld ?? []});
 const pdf = FileAttachment("./assets/thesis.pdf");
 const pdfUrl = await pdf.url();
 const coverUrl = await FileAttachment("./assets/thesis-cover.jpg").url();
@@ -40,7 +40,7 @@ const heroActions = html`<div class="actions">
 
 ```js
 // The introduction, and the menu that leads past it (this page has no sidebar).
-display(intro({meta, banks, logos, omit: logosWithheld, pdfUrl, siteName: SITE.name, invalidation}));
+display(intro({meta, banks, logos, pdfUrl, siteName: SITE.name, invalidation}));
 siteMenu({nav: NAV, pdfUrl, invalidation});
 ```
 

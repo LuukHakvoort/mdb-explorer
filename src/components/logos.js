@@ -9,6 +9,7 @@
 // copyrighted: English Wikipedia uses them under fair use. Until a bank agrees
 // to its logo being shown, the wheel leaves that bank out, in both editions,
 // and the public edition does not ship the file (src/data/permissions.json).
+// A bank with no file here is left off the wheel too.
 
 import {FileAttachment} from "npm:@observablehq/stdlib";
 
