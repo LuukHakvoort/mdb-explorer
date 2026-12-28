@@ -9,27 +9,28 @@
 // copyrighted: English Wikipedia uses them under fair use. Until a bank agrees
 // to its logo being shown, the wheel leaves that bank out, in both editions,
 // and the public edition does not ship the file (src/data/permissions.json).
+// A bank with no file here is left off the wheel too.
 
 import {FileAttachment} from "../../_observablehq/stdlib.8ab8c2e4.js";
 
 const FILES = {
-  WB: FileAttachment({"name":"../../assets/logos/wb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/wb.21468a73.svg","lastModified":1798495289019,"size":6006}, import.meta.url),
-  AfDB: FileAttachment({"name":"../../assets/logos/afdb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/afdb.2e3f623d.svg","lastModified":1798495289020,"size":36127}, import.meta.url),
-  ADB: FileAttachment({"name":"../../assets/logos/adb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/adb.72bb568c.svg","lastModified":1798495289014,"size":8678}, import.meta.url),
-  IDB: FileAttachment({"name":"../../assets/logos/idb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/idb.a94b0674.svg","lastModified":1798495289017,"size":7413}, import.meta.url),
-  EBRD: FileAttachment({"name":"../../assets/logos/ebrd.png","mimeType":"image/png","path":"../../_file/assets/logos/ebrd.74ef1182.png","lastModified":1798495289008,"size":7160}, import.meta.url),
-  EIB: FileAttachment({"name":"../../assets/logos/eib.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/eib.67307391.svg","lastModified":1798495289010,"size":9140}, import.meta.url),
-  IsDB: FileAttachment({"name":"../../assets/logos/isdb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/isdb.80f4838e.svg","lastModified":1798495291304,"size":81}, import.meta.url),
-  CAF: FileAttachment({"name":"../../assets/logos/caf.png","mimeType":"image/png","path":"../../_file/assets/logos/caf.8da08109.png","lastModified":1798495289018,"size":15861}, import.meta.url),
-  CDB: FileAttachment({"name":"../../assets/logos/cdb.png","mimeType":"image/png","path":"../../_file/assets/logos/cdb.63ef318d.png","lastModified":1798495291304,"size":68}, import.meta.url),
-  AIIB: FileAttachment({"name":"../../assets/logos/aiib.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/aiib.35540446.svg","lastModified":1798495289016,"size":24249}, import.meta.url),
-  BADEA: FileAttachment({"name":"../../assets/logos/badea.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/badea.80f4838e.svg","lastModified":1798495291304,"size":81}, import.meta.url),
-  NDB: FileAttachment({"name":"../../assets/logos/ndb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/ndb.80f4838e.svg","lastModified":1798495291304,"size":81}, import.meta.url),
-  CABEI: FileAttachment({"name":"../../assets/logos/cabei.png","mimeType":"image/png","path":"../../_file/assets/logos/cabei.63ef318d.png","lastModified":1798495291304,"size":68}, import.meta.url),
-  CEB: FileAttachment({"name":"../../assets/logos/ceb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/ceb.80f4838e.svg","lastModified":1798495291305,"size":81}, import.meta.url),
-  FONPLATA: FileAttachment({"name":"../../assets/logos/fonplata.png","mimeType":"image/png","path":"../../_file/assets/logos/fonplata.1b15d041.png","lastModified":1798495289018,"size":27973}, import.meta.url),
-  NIB: FileAttachment({"name":"../../assets/logos/nib.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/nib.63d94e10.svg","lastModified":1798495289019,"size":738}, import.meta.url),
-  BOAD: FileAttachment({"name":"../../assets/logos/boad.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/boad.fdc55eb1.svg","lastModified":1798495289013,"size":18663}, import.meta.url)
+  WB: FileAttachment({"name":"../../assets/logos/wb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/wb.21468a73.svg","lastModified":1798497364466,"size":6006}, import.meta.url),
+  AfDB: FileAttachment({"name":"../../assets/logos/afdb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/afdb.2e3f623d.svg","lastModified":1798497364467,"size":36127}, import.meta.url),
+  ADB: FileAttachment({"name":"../../assets/logos/adb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/adb.72bb568c.svg","lastModified":1798497364458,"size":8678}, import.meta.url),
+  IDB: FileAttachment({"name":"../../assets/logos/idb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/idb.a94b0674.svg","lastModified":1798497364465,"size":7413}, import.meta.url),
+  EBRD: FileAttachment({"name":"../../assets/logos/ebrd.png","mimeType":"image/png","path":"../../_file/assets/logos/ebrd.74ef1182.png","lastModified":1798497364453,"size":7160}, import.meta.url),
+  EIB: FileAttachment({"name":"../../assets/logos/eib.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/eib.67307391.svg","lastModified":1798497364455,"size":9140}, import.meta.url),
+  IsDB: FileAttachment({"name":"../../assets/logos/isdb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/isdb.80f4838e.svg","lastModified":1798497366652,"size":81}, import.meta.url),
+  CAF: FileAttachment({"name":"../../assets/logos/caf.png","mimeType":"image/png","path":"../../_file/assets/logos/caf.8da08109.png","lastModified":1798497364466,"size":15861}, import.meta.url),
+  CDB: FileAttachment({"name":"../../assets/logos/cdb.png","mimeType":"image/png","path":"../../_file/assets/logos/cdb.63ef318d.png","lastModified":1798497366652,"size":68}, import.meta.url),
+  AIIB: FileAttachment({"name":"../../assets/logos/aiib.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/aiib.35540446.svg","lastModified":1798497364462,"size":24249}, import.meta.url),
+  BADEA: FileAttachment({"name":"../../assets/logos/badea.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/badea.80f4838e.svg","lastModified":1798497366652,"size":81}, import.meta.url),
+  NDB: FileAttachment({"name":"../../assets/logos/ndb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/ndb.80f4838e.svg","lastModified":1798497366652,"size":81}, import.meta.url),
+  CABEI: FileAttachment({"name":"../../assets/logos/cabei.png","mimeType":"image/png","path":"../../_file/assets/logos/cabei.63ef318d.png","lastModified":1798497366652,"size":68}, import.meta.url),
+  CEB: FileAttachment({"name":"../../assets/logos/ceb.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/ceb.80f4838e.svg","lastModified":1798497366652,"size":81}, import.meta.url),
+  FONPLATA: FileAttachment({"name":"../../assets/logos/fonplata.png","mimeType":"image/png","path":"../../_file/assets/logos/fonplata.1b15d041.png","lastModified":1798497364465,"size":27973}, import.meta.url),
+  NIB: FileAttachment({"name":"../../assets/logos/nib.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/nib.63d94e10.svg","lastModified":1798497364467,"size":738}, import.meta.url),
+  BOAD: FileAttachment({"name":"../../assets/logos/boad.svg","mimeType":"image/svg+xml","path":"../../_file/assets/logos/boad.fdc55eb1.svg","lastModified":1798497364457,"size":18663}, import.meta.url)
 };
 
 const COMMONS = "https://commons.wikimedia.org/wiki/File:";

@@ -74,18 +74,6 @@ function institutions(banks) {
   return list;
 }
 
-/** White or dark ink on a tile of colour `hex`, whichever contrasts more. */
-function inkOn(hex) {
-  const c = hex.replace("#", "");
-  const lin = (i) => {
-    const v = parseInt(c.slice(i, i + 2), 16) / 255;
-    return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4;
-  };
-  const L = 0.2126 * lin(0) + 0.7152 * lin(2) + 0.0722 * lin(4);
-  const dark = 0.0185; // the luminance of #0b1f33
-  return (1.05) / (L + 0.05) >= (L + 0.05) / (dark + 0.05) ? "#ffffff" : "#0b1f33";
-}
-
 /** Last year's approvals as the opening figure: "$313 billion". */
 function figureText(usd) {
   const bn = usd / 1e9;
@@ -94,18 +82,17 @@ function figureText(usd) {
 
 /**
  * meta: meta.json (its last_year gives the figure); banks: banks.json;
- * logos: logo URLs by institution code (logos.js; a code without one gets a
- * coloured tile with the code); omit: institution codes left off the wheel, those
- * whose logo is not cleared (meta.build.logos_withheld); pdfUrl: the thesis PDF;
- * startHref: the front page below the introduction.
+ * logos: the URLs of the logos that may be shown, by institution code
+ * (logos.js); pdfUrl: the thesis PDF; startHref: the front page below the
+ * introduction.
  */
-export function intro({meta, banks, logos = {}, omit = [], pdfUrl, startHref = "#start", siteName, invalidation}) {
+export function intro({meta, banks, logos = {}, pdfUrl, startHref = "#start", siteName, invalidation}) {
   const last = meta.last_year;
   const figure = figureText(last.usd_nominal);
-  // An institution whose logo is not cleared is left off the wheel altogether
-  // (in both editions), rather than shown as a code tile.
+  // The wheel is a wheel of logos: an institution with no logo to show (not
+  // cleared, or none kept) is left off it, in both editions.
   const all = institutions(banks);
-  const items = all.filter((item) => !omit.includes(item.code));
+  const items = all.filter((item) => logos[item.code]);
   const others = banks.filter((b) => (b.group ?? "MDB") !== "MDB");
   const still = reducedMotion();
 
@@ -131,15 +118,13 @@ export function intro({meta, banks, logos = {}, omit = [], pdfUrl, startHref = "
   const nameText = el("span", {class: "intro-bank-name-text"}, items[0].sentence);
   // Each logo sits on a white card; the name beside it is the item's text, so
   // the logo itself is decorative.
-  const tile = (item) => logos[item.code]
-    ? el("span", {class: "wheel-tile wheel-tile-logo", "aria-hidden": "true", style: `--tile: ${item.color}`},
-      el("img", {src: logos[item.code], alt: "", decoding: "async", draggable: "false"}))
-    : el("span", {class: "wheel-tile", "aria-hidden": "true", style: `--tile: ${item.color}; --tile-ink: ${inkOn(item.color)}`}, item.code);
+  const tile = (item) => el("span", {class: "wheel-tile wheel-tile-logo", "aria-hidden": "true", style: `--tile: ${item.color}`},
+    el("img", {src: logos[item.code], alt: "", decoding: "async", draggable: "false"}));
   const wheelItems = items.map((item) => el("li", {class: "wheel-item", "data-code": item.code},
     tile(item),
     el("span", {class: "wheel-name"}, item.name, el("span", {class: "wheel-note"}, ` (${item.note})`))
   ));
-  const wheel = el("div", {class: "wheel"}, el("ul", {class: "wheel-list", "aria-label": "The institutions on this site"}, ...wheelItems));
+  const wheel = el("div", {class: "wheel"}, el("ul", {class: "wheel-list", "aria-label": "Some of the institutions on this site"}, ...wheelItems));
   const banksPanel = el("section", {class: "intro-pin intro-banks"},
     el("div", {class: "intro-sticky"},
       el("div", {class: "intro-banks-grid"},

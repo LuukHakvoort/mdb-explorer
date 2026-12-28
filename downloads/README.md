@@ -2,7 +2,7 @@
 
 Data by Luuk Hakvoort, compiled for the thesis “The Grand Bazaar of Development Finance” (Master's thesis, 2026) and kept up to date at https://luukhakvoort.github.io/mdb-explorer/.
 
-Version 2026-12-28 (built 2026-12-28T22:01:31+00:00).
+Version 2026-12-28 (built 2026-12-28T22:36:06+00:00).
 
 ## Coverage
 

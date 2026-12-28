@@ -2,9 +2,9 @@
 
 import * as Plot from "../../_npm/@observablehq/plot@0.6.19/2e9f152c.js";
 import * as d3 from "../../_npm/d3@7.9.2/172963d6.js";
-import {bankFilter, inEligibleView} from "./data.021bc1cf.js";
+import {bankFilter, inEligibleView} from "./data.778ef930.js";
 import {money, pct, count, andList} from "./format.5cb2580b.js";
-import {swatches} from "./charts.552ad8b2.js";
+import {swatches} from "./charts.c7277bbf.js";
 
 /**
  * Lending rows [{year, key, value}] for one country (iso3) or, with iso3

@@ -1,7 +1,7 @@
 // "Cite" panels: how to cite the thesis, the data set and one chart, with
 // copy buttons and .bib / .ris files for reference managers.
 
-import {getMeta} from "./data.021bc1cf.js";
+import {getMeta} from "./data.778ef930.js";
 import {citation} from "./site.6e33f6a8.js";
 
 function el(tag, attrs = {}, ...children) {

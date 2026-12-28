@@ -5,7 +5,7 @@ import * as Plot from "../../_npm/@observablehq/plot@0.6.19/2e9f152c.js";
 import * as d3 from "../../_npm/d3@7.9.2/172963d6.js";
 import {worldFeatures, zoomMap, NO_DATA} from "./worldmap.f82dbe57.js";
 import {BASES, money, moneyTick, count, escapeHtml} from "./format.5cb2580b.js";
-import {param, setParam} from "./controls.b0ed5baf.js";
+import {param, setParam} from "./controls.96c27625.js";
 
 export function swatches(items, {title} = {}) {
   const div = document.createElement("div");

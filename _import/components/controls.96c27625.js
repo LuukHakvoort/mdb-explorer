@@ -4,7 +4,7 @@
 
 import * as Inputs from "../../_observablehq/stdlib/inputs.a358a3bb.js";
 import {BASES, BASIS_KEYS} from "./format.5cb2580b.js";
-import {lenders, inSet, EIB_EU, EIB_GLOBAL} from "./data.021bc1cf.js";
+import {lenders, inSet, EIB_EU, EIB_GLOBAL} from "./data.778ef930.js";
 
 const WORLD_BANK_GROUP = ["IBRD", "IDA", "IFC", "MIGA"];
 const IDB_GROUP = ["IDB", "IDB Invest"];
