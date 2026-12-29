@@ -2,7 +2,7 @@
 
 import * as Plot from "npm:@observablehq/plot";
 import * as d3 from "npm:d3";
-import {bankFilter, inEligibleView} from "./data.js";
+import {bankFilter, inEligibleView, EIB_EU} from "./data.js";
 import {money, pct, count, andList} from "./format.js";
 import {swatches} from "./charts.js";
 
@@ -43,11 +43,67 @@ export function covers(bank, year, {byCountry = false} = {}) {
   return start != null && end != null && year >= start && year <= end;
 }
 
-/** One table row per year: each series' sum, or null where its bank's data do not cover the year. */
-export function yearTable(rows, {years, series, banks, byCountry}) {
+/**
+ * One table row per year: each series' sum, or null where its bank's data do
+ * not cover the year. covered(series, year), when given, decides that instead
+ * (for disbursements: see disbursedCover).
+ */
+export function yearTable(rows, {years, series, banks, byCountry, covered}) {
   const info = new Map(banks.map((b) => [b.bank, b]));
+  const isCovered = covered ?? ((s, y) => covers(info.get(s.bank), y, {byCountry}));
   const sums = d3.rollup(rows, (v) => d3.sum(v, (d) => d.value), (d) => d.year, (d) => d.key);
-  return years.map((y) => Object.fromEntries([["year", y], ...series.map((s) => [s.label, covers(info.get(s.bank), y, {byCountry}) ? sums.get(y)?.get(s.key) ?? 0 : null])]));
+  return years.map((y) => Object.fromEntries([["year", y], ...series.map((s) => [s.label, isCovered(s, y) ? sums.get(y)?.get(s.key) ?? 0 : null])]));
+}
+
+// ---------------------------------------------------------------------------
+// Disbursements, for the Approved / Disbursed switch
+
+/**
+ * Whether a series (a bank, or an EIB arm) has disbursements for a year, from
+ * the disbursement_coverage table: covered or partial. The CRS's EIB rows are
+ * its lending outside the EU, so the EU arm has none.
+ */
+export function disbursedCover(coverage) {
+  const status = new Map(coverage.map((d) => [`${d.bank} ${d.year}`, d.status]));
+  return (series, year) => series.key !== EIB_EU && ["covered", "partial"].includes(status.get(`${series.bank} ${year}`));
+}
+
+/**
+ * Disbursement rows [{year, key, value}], as lendingRows() gives approvals,
+ * for one country or (iso3 empty) all, amounts to no single country included.
+ * Only the bank-years a source covers have rows: the others are not zero.
+ */
+export function disbursementRows({disbursements, iso3, basis, banks, set, splitEib, years}) {
+  const shown = bankFilter(banks, set, {splitEib});
+  const yearSet = new Set(years);
+  const out = [];
+  for (const d of disbursements) {
+    if (!shown.has(d) || !yearSet.has(d.year) || (iso3 && d.iso3 !== iso3)) continue;
+    for (const [key, value] of shown.values(d, basis)) if (value) out.push({year: d.year, key, value});
+  }
+  return out;
+}
+
+/**
+ * The years each series has no disbursements for, among those that approved
+ * anything in `years`, for a note: ["ADB 2002–2009", "IFC"] (every year
+ * missing: the label alone).
+ */
+export function notDisbursed(series, years, {covered, approvedKeys}) {
+  const runs = (ys) => ys.reduce((out, y) => {
+    const last = out.at(-1);
+    if (last && y === last[1] + 1) last[1] = y;
+    else out.push([y, y]);
+    return out;
+  }, []).map(([a, b]) => (a === b ? `${a}` : `${a}–${b}`)).join(", ");
+  const parts = [];
+  for (const s of series) {
+    if (approvedKeys && !approvedKeys.has(s.key)) continue;
+    const missing = years.filter((y) => !covered(s, y));
+    if (!missing.length) continue;
+    parts.push(missing.length === years.length ? s.label : `${s.label} ${runs(missing)}`);
+  }
+  return parts;
 }
 
 /** A note naming the shown banks whose reports give no country split, and the "–" key. */

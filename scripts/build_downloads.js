@@ -54,6 +54,7 @@ async function main() {
   const meta = await readJson("meta.json");
   const banks = await readJson("banks.json");
   const countries = await readJson("countries.json");
+  const donorName = new Map((await readJson("donors.json")).map((d) => [d.donor_code, d.name]));
   const tables = {
     projects: await readParquet("projects"),
     dyad: await readParquet("dyad"),
@@ -62,6 +63,13 @@ async function main() {
     influence: await readParquet("influence"),
     bank_stats: await readParquet("bank_stats"),
     cabei_private: await readParquet("cabei_private"),
+    disbursements: await readParquet("disbursements"),
+    disbursement_coverage: await readParquet("disbursement_coverage"),
+    bilateral: (await readParquet("bilateral")).map((d) => {
+      if (!donorName.has(d.donor_code)) throw new Error(`bilateral: donor ${d.donor_code} is not in donors.json`);
+      return {...d, donor: donorName.get(d.donor_code)};
+    }),
+    bilateral_sectors: await readParquet("bilateral_sectors"),
     countries: countries.map((c) => ({...c, eu_member: c.eu != null, eu_from: c.eu?.from ?? null, eu_to: c.eu?.to ?? null}))
   };
   tables.bank_year = bankYear(tables.dyad, tables.unallocated, banks);
@@ -103,7 +111,8 @@ async function main() {
     {title: "U.S. Bureau of Economic Analysis via FRED: GDP implicit price deflator (A191RD3A086NBEA)", path: "https://fred.stlouisfed.org/series/A191RD3A086NBEA"},
     {title: "World Bank: World Development Indicators (NY.GDP.MKTP.CD, NY.GDP.MKTP.PP.CD) and country classifications", path: "https://datacatalog.worldbank.org"},
     {title: "Bailey, Strezhnev and Voeten: United Nations General Assembly ideal points", path: "https://doi.org/10.7910/DVN/LEJUQZ"},
-    {title: "OECD: DAC and CRS purpose codes", path: "https://www.oecd.org/en/data/insights/data-explainers/2024/10/purpose-codes-sector-classification.html"}
+    {title: "OECD: DAC and CRS purpose codes", path: "https://www.oecd.org/en/data/insights/data-explainers/2024/10/purpose-codes-sector-classification.html"},
+    {title: "OECD: Creditor Reporting System (CRS), bulk files: MDB disbursements and bilateral ODA", path: "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD"}
   ];
 
   // Frictionless Tabular Data Package (https://specs.frictionlessdata.io/).
@@ -118,7 +127,7 @@ async function main() {
     licenses: [{name: "CC-BY-4.0", title: LICENCE.name, path: LICENCE.href}],
     contributors: [{title: THESIS.authorShort, role: "author", email: CONTACT.email, path: REPOS.profile}],
     citation: cite.text,
-    keywords: ["multilateral development banks", "development finance", "loans", "eligibility", "shareholders", "OECD DAC"],
+    keywords: ["multilateral development banks", "development finance", "loans", "disbursements", "eligibility", "shareholders", "official development assistance", "OECD DAC"],
     sources,
     resources: files.map(({table, file, format, mediatype, rows, bytes, sha256: hash}) => ({
       profile: format === "csv" ? "tabular-data-resource" : "data-resource",

@@ -13,6 +13,10 @@ Fails (exit 1) on any broken invariant; prints deltas against the thesis baselin
   5. Shareholder weights sum to ~100% per bank-year on the basis used.
   6. EIB's EU and outside-EU parts add up to EIB; no constant-2025 or PPP
      amount exists for 2026 (the deflator and PPP series end in 2025).
+  7.-8. Hand checks of the splits; votes held by borrowing members.
+  9. Disbursements and bilateral ODA: rows only in bank-years a source covers
+     (never a zero), one DAC status per donor-year, and totals that match the
+     scraper's CRS tables, debt relief left out.
 
 With --public DIR, checks the public edition (npm run build:public) instead:
 nothing that src/data/permissions.json withholds may be left anywhere in DIR,
@@ -299,6 +303,8 @@ def check_live(con: duckdb.DuckDBPyConnection, checks: Checks) -> None:
     checks.require(votes[1] == 0, f"no share where eligibility is not coded ({votes[1]} found)")
     checks.require(votes[2] == 0, f"borrower and unknown shares within 0-100% ({votes[2]} outside)")
 
+    check_flows(con, checks, banks, meta)
+
     print("Deltas against the thesis panel (eligible view, 2002-2025; informational)")
     live = thesis_sample(con, DATA)
     for bank, (n, usd, _ppp) in sorted(live.items()):
@@ -308,6 +314,88 @@ def check_live(con: duckdb.DuckDBPyConnection, checks: Checks) -> None:
     total = sum(v[1] for v in live.values())
     print(f"  all    obs {sum(v[0] for v in live.values()):5}           constant-2025 {total / 1e6:13,.0f}m "
           f"({(total / THESIS['total']['usd_2025'] - 1) * 100:+6.2f}%)")
+
+
+def check_flows(con: duckdb.DuckDBPyConnection, checks: Checks, banks: list[dict], meta: dict) -> None:
+    """9. MDB disbursements and bilateral ODA, against the scraper's CRS tables."""
+    print("9. Disbursements and bilateral ODA (OECD CRS)")
+    flows = meta.get("flows")
+    checks.require(bool(flows), "meta.json describes the flows (meta.flows)")
+    if not flows:
+        return
+    disb, cov = parquet("disbursements.parquet"), parquet("disbursement_coverage.parquet")
+    bil, sec = parquet("bilateral.parquet"), parquet("bilateral_sectors.parquet")
+    scraper_disb = SCRAPER / "output" / "disbursements_by_year.csv"
+    scraper_bil = SCRAPER / "output" / "bilateral_oda.csv"
+    debt_sector = flows["debt_relief_left_out"]["sector"]
+    con.execute("create or replace temp table bank_ids(bank_id varchar, bank varchar)")
+    con.executemany("insert into bank_ids values (?, ?)", sorted((b["bank_id"], b["bank"]) for b in banks))
+
+    # A bank-year no source covers has no rows: it is "not covered", never 0.
+    outside = con.execute(f"""select count(*) from {disb} d left join {cov} c using (bank, year)
+                              where c.status is null or c.status not in ('covered', 'partial')""").fetchone()[0]
+    checks.require(outside == 0, f"disbursements only in bank-years a source covers ({outside} rows outside)")
+    # A negative amount is a correction the bank reported (money returned), kept as reported.
+    zero, negative, returned = con.execute(f"""select count(*) filter (where usd_nominal is null or usd_nominal = 0),
+                                                      count(*) filter (where usd_nominal < 0),
+                                                      coalesce(sum(usd_nominal) filter (where usd_nominal < 0), 0)
+                                               from {disb}""").fetchone()
+    checks.require(zero == 0, f"no disbursement row is zero or missing ({zero} found)")
+    print(f"  note {negative} country-years with negative disbursements (corrections reported to the CRS), "
+          f"US${-returned / 1e6:,.1f} million in all")
+    unknown = sorted({row[0] for row in con.execute(f"select bank from {disb} union select bank from {cov}").fetchall()}
+                     - {b["bank"] for b in banks})
+    checks.require(not unknown, f"every bank with flows is in banks.json (unknown: {unknown or 'none'})")
+    duplicated = con.execute(f"select count(*) from (select bank, year from {cov} group by all having count(*) > 1)").fetchone()[0]
+    checks.require(duplicated == 0, f"one coverage row per bank-year ({duplicated} duplicated)")
+    orphans = con.execute(f"""select (select count(*) from {disb} where iso3 is null and ppp_2025 is not null)
+                                   + (select count(*) from {bil} where iso3 is null
+                                      and (approved_ppp_2025 is not null or disbursed_ppp_2025 is not null))""").fetchone()[0]
+    checks.require(orphans == 0, f"no PPP amount without a country ({orphans} found)")
+    differ = con.execute(f"""
+      with site as (select bank, year, sum(usd_nominal) as usd from {disb} group by all),
+           src as (select b.bank, cast(s.year as int) as year, sum(cast(s.disbursement_usd as double)) as usd
+                   from read_csv('{scraper_disb}', all_varchar = true) s join bank_ids b using (bank_id) group by all)
+      select count(*) from site full join src using (bank, year)
+      where site.usd is null or src.usd is null or abs(site.usd - src.usd) > {TOLERANCE} * src.usd""").fetchone()[0]
+    checks.require(differ == 0, f"disbursements match the scraper's per bank-year ({differ} bank-years differ)")
+    # The site labels all of the EIB's CRS disbursements as lending outside the
+    # EU: true while no recipient was an EU member state in the year concerned.
+    countries = json.loads((DATA / "countries.json").read_text(encoding="utf-8"))
+    eu = [(c["iso3"], c["eu"].get("from") or 0, c["eu"].get("to") or 9999) for c in countries if c.get("eu")]
+    con.execute("create or replace temp table eu_years(iso3 varchar, eu_from int, eu_to int)")
+    con.executemany("insert into eu_years values (?, ?, ?)", eu)
+    inside = con.execute(f"""select count(*) filter (where e.iso3 is not null), count(*) filter (where d.eib_arm is distinct from 'Outside EU')
+                             from {disb} d left join eu_years e on e.iso3 = d.iso3 and d.year >= e.eu_from and d.year < e.eu_to
+                             where d.bank = 'EIB'""").fetchone()
+    checks.require(inside == (0, 0), f"the EIB's disbursements are all outside the EU, and labelled so "
+                                     f"({inside[0]} rows in a then EU member, {inside[1]} labelled otherwise)")
+
+    statuses = con.execute(f"""select count(*) filter (where n > 1), count(*) filter (where bad)
+                               from (select year, donor_code, count(distinct dac_status) as n,
+                                            bool_or(dac_status not in ('DAC', 'non-DAC')) as bad
+                                     from {bil} group by all)""").fetchone()
+    checks.require(statuses == (0, 0), f"each donor-year is DAC or non-DAC, one or the other "
+                                       f"({statuses[0]} with two, {statuses[1]} with another status)")
+    # Bilateral ODA without debt relief, per year and DAC status, as in the
+    # scraper's table; the sector split adds up to the same.
+    differ = con.execute(f"""
+      with site as (select year, dac_status, sum(approved_usd_nominal) as a, sum(disbursed_usd_nominal) as d from {bil} group by all),
+           sectors as (select year, dac_status, sum(approved_usd_nominal) as a, sum(disbursed_usd_nominal) as d from {sec} group by all),
+           src as (select cast(year as int) as year, dac_status, sum(cast(commitment_usd as double)) as a,
+                          sum(cast(disbursement_usd as double)) as d
+                   from read_csv('{scraper_bil}', all_varchar = true)
+                   where sector_category_code is distinct from '{debt_sector}' group by all)
+      select count(*) filter (where site.d is null or src.d is null or abs(site.a - src.a) > {TOLERANCE} * abs(src.a) + 1
+                                    or abs(site.d - src.d) > {TOLERANCE} * abs(src.d) + 1),
+             count(*) filter (where sectors.d is null or abs(sectors.a - site.a) > {TOLERANCE} * abs(site.a) + 1
+                                    or abs(sectors.d - site.d) > {TOLERANCE} * abs(site.d) + 1)
+      from site full join src using (year, dac_status) left join sectors using (year, dac_status)""").fetchone()
+    checks.require(differ[0] == 0, f"bilateral ODA, less debt relief, matches the scraper's per year and DAC status ({differ[0]} differ)")
+    checks.require(differ[1] == 0, f"the sector split adds up to bilateral ODA per year and DAC status ({differ[1]} differ)")
+    donors = {d["donor_code"] for d in json.loads((DATA / "donors.json").read_text(encoding="utf-8"))}
+    missing = sorted({row[0] for row in con.execute(f"select distinct donor_code from {bil}").fetchall()} - donors)
+    checks.require(not missing, f"donors.json lists every donor ({len(donors)}; missing: {missing or 'none'})")
 
 
 RECORDS_SHOWN = {"open", "granted"}

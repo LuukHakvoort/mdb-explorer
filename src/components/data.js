@@ -15,7 +15,13 @@ const PARQUET = {
   bank_stats: FileAttachment("../data/bank_stats.parquet"),
   cabei_private: FileAttachment("../data/cabei_private.parquet"),
   sector_cy: FileAttachment("../data/sector_cy.parquet"),
-  currency_year: FileAttachment("../data/currency_year.parquet")
+  currency_year: FileAttachment("../data/currency_year.parquet"),
+  // From the OECD CRS: MDB disbursements, and bilateral donors' ODA.
+  disbursements: FileAttachment("../data/disbursements.parquet"),
+  disbursement_coverage: FileAttachment("../data/disbursement_coverage.parquet"),
+  bilateral: FileAttachment("../data/bilateral.parquet"),
+  bilateral_sectors: FileAttachment("../data/bilateral_sectors.parquet"),
+  oda_recipients: FileAttachment("../data/oda_recipients.parquet")
 };
 
 const JSON_FILES = {
@@ -23,6 +29,7 @@ const JSON_FILES = {
   countries: FileAttachment("../data/countries.json"),
   meta: FileAttachment("../data/meta.json"),
   sectors: FileAttachment("../data/sectors.json"),
+  donors: FileAttachment("../data/donors.json"),
   thesis: FileAttachment("../data/thesis_baseline.json"),
   world: FileAttachment("../data/world/countries-50m.json"),
   worldLow: FileAttachment("../data/world/countries-110m.json")
@@ -57,6 +64,7 @@ export const getBanks = () => json("banks");
 export const getCountries = () => json("countries");
 export const getMeta = () => json("meta");
 export const getSectors = () => json("sectors");
+export const getDonors = () => json("donors");
 export const getWorld = () => json("world");
 export const getWorldLow = () => json("worldLow");
 

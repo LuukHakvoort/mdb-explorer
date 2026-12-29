@@ -15,7 +15,12 @@ the same inputs writes the same files, apart from meta.json's built_at):
   src/data/influence.parquet     country x bank x year: vote weight x bank lending
   src/data/bank_stats.parquet    bank x year: Gini of vote shares and other indicators
   src/data/cabei_private.parquet CABEI private-sector approvals (country x year totals)
-  src/data/banks.json, countries.json, sectors.json, meta.json
+  src/data/disbursements.parquet bank x country x year: gross disbursements, where a source covers the year
+  src/data/disbursement_coverage.parquet  bank x year: covered, partial or not covered
+  src/data/bilateral.parquet     donor x country x year: bilateral ODA approved and disbursed (OECD CRS)
+  src/data/bilateral_sectors.parquet  DAC status x country x year x sector group
+  src/data/oda_recipients.parquet  country x year: on the DAC List of ODA Recipients (it received bilateral ODA)
+  src/data/banks.json, countries.json, sectors.json, donors.json, meta.json
 
 Rules applied once here (see the methodology page):
   - Projects whose bank status means "not yet approved" (pipeline_stage == 1) are dropped.
@@ -55,6 +60,14 @@ ELIG = Path(os.environ.get("MDB_ELIGIBILITY_DIR", ROOT.parent / "mdb_eligibility
 OUT = Path(os.environ.get("SITE_DATA_DIR", ROOT / "src" / "data")).resolve()
 PROJECTS_CSV = Path(os.environ.get("MDB_PROJECTS_CSV", SCRAPER / "output" / "all_mdb_projects_usd.csv"))
 REPORTED_TOTALS = SCRAPER / "online pulled data" / "extracted" / "reported_totals.csv"
+# From the OECD CRS (the scraper's crs_bilateral.py and disbursements.py).
+BILATERAL_CSV = SCRAPER / "output" / "bilateral_oda.csv"
+DISBURSEMENTS_CSV = SCRAPER / "output" / "disbursements_by_year.csv"
+DISBURSEMENT_COVERAGE_CSV = SCRAPER / "output" / "disbursements_coverage.csv"
+CRS_MANIFEST = SCRAPER / "output" / "crs_flows_manifest.json"
+# Debt relief (DAC sector 600): the CRS records a debt forgiven as money
+# disbursed, though nothing is paid out, so the flows leave it out.
+DEBT_SECTOR = "600"
 # Read from the source tree, also when OUT is a staged copy.
 PERMISSIONS = ROOT / "src" / "data" / "permissions.json"
 RECORDS_SHOWN = {"open", "granted"}
@@ -751,6 +764,123 @@ def write_parquet(con: duckdb.DuckDBPyConnection, table: str, name: str | None =
     return path
 
 
+def flows(con: duckdb.DuckDBPyConnection, banks: list[dict]) -> dict:
+    """MDB disbursements and bilateral ODA, from the scraper's tables built on the OECD CRS.
+
+    disbursements          bank x year x country: gross disbursements, for the
+                           bank-years a source covers (none for the others: not
+                           covered, never 0). The CRS's EIB rows are its lending
+                           outside the EU.
+    disbursement_coverage  bank x year: covered, partial or not covered, and why.
+    bilateral              donor x year x country: bilateral ODA approved
+                           (commitments) and disbursed, with the donor's DAC
+                           status that year.
+    bilateral_sectors      DAC status x year x country x sector group.
+    oda_recipients         country x year on the DAC List of ODA Recipients,
+                           the only recipients the CRS covers: those that
+                           received bilateral ODA that year.
+
+    A recipient outside the site's country list (a few small territories), and
+    one that is not a country, has no iso3: it counts as unallocated, with no PPP.
+    Debt relief is left out of both measures and both kinds of flow (the
+    scraper leaves it out of the MDB disbursements); meta.json gives what was
+    left out. Returns the donor list (donors.json) and the facts for meta.json.
+    """
+    manifest = json.loads(CRS_MANIFEST.read_text(encoding="utf-8"))
+    con.execute("create or replace temp table bank_label(bank_id varchar, bank varchar)")
+    con.executemany("insert into bank_label values (?, ?)", sorted((b["bank_id"], b["bank"]) for b in banks))
+    con.execute("""create or replace temp table site_countries as
+      select iso3 from dyad union select iso3 from membership union select iso3 from projects where iso3 is not null""")
+    con.execute("create or replace temp table sector_map(code varchar, sector_group varchar)")
+    con.executemany("insert into sector_map values (?, ?)", sorted((code, gid) for gid, _, codes in SECTOR_GROUPS for code in codes))
+    country = "case when {c} in (select iso3 from site_countries) then {c} end"
+    con.execute(f"""create or replace temp table disbursement_rows as
+      select l.bank, cast(d.year as int) as year, {country.format(c="d.country_code")} as iso3, d.*
+      from read_csv('{DISBURSEMENTS_CSV}', all_varchar = true) d join bank_label l using (bank_id)""")
+    con.execute("""create or replace table disbursements as
+      select bank, case when bank = 'EIB' then 'Outside EU' end as eib_arm, year, iso3,
+             sum(cast(disbursement_usd as double)) as usd_nominal,
+             sum(try_cast(disbursement_usd_2025 as double)) as usd_2025,
+             case when iso3 is not null then sum(try_cast(disbursement_ppp_2025 as double)) end as ppp_2025,
+             any_value(coverage) as coverage, any_value(source) as source
+      from disbursement_rows group by bank, year, iso3 order by bank, year, iso3 nulls last""")
+    unknown = con.execute(f"""select distinct bank_id from read_csv('{DISBURSEMENTS_CSV}', all_varchar = true)
+                              where bank_id not in (select bank_id from bank_label)""").fetchall()
+    if unknown:
+        raise SystemExit(f"error: disbursements for banks not in banks.json: {unknown}")
+    con.execute(f"""create or replace table disbursement_coverage as
+      select l.bank, cast(c.year as int) as year, c.source, c.status, nullif(c.note, '') as note,
+             try_cast(c.commitment_usd as double) as source_commitment_usd,
+             try_cast(c.disbursement_usd as double) as source_disbursement_usd,
+             try_cast(c.debt_relief_usd as double) as debt_relief_usd,
+             nullif(c.windows_reported, '') as windows_reported,
+             nullif(c.windows_without_disbursements, '') as windows_without_disbursements
+      from read_csv('{DISBURSEMENT_COVERAGE_CSV}', all_varchar = true) c join bank_label l using (bank_id)
+      qualify row_number() over (partition by l.bank, c.year order by (c.chosen = 'yes') desc, c.source) = 1
+      order by l.bank, year""")
+    measures = """sum(cast(commitment_usd as double)) as approved_usd_nominal,
+             sum(try_cast(commitment_usd_2025 as double)) as approved_usd_2025,
+             case when iso3 is not null then sum(try_cast(commitment_ppp_2025 as double)) end as approved_ppp_2025,
+             sum(cast(disbursement_usd as double)) as disbursed_usd_nominal,
+             sum(try_cast(disbursement_usd_2025 as double)) as disbursed_usd_2025,
+             case when iso3 is not null then sum(try_cast(disbursement_ppp_2025 as double)) end as disbursed_ppp_2025"""
+    con.execute(f"""create or replace temp table bilateral_debt as
+      select cast(year as int) as year, dac_status,
+             sum(cast(commitment_usd as double)) as approved_usd_nominal,
+             sum(cast(disbursement_usd as double)) as disbursed_usd_nominal
+      from read_csv('{BILATERAL_CSV}', all_varchar = true) where sector_category_code = '{DEBT_SECTOR}'
+      group by all order by year, dac_status""")
+    con.execute(f"""create or replace temp table bilateral_rows as
+      select cast(year as int) as year, donor_code, donor_name, dac_status, {country.format(c="country_code")} as iso3,
+             coalesce(m.sector_group, 'unallocated') as sector_group, b.* exclude (year, donor_code, donor_name, dac_status)
+      from read_csv('{BILATERAL_CSV}', all_varchar = true) b left join sector_map m on m.code = b.sector_category_code
+      where b.sector_category_code is distinct from '{DEBT_SECTOR}'""")
+    con.execute(f"""create or replace table bilateral as
+      select year, donor_code, dac_status, iso3, {measures}
+      from bilateral_rows group by year, donor_code, dac_status, iso3 order by year, donor_code, iso3 nulls last""")
+    con.execute(f"""create or replace table bilateral_sectors as
+      select year, dac_status, iso3, sector_group, {measures}
+      from bilateral_rows group by year, dac_status, iso3, sector_group
+      order by year, dac_status, iso3 nulls last, sector_group""")
+    con.execute("""create or replace table oda_recipients as
+      select distinct iso3, year from bilateral
+      where iso3 is not null and (approved_usd_nominal > 0 or disbursed_usd_nominal > 0) order by iso3, year""")
+    statuses = con.execute("select count(*) from (select year, donor_code from bilateral group by all having count(distinct dac_status) > 1)").fetchone()[0]
+    if statuses:
+        raise SystemExit(f"error: {statuses} donor-years have more than one DAC status")
+    rules = manifest["rules"]
+    donors = []
+    for code, name, first, last, total in con.execute("""
+      select donor_code, arg_max(donor_name, year), min(year), max(year), sum(try_cast(disbursement_usd_2025 as double))
+      from bilateral_rows group by donor_code order by 5 desc nulls last, donor_code""").fetchall():
+        joined = rules["dac_joined"].get(code)
+        donors.append({"donor_code": code, "name": name, "first_year": first, "last_year": last,
+                       "dac_member_from": "before 2002" if code in rules["dac_before_2002"] else joined,
+                       "disbursed_usd_2025": total})
+    years = con.execute("select min(year), max(year) from bilateral").fetchone()
+    mdb_debt = con.execute("""select bank, sum(debt_relief_usd) from disbursement_coverage
+                              where debt_relief_usd > 0 group by bank order by 2 desc, bank""").fetchall()
+    bilateral_debt = con.execute("select * from bilateral_debt").fetchall()
+    return {
+        "donors": donors,
+        "meta": {
+            "source": "OECD Creditor Reporting System (CRS), bulk files",
+            "crs_files": [{"file": f["archive"], "rows": f["rows"], "sha256": f["sha256"]} for f in manifest["files"]],
+            "years": list(years),
+            "rules": rules,
+            "n_donors": len(donors),
+            "n_dac_donors_last_year": sum(1 for d in donors if d["dac_member_from"] == "before 2002"
+                                          or (isinstance(d["dac_member_from"], int) and d["dac_member_from"] <= years[1])),
+            "debt_relief_left_out": {
+                "sector": DEBT_SECTOR,
+                "mdb_disbursed_usd": {bank: round(usd) for bank, usd in mdb_debt},
+                "bilateral": [{"year": y, "dac_status": s, "approved_usd_nominal": round(a), "disbursed_usd_nominal": round(d)}
+                              for y, s, a, d in bilateral_debt],
+            },
+        },
+    }
+
+
 def logos_withheld(permissions: dict) -> list[str]:
     """The logos not cleared (neither free to use nor agreed to by the bank).
     Both editions leave their banks off the logo wheel; the public edition also
@@ -784,7 +914,8 @@ def main() -> int:
     public = "--public" in sys.argv[1:]
     gate = public_gate() if public else private_gate()
     for path in (PROJECTS_CSV, ELIG / "data" / "output" / "eligibility.csv", ELIG / "data" / "output" / "membership.csv",
-                 ELIG / "scripts" / "report_recipient_votes.py"):
+                 ELIG / "scripts" / "report_recipient_votes.py", BILATERAL_CSV, DISBURSEMENTS_CSV,
+                 DISBURSEMENT_COVERAGE_CSV, CRS_MANIFEST):
         if not path.is_file():
             print(f"error: missing {path}", file=sys.stderr)
             return 2
@@ -806,13 +937,16 @@ def main() -> int:
                                  count(*) filter (where record_level in ('bank-year total', 'country-year total')),
                                  count(*) filter (where record_level = 'unlisted remainder') from projects""").fetchone()
     counts.update({"kept": kept[0], "operations": kept[1], "report_totals": kept[2], "unlisted_remainders": kept[3]})
+    flow = flows(con, banks)
+    (OUT / "donors.json").write_text(json.dumps(flow["donors"], indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     files = {}
     if public:
         # Operation-level records only for the banks whose terms or answers allow it.
         shown = ", ".join(f"'{bank}'" for bank in gate["records_shown"]) or "NULL"
         con.execute(f"create or replace table projects_public as select * from projects where bank in ({shown})")
     for table in ("projects", "dyad", "unallocated", "membership", "influence", "bank_stats", "cabei_private",
-                  "sector_cy", "currency_year"):
+                  "sector_cy", "currency_year", "disbursements", "disbursement_coverage", "bilateral", "bilateral_sectors",
+                  "oda_recipients"):
         source = "projects_public" if public and table == "projects" else table
         path = write_parquet(con, source, table)
         files[path.name] = {"rows": con.execute(f"select count(*) from {source}").fetchone()[0],
@@ -910,6 +1044,7 @@ def main() -> int:
         "files": files,
         "splits": splits,
         "split_checks": split_checks,
+        "flows": flow["meta"],
         "build": gate,
     }
     dyad_manifest = SCRAPER / "output" / "dyad_manifest.json"

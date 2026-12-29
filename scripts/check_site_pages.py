@@ -46,8 +46,10 @@ THESIS_PDF = ROOT / "src" / "assets" / "thesis.pdf"
 BASE = "/mdb-explorer/"
 
 PAGES = [
-    "", "explorer/", "explorer/globe", "explorer/country", "explorer/country?iso3=UKR&year=2023",
-    "explorer/finance", "explorer/finance?iso3=IND", "explorer/eligibility", "explorer/sectors",
+    "", "explorer/", "explorer/?measure=disbursed", "explorer/globe", "explorer/globe?measure=disbursed&year=2015",
+    "explorer/country", "explorer/country?iso3=UKR&year=2023", "explorer/country?iso3=KEN&measure=disbursed&period=all",
+    "explorer/finance", "explorer/finance?iso3=IND", "explorer/disbursements", "explorer/disbursements?iso3=KEN",
+    "explorer/bilateral", "explorer/bilateral?measure=disbursed&iso3=ETH", "explorer/eligibility", "explorer/sectors",
     "explorer/currencies", "explorer/eib", "explorer/shareholders", "explorer/statistics",
     "data/downloads", "data/methodology", "data/sources", "about/privacy", "about/legal",
     "about/accessibility",

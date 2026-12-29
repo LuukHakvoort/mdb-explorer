@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-28T22:36:06+00:00",
+ "built_at": "2026-12-29T03:53:10+00:00",
  "years": [
   2002,
   2026
@@ -9,9 +9,9 @@
  "sources": {
   "scraper": {
    "path_name": "mdbs_scraper_corrected",
-   "commit": "b171667",
+   "commit": "fc81f7e",
    "branch": "ceb-adapter",
-   "dirty": true,
+   "dirty": false,
    "projects_sha256": "93865f340679252864fe403f0dd5b5c761d4b71d706bfc209fdb5767372fb0b4"
   },
   "eligibility": {
@@ -500,6 +500,31 @@
    "rows": 740,
    "bytes": 27182,
    "sha256": "a14a3bbb7dd1a19a0c7d7d29257e6e542c272588240e07fcea0c8ed20a5d24f7"
+  },
+  "disbursements.parquet": {
+   "rows": 10423,
+   "bytes": 221694,
+   "sha256": "4e321fe56d9f2bda4bb8b3eb5e2fd3906e540d9eadc7513e7468632373799f1d"
+  },
+  "disbursement_coverage.parquet": {
+   "rows": 328,
+   "bytes": 8342,
+   "sha256": "76381f7b23042119a9721cf7007195e19803c0511fe21af0bd3c860c50b5a808"
+  },
+  "bilateral.parquet": {
+   "rows": 72287,
+   "bytes": 2726657,
+   "sha256": "4dc3bcf237bcef941a5cbe0fbe297eedb01d5c3abbded6f5934cced16a544db7"
+  },
+  "bilateral_sectors.parquet": {
+   "rows": 57974,
+   "bytes": 2231733,
+   "sha256": "50d7ebaf7286c7790e9685e0606eafa992e6a77f91be68292212f4a583da8115"
+  },
+  "oda_recipients.parquet": {
+   "rows": 3310,
+   "bytes": 2325,
+   "sha256": "76e11fabc72a432e7bdaee33f3d7eddcd79ab56993699d7db806b4a9f27789fd"
   }
  },
  "splits": {
@@ -1353,6 +1378,401 @@
    "kept": true
   }
  ],
+ "flows": {
+  "source": "OECD Creditor Reporting System (CRS), bulk files",
+  "crs_files": [
+   {
+    "file": "CRS 2002-03 data.zip",
+    "rows": 234597,
+    "sha256": "03bd867c7142d57a837d3c8523a1901ad6b27ada5decf86079143c64373fd55a"
+   },
+   {
+    "file": "CRS 2004-05 data.zip",
+    "rows": 303553,
+    "sha256": "d1ab2dbb6bb9991972cc675f0f41091992a8b636b62711171b20e3f9a82ed73b"
+   },
+   {
+    "file": "CRS 2006 data.zip",
+    "rows": 170216,
+    "sha256": "c6e7751dde64c23e06d859bb0cc766b1ee6df1353795de04b023a4f6877566f8"
+   },
+   {
+    "file": "CRS 2007 data.zip",
+    "rows": 178717,
+    "sha256": "b4de56d4cc48afdfb88a08b77e8a2684c40c405fedc5645099acb49b1676ee2a"
+   },
+   {
+    "file": "CRS 2008 data.zip",
+    "rows": 192221,
+    "sha256": "c08cf53d46e58835ab82f81f8c412c44226921b5535a87c0d5d4fc860b3e4929"
+   },
+   {
+    "file": "CRS 2009 data.zip",
+    "rows": 241861,
+    "sha256": "d4541f0c35a3308596b578c7b6a3973a116fea48ddfccb9687c4fa6d5b038049"
+   },
+   {
+    "file": "CRS 2010 data.zip",
+    "rows": 236610,
+    "sha256": "5fc6cadcce6c0bb643293f21a0249a78dc4631e0ae2263eae822c673fd5c0327"
+   },
+   {
+    "file": "CRS 2011 data.zip",
+    "rows": 228453,
+    "sha256": "2431ce06d4c91882e08ae44e58e228a40573cd5733dc68c51181e46dcf05a2fb"
+   },
+   {
+    "file": "CRS 2012 data.zip",
+    "rows": 227332,
+    "sha256": "d34888b00f3f9e2f311e952959751311d5c0631536e8d554e7b398a9226e193c"
+   },
+   {
+    "file": "CRS 2013 data.zip",
+    "rows": 231751,
+    "sha256": "23a9353af4a480c888ab4d3d5c29914cf854a5701b47828de0611e20e2a6ab42"
+   },
+   {
+    "file": "CRS 2014 data.zip",
+    "rows": 229646,
+    "sha256": "f385417796f63fedbc800f1f8a8a884bb08a891aa3ef460362b1555ecd963e38"
+   },
+   {
+    "file": "CRS 2015 data.zip",
+    "rows": 230590,
+    "sha256": "a271bd3d07d1fa3ffa9c010c464fbb2ff6ed8506aaaeb7fd769579d21e3c9cde"
+   },
+   {
+    "file": "CRS 2016 data.zip",
+    "rows": 232359,
+    "sha256": "73fd4b9995cde28db2eb74f789e02367223ff912b2731d7db2f6fee759c85595"
+   },
+   {
+    "file": "CRS 2017 data.zip",
+    "rows": 264101,
+    "sha256": "a6965b07f3d847efff88dbea159b4725c0115fefdf932da12cafc2a11363a51d"
+   },
+   {
+    "file": "CRS 2018 data.zip",
+    "rows": 297394,
+    "sha256": "fb54a6fa5ae56327eba2d8ac31dd9f92f6a6b96513b2081522d52b425392a6da"
+   },
+   {
+    "file": "CRS 2019 data.zip",
+    "rows": 300790,
+    "sha256": "abbb772a8ed0c1420aab2fa71031c378ab849725dbe231ae8f4e17d06fd29957"
+   },
+   {
+    "file": "CRS 2020 data.zip",
+    "rows": 314603,
+    "sha256": "82aa7ad85b360b72f47ff931f35823d2b0ff944c2fab3638e6f8ada651d11f5b"
+   },
+   {
+    "file": "CRS 2021 data.zip",
+    "rows": 399867,
+    "sha256": "c7c7e3c2150acdd4a4b4ca1a5e9518d655e643958e526fa1d1099180420db520"
+   },
+   {
+    "file": "CRS 2022 data.zip",
+    "rows": 373060,
+    "sha256": "34bdd5d35d6ce8f2780be029448b385a48a7edf1514ecf654d487dc4430f2363"
+   },
+   {
+    "file": "CRS 2023 data.zip",
+    "rows": 393360,
+    "sha256": "715ae4ea4a8a2d9250cdf6cfef97a763eb36eb74c1c201e1cd2ac81c50566326"
+   },
+   {
+    "file": "CRS 2024 data.zip",
+    "rows": 370080,
+    "sha256": "6fda18e66dce359dd363e1bbb7db882677666eb1723314e7537121f35ca29b41"
+   }
+  ],
+  "years": [
+   2002,
+   2024
+  ],
+  "rules": {
+   "bilateral_donors": "DonorCode below 900, less 104 (Nordic Development Fund), 807 (UNEP), 811 (Global Environment Facility)",
+   "oda_only": "Category 10",
+   "left_out_bi_multi": [
+    "2",
+    "4"
+   ],
+   "debt_relief": "PurposeCode 600xx: kept and marked (bilateral: sector_category_code 600; lenders: debt_relief yes); not money paid out",
+   "dac_before_2002": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "18",
+    "21",
+    "22",
+    "40",
+    "50",
+    "301",
+    "302",
+    "701",
+    "801",
+    "820"
+   ],
+   "dac_joined": {
+    "742": 2010,
+    "20": 2013,
+    "61": 2013,
+    "68": 2013,
+    "69": 2013,
+    "76": 2013,
+    "75": 2016,
+    "84": 2022,
+    "82": 2023
+   },
+   "lender_donors": {
+    "901": "ibrd",
+    "903": "ifc",
+    "905": "ida",
+    "906": "cdb",
+    "909": "idb",
+    "910": "cabei",
+    "913": "afdb",
+    "914": "afdb",
+    "915": "adb",
+    "921": "afesd",
+    "951": "opecfund",
+    "953": "badea",
+    "976": "isdb",
+    "981": "bstdb",
+    "988": "ifad",
+    "990": "ebrd",
+    "1013": "ceb",
+    "1015": "caf",
+    "1019": "idbinvest",
+    "1024": "aiib",
+    "1044": "ndb"
+   },
+   "lender_agencies": {
+    "918/3": "eib",
+    "976/3": "icd"
+   }
+  },
+  "n_donors": 51,
+  "n_dac_donors_last_year": 31,
+  "debt_relief_left_out": {
+   "sector": "600",
+   "mdb_disbursed_usd": {
+    "IDA": 34748510112,
+    "AfDB": 13673593887,
+    "IDB": 904190000,
+    "IFAD": 138197975,
+    "OPEC Fund": 60151241,
+    "ADB": 43869754,
+    "Arab Fund": 14773026,
+    "EIB": 11816257,
+    "IBRD": 330049
+   },
+   "bilateral": [
+    {
+     "year": 2002,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 6468208833,
+     "disbursed_usd_nominal": 5535219535
+    },
+    {
+     "year": 2003,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 16012490530,
+     "disbursed_usd_nominal": 10016461174
+    },
+    {
+     "year": 2004,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 7998331277,
+     "disbursed_usd_nominal": 8181595041
+    },
+    {
+     "year": 2005,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 26706417916,
+     "disbursed_usd_nominal": 26044382471
+    },
+    {
+     "year": 2006,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 22340622975,
+     "disbursed_usd_nominal": 21048936529
+    },
+    {
+     "year": 2007,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 8986836799,
+     "disbursed_usd_nominal": 10211243033
+    },
+    {
+     "year": 2008,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 9736180706,
+     "disbursed_usd_nominal": 11484987817
+    },
+    {
+     "year": 2008,
+     "dac_status": "non-DAC",
+     "approved_usd_nominal": 10331393,
+     "disbursed_usd_nominal": 10331393
+    },
+    {
+     "year": 2009,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 2820666932,
+     "disbursed_usd_nominal": 3319527538
+    },
+    {
+     "year": 2010,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 3780666548,
+     "disbursed_usd_nominal": 4533016913
+    },
+    {
+     "year": 2011,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 4002034919,
+     "disbursed_usd_nominal": 6709256840
+    },
+    {
+     "year": 2011,
+     "dac_status": "non-DAC",
+     "approved_usd_nominal": 164745,
+     "disbursed_usd_nominal": 164745
+    },
+    {
+     "year": 2012,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 2879318203,
+     "disbursed_usd_nominal": 3440719946
+    },
+    {
+     "year": 2013,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 3908258056,
+     "disbursed_usd_nominal": 6718036503
+    },
+    {
+     "year": 2014,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 643539076,
+     "disbursed_usd_nominal": 1517535259
+    },
+    {
+     "year": 2015,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 417509988,
+     "disbursed_usd_nominal": 617331808
+    },
+    {
+     "year": 2015,
+     "dac_status": "non-DAC",
+     "approved_usd_nominal": 2992021,
+     "disbursed_usd_nominal": 416044309
+    },
+    {
+     "year": 2016,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 2379527571,
+     "disbursed_usd_nominal": 2582122376
+    },
+    {
+     "year": 2016,
+     "dac_status": "non-DAC",
+     "approved_usd_nominal": 0,
+     "disbursed_usd_nominal": 424935902
+    },
+    {
+     "year": 2017,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 670278382,
+     "disbursed_usd_nominal": 822128753
+    },
+    {
+     "year": 2017,
+     "dac_status": "non-DAC",
+     "approved_usd_nominal": 0,
+     "disbursed_usd_nominal": 424938354
+    },
+    {
+     "year": 2018,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 202727190,
+     "disbursed_usd_nominal": 327520316
+    },
+    {
+     "year": 2018,
+     "dac_status": "non-DAC",
+     "approved_usd_nominal": 0,
+     "disbursed_usd_nominal": 424935902
+    },
+    {
+     "year": 2019,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 43378783,
+     "disbursed_usd_nominal": 217566746
+    },
+    {
+     "year": 2019,
+     "dac_status": "non-DAC",
+     "approved_usd_nominal": 0,
+     "disbursed_usd_nominal": 604383968
+    },
+    {
+     "year": 2020,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 954782667,
+     "disbursed_usd_nominal": 1120548466
+    },
+    {
+     "year": 2020,
+     "dac_status": "non-DAC",
+     "approved_usd_nominal": 3381010,
+     "disbursed_usd_nominal": 453321010
+    },
+    {
+     "year": 2021,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 734026699,
+     "disbursed_usd_nominal": 903266873
+    },
+    {
+     "year": 2022,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 135155961,
+     "disbursed_usd_nominal": 305053372
+    },
+    {
+     "year": 2022,
+     "dac_status": "non-DAC",
+     "approved_usd_nominal": 939948,
+     "disbursed_usd_nominal": 939948
+    },
+    {
+     "year": 2023,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 94809806,
+     "disbursed_usd_nominal": 232263936
+    },
+    {
+     "year": 2024,
+     "dac_status": "DAC",
+     "approved_usd_nominal": 281136693,
+     "disbursed_usd_nominal": 704322124
+    }
+   ]
+  }
+ },
  "build": {
   "public": true,
   "permissions_checked": "2026-12-27",

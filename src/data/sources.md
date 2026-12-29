@@ -51,6 +51,18 @@ The data on this site come from public sources: the banks’ own project data, a
 
 IATI licences are the ones each bank chose for its files in the [IATI Registry](https://iatiregistry.org/). Where a bank publishes the same data in several places, the terms of the place the data were taken from apply.
 
+## Disbursements and bilateral aid
+
+<div class="table-scroll">
+
+| Data | Source | Terms |
+|---|---|---|
+| What the banks disbursed | The [OECD Creditor Reporting System](https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD) (CRS), bulk files for 2002–2024: the banks’ own reports to the OECD | CC BY 4.0, with the OECD credited ([OECD terms and conditions](https://www.oecd.org/en/about/terms-conditions.html)). |
+| Bilateral aid (ODA) | The same CRS files: the reports of the DAC members and of the other countries that report to the OECD | As above. |
+| DAC membership | The dates on which countries joined the OECD Development Assistance Committee, from the DAC’s announcements | Public record. |
+
+</div>
+
 ## Reference data
 
 <div class="table-scroll">
@@ -128,7 +140,7 @@ display(html`<div class="table-scroll"><table>
 ```js
 display(html`<ul>
   <li><strong>My own work is open.</strong> The compiled data sets, the eligibility coding, the sector mapping, the prices and other derived figures, and this site’s texts and charts are mine, licensed under <a href=${LICENCE.href}>${LICENCE.short}</a>. Please cite them as ${CREDIT.by}.</li>
-  <li><strong>The banks’ records keep their publishers’ terms.</strong> The World Bank (for the IFC and MIGA too), the IDB, IDB Invest, CAF, FONPLATA and CABEI publish under open licences that allow reuse with credit, and so do the AfDB, the ADB and the IsDB for their IATI files, and the OECD for the reports of IFAD, the OPEC Fund and the Arab Fund. Most AfDB and ADB records here, though, come from the banks’ other files: MapAfrica, under the AfDB’s website terms, and the ADB Data Library, whose labels are not yet verified (see below). The EBRD, the CEB, the NIB, the AIIB and the websites of the AfDB and the IsDB allow personal or non-commercial use only, the EIB asks for permission, and the NDB, BADEA and the CDB state no terms beyond copyright. Check a bank’s terms before you republish its loan-level records.</li>
+  <li><strong>The banks’ records keep their publishers’ terms.</strong> The World Bank (for the IFC and MIGA too), the IDB, IDB Invest, CAF, FONPLATA and CABEI publish under open licences that allow reuse with credit, and so do the AfDB, the ADB and the IsDB for their IATI files, and the OECD for the reports of IFAD, the OPEC Fund and the Arab Fund and for the disbursements and bilateral aid. Most AfDB and ADB records here, though, come from the banks’ other files: MapAfrica, under the AfDB’s website terms, and the ADB Data Library, whose labels are not yet verified (see below). The EBRD, the CEB, the NIB, the AIIB and the websites of the AfDB and the IsDB allow personal or non-commercial use only, the EIB asks for permission, and the NDB, BADEA and the CDB state no terms beyond copyright. Check a bank’s terms before you republish its loan-level records.</li>
   <li><strong>Credit the banks too.</strong> When you use a bank’s records, name the bank and its source as well as this site, for example: World Bank Projects & Operations, via ${CREDIT.by}.</li>
   <li><strong>Corrections and removals.</strong> If you publish one of these sources and object to how your data are used here, or if you spot an error, write to me at <a href=${CONTACT.href}>${CONTACT.email}</a>. I will correct or remove the data concerned.</li>
 </ul>`);

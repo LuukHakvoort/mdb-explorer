@@ -7,20 +7,64 @@ import {worldFeatures, zoomMap, NO_DATA} from "./worldmap.js";
 import {BASES, money, moneyTick, count, escapeHtml} from "./format.js";
 import {param, setParam} from "./controls.js";
 
+// Money disbursed is drawn hatched, money approved solid, so that every chart
+// says which of the two it shows: stripes of the series' own colour at 45° over
+// a lighter tint of it. A series (or a ranking's row) asks for it with
+// `hatch: true`; its colour stays its own.
+export const tint = (color) => d3.interpolateRgb(color, "#ffffff")(0.55);
+export const hatchPattern = (color) => `repeating-linear-gradient(-45deg, ${color} 0 2px, ${tint(color)} 2px 6px)`;
+let hatchCount = 0;
+const SVG_NS = "http://www.w3.org/2000/svg";
+
+/**
+ * Fills for items with a colour and maybe `hatch`: the colour itself, or a
+ * pattern's URL. `addTo(plot)` puts the patterns into the plot's SVG.
+ */
+function hatchFills(items) {
+  const ids = new Map();
+  for (const item of items) if (item.hatch && !ids.has(item.color)) ids.set(item.color, `hatch-${++hatchCount}`);
+  const fill = (item) => (item.hatch ? `url(#${ids.get(item.color)})` : item.color);
+  const addTo = (plot) => {
+    const svg = plot?.tagName?.toLowerCase() === "svg" ? plot : plot?.querySelector?.("svg");
+    if (!ids.size || !svg) return plot;
+    const defs = document.createElementNS(SVG_NS, "defs");
+    for (const [color, id] of ids) {
+      const pattern = document.createElementNS(SVG_NS, "pattern");
+      for (const [k, v] of Object.entries({id, patternUnits: "userSpaceOnUse", width: 6, height: 6, patternTransform: "rotate(45)"})) pattern.setAttribute(k, v);
+      for (const [width, shade] of [[6, tint(color)], [2, color]]) {
+        const rect = document.createElementNS(SVG_NS, "rect");
+        rect.setAttribute("width", width);
+        rect.setAttribute("height", 6);
+        rect.setAttribute("fill", shade);
+        pattern.append(rect);
+      }
+      defs.append(pattern);
+    }
+    svg.prepend(defs);
+    return plot;
+  };
+  return {fill, addTo};
+}
+
+function swatchFill(sw, {color, pattern, hatch}) {
+  sw.style.background = color;
+  if (pattern || hatch) sw.style.backgroundImage = pattern ?? hatchPattern(color);
+}
+
 export function swatches(items, {title} = {}) {
   const div = document.createElement("div");
   div.className = "legend-row";
   div.setAttribute("role", "list");
   if (title) div.setAttribute("aria-label", title);
-  for (const {label, color, pattern} of items) {
-    const item = document.createElement("span");
-    item.setAttribute("role", "listitem");
+  for (const item of items) {
+    const {label} = item;
+    const entry = document.createElement("span");
+    entry.setAttribute("role", "listitem");
     const sw = document.createElement("span");
     sw.className = "swatch";
-    sw.style.background = color;
-    if (pattern) sw.style.backgroundImage = pattern;
-    item.append(sw, label);
-    div.append(item);
+    swatchFill(sw, item);
+    entry.append(sw, label);
+    div.append(entry);
   }
   return div;
 }
@@ -55,7 +99,8 @@ function toggleLegend(series) {
   div.className = "legend-row legend-toggles";
   div.setAttribute("role", "group");
   div.setAttribute("aria-label", "Series shown: click to hide or show; double-click (or Alt/Option-click) to show one alone");
-  for (const {key, label, color, pattern} of series) {
+  for (const item of series) {
+    const {key, label} = item;
     const button = document.createElement("button");
     button.type = "button";
     button.className = "legend-toggle";
@@ -63,8 +108,7 @@ function toggleLegend(series) {
     button.title = `${hidden.has(key) ? "Show" : "Hide"} ${label}. Double-click: show only ${label}.`;
     const sw = document.createElement("span");
     sw.className = "swatch";
-    sw.style.background = color;
-    if (pattern) sw.style.backgroundImage = pattern;
+    swatchFill(sw, item);
     button.append(sw, label);
     const keys = series.map((s) => s.key);
     // One click toggles; a double-click (its two clicks toggle twice, so they
@@ -208,13 +252,14 @@ function stackedAreaPlot(full, series, {basis, width, height, percent, yearList,
   let data = full.filter((d) => keys.includes(d.key));
   if (percent) data = toPercent(data, full);
   const fmt = percent ? (v) => `${v.toFixed(1)}%` : format ?? ((v) => money(v, basis));
+  const fills = hatchFills(series);
   const plot = Plot.plot({
     width,
     height,
     marginLeft: 64,
     x: {label: null, tickFormat: "d", ticks: Math.min(yearList.length, Math.round(width / 70))},
     y: {label: null, grid: true, tickFormat: percent ? (d) => `${d}%` : tickFormat ?? moneyTick(basis), domain: percent ? [0, 100] : undefined},
-    color: {domain: keys, range: series.map((s) => s.color)},
+    color: {domain: keys, range: series.map(fills.fill)},
     marks: [
       Plot.areaY(data, Plot.stackY({x: "year", y: "value", z: "key", fill: "key", order: keys, fillOpacity: 0.92, curve: "linear"})),
       Plot.ruleY([0]),
@@ -224,7 +269,7 @@ function stackedAreaPlot(full, series, {basis, width, height, percent, yearList,
       })))
     ]
   });
-  return plot;
+  return fills.addTo(plot);
 }
 
 /**
@@ -260,13 +305,14 @@ function connectedBarsPlot(full, series, {basis, width, height, percent, yearLis
   }
   const fmt = percent ? (v) => `${v.toFixed(1)}%` : format ?? ((v) => money(v, basis));
   const totals = d3.rollup(bars, (v) => d3.sum(v, (d) => d.value), (d) => d.year);
+  const fills = hatchFills(series);
   const plot = Plot.plot({
     width,
     height,
     marginLeft: 64,
     x: {label: null, tickFormat: "d", domain: [yearList[0] - 0.6, yearList.at(-1) + 0.6], ticks: yearList.filter((y, i) => yearList.length < 14 || i % Math.ceil(yearList.length / Math.max(4, Math.round(width / 70))) === 0)},
     y: {label: null, grid: true, tickFormat: percent ? (d) => `${d}%` : tickFormat ?? moneyTick(basis), domain: percent ? [0, 100] : undefined},
-    color: {domain: keys, range: series.map((s) => s.color)},
+    color: {domain: keys, range: series.map(fills.fill)},
     marks: [
       keys.map((key) => Plot.areaY(bands.filter((d) => d.key === key), {x: "x", y1: "y0", y2: "y1", fill: colors.get(key), fillOpacity: 0.28, curve: "linear"})),
       Plot.rect(bars, {x1: "x1", x2: "x2", y1: "y0", y2: "y1", fill: "key", insetTop: 0.3}),
@@ -277,7 +323,46 @@ function connectedBarsPlot(full, series, {basis, width, height, percent, yearLis
       }))
     ]
   });
-  return plot;
+  return fills.addTo(plot);
+}
+
+/**
+ * Approved and disbursed side by side, per year, in one colour: approvals
+ * solid, disbursements hatched. points: [{year, approved, disbursed}], with
+ * disbursed null where no source covers the year: such a year is shaded as not
+ * covered, never drawn as a zero. label names the panel (small multiples).
+ */
+export function pairedBars(points, {color, width, height = 320, basis, years, format, label, empty}) {
+  const yearList = years ?? [...new Set(points.map((d) => d.year))].sort((a, b) => a - b);
+  const byYear = new Map(points.map((d) => [d.year, d]));
+  const data = yearList.map((year) => ({year, approved: byYear.get(year)?.approved ?? 0, disbursed: byYear.get(year)?.disbursed ?? null}));
+  if (!data.some((d) => d.approved || d.disbursed)) return emptyChart(empty);
+  const fmt = format ?? ((v) => money(v, basis));
+  const hatched = {color, hatch: true};
+  const fills = hatchFills([hatched]);
+  const top = d3.max(data, (d) => Math.max(d.approved, d.disbursed ?? 0)) || 1;
+  const bottom = Math.min(0, d3.min(data, (d) => d.disbursed ?? 0));
+  const small = height < 220;
+  const plot = Plot.plot({
+    width,
+    height,
+    marginLeft: 64,
+    marginTop: label ? 26 : 12,
+    x: {label: null, tickFormat: "d", domain: [yearList[0] - 0.6, yearList.at(-1) + 0.6], ticks: yearList.filter((y, i) => i % Math.max(1, Math.ceil(yearList.length / Math.max(3, Math.round(width / 70)))) === 0)},
+    y: {label: null, grid: true, tickFormat: moneyTick(basis), domain: [bottom, top], ticks: small ? 3 : undefined},
+    marks: [
+      Plot.rect(data.filter((d) => d.disbursed == null), {x1: (d) => d.year - 0.46, x2: (d) => d.year + 0.46, y1: bottom, y2: top, fill: "var(--no-data)"}),
+      Plot.rect(data, {x1: (d) => d.year - 0.4, x2: (d) => d.year, y1: 0, y2: "approved", fill: color, insetRight: 0.5}),
+      Plot.rect(data.filter((d) => d.disbursed != null), {x1: (d) => d.year, x2: (d) => d.year + 0.4, y1: 0, y2: "disbursed", fill: fills.fill(hatched), insetLeft: 0.5}),
+      Plot.ruleY([0]),
+      label ? Plot.text([label], {frameAnchor: "top-left", dy: -20, fontWeight: 600, fontSize: 13, fill: "currentColor"}) : null,
+      Plot.tip(data, Plot.pointerX({
+        x: "year", y: (d) => Math.max(d.approved, d.disbursed ?? 0),
+        title: (d) => `${label ? `${label}, ` : ""}${d.year}\nApproved: ${fmt(d.approved)}\nDisbursed: ${d.disbursed == null ? "not covered" : fmt(d.disbursed)}`
+      }))
+    ]
+  });
+  return fills.addTo(plot);
 }
 
 /** Lines by series; rows: [{x, key, value}]. */
@@ -302,11 +387,12 @@ export function lineChart(rows, {series, width, height = 360, yFormat = (v) => v
   return wrap(swatches(series), plot);
 }
 
-/** Horizontal ranking; rows: [{label, value, color?, note?}]. */
+/** Horizontal ranking; rows: [{label, value, color?, hatch?, note?}]. */
 export function rankBars(rows, {width, format = (v) => v, color = "#12355b", max, marginLeft}) {
-  const data = rows.filter((d) => d.value != null);
+  const data = rows.filter((d) => d.value != null).map((d) => ({...d, color: d.color ?? color}));
   const longest = d3.max(data, (d) => String(d.label).length) ?? 10;
-  return Plot.plot({
+  const fills = hatchFills(data);
+  return fills.addTo(Plot.plot({
     width,
     height: Math.max(80, data.length * 22 + 30),
     marginLeft: marginLeft ?? Math.min(220, 12 + longest * 7),
@@ -314,10 +400,10 @@ export function rankBars(rows, {width, format = (v) => v, color = "#12355b", max
     x: {axis: null, domain: [0, max ?? d3.max(data, (d) => d.value) ?? 1]},
     y: {label: null, domain: data.map((d) => d.label), tickSize: 0},
     marks: [
-      Plot.barX(data, {y: "label", x: "value", fill: (d) => d.color ?? color, title: (d) => `${d.label}: ${format(d.value)}${d.note ? `\n${d.note}` : ""}`}),
+      Plot.barX(data, {y: "label", x: "value", fill: fills.fill, title: (d) => `${d.label}: ${format(d.value)}${d.note ? `\n${d.note}` : ""}`}),
       Plot.text(data, {y: "label", x: "value", text: (d) => format(d.value), textAnchor: "start", dx: 4, fill: "currentColor"})
     ]
-  });
+  }));
 }
 
 /**
@@ -327,7 +413,8 @@ export function rankBars(rows, {width, format = (v) => v, color = "#12355b", max
  * sector alone shows its share in each bar.
  * rows: [{group, key, value}]; series: [{key, label, color}]; groups: display
  * order. id keeps the Shares / Amounts choice across redraws (default: the
- * series and groups); mode: the first choice, "share" or "amount".
+ * series and groups); mode: the first choice, "share" or "amount". A series
+ * with `hatch: true` is drawn hatched (money disbursed).
  */
 export function shareBars(rows, {series, groups, width, format = (v) => v, tickFormat, groupLabel = (g) => g, keepEmpty = false, emptyText = "no lending matches the filters", id, mode = "share", toggle = true}) {
   const totals = d3.rollup(rows, (v) => d3.sum(v, (d) => d.value), (d) => d.group);
@@ -351,17 +438,18 @@ export function shareBars(rows, {series, groups, width, format = (v) => v, tickF
     const empty = order.filter((g) => !(shownTotals.get(g) > 0));
     const percent = current === "share";
     const longest = d3.max(order, (g) => String(groupLabel(g)).length) ?? 6;
-    return Plot.plot({
+    const fills = hatchFills(shown);
+    const plot = Plot.plot({
       width,
       height: 34 + order.length * 26,
       marginLeft: Math.min(220, 16 + longest * 8),
       style: {fontSize: "12px"},
-      marginRight: percent ? 12 : 24,
+      marginRight: percent ? 22 : 24,
       x: percent
         ? {label: null, domain: [0, 100], tickFormat: (d) => `${d}%`, grid: true, axis: "top"}
         : {label: null, grid: true, axis: "top", nice: true, tickFormat: tickFormat ?? format, ticks: Math.max(2, Math.round(width / 130))},
       y: {label: null, domain: order, tickFormat: groupLabel},
-      color: {domain: keys, range: shown.map((s) => s.color)},
+      color: {domain: keys, range: shown.map(fills.fill)},
       marks: [
         Plot.barX(data, Plot.stackX({y: "group", x: percent ? "share" : "value", fill: "key", order: keys, inset: 0.5})),
         empty.length ? Plot.text(empty, {y: (g) => g, x: 0, text: () => (totals.get(empty[0]) > 0 ? "none in the sectors shown" : emptyText), textAnchor: "start", dx: 6, fill: "#5f6b76", fontStyle: "italic"}) : null,
@@ -371,6 +459,7 @@ export function shareBars(rows, {series, groups, width, format = (v) => v, tickF
         })))
       ]
     });
+    return fills.addTo(plot);
   };
   root = toggleChart(present, draw, {toggle, top: () => modeSwitch(chartId, modes.get(chartId) ?? mode, () => root.redraw())});
   return root;
@@ -557,7 +646,7 @@ export function sparkline(points, {width = 300, height = 56, format = (v) => v, 
   return wrap;
 }
 
-/** Small inline bars for side panels: rows [{label, value, color}] */
+/** Small inline bars for side panels: rows [{label, value, color, hatch}] (hatch: money disbursed). */
 export function miniBars(rows, {format = (v) => v, total} = {}) {
   const max = total ?? d3.max(rows, (d) => d.value) ?? 1;
   const list = document.createElement("div");
@@ -569,6 +658,7 @@ export function miniBars(rows, {format = (v) => v, total} = {}) {
     item.innerHTML = `<span>${escapeHtml(d.label)}${d.badge ? ` <span class="badge badge-gray">${escapeHtml(d.badge)}</span>` : ""}</span><b style="font-variant-numeric:tabular-nums">${escapeHtml(format(d.value))}</b>`;
     const bar = document.createElement("div");
     bar.style.cssText = `grid-column:1/-1;height:6px;border-radius:3px;background:${d.color ?? "#12355b"};width:${Math.max(1, (100 * d.value) / max)}%`;
+    if (d.hatch) bar.style.backgroundImage = hatchPattern(d.color ?? "#12355b");
     item.append(bar);
     list.append(item);
   }

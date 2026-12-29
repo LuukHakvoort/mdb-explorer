@@ -6,17 +6,18 @@ toc: false
 ```js
 import {CREDIT} from "../components/site.js";
 import {load, getBanks, getCountries, getMeta, getSectors, bankFilter, bankNote, inEligibleView, withheldNote, lending, splitActive, inSplit, splitNote} from "../components/data.js";
-import {BASES, money, count, share, basisNote} from "../components/format.js";
-import {basisInput, bankInput, splitEibInput, viewInput, countryInput, yearInput, lendingInput, controlRow, YEARS, param, sync} from "../components/controls.js";
+import {BASES, flowBasisLong, money, count, share, andList, basisNote} from "../components/format.js";
+import {basisInput, bankInput, splitEibInput, viewInput, measureInput, countryInput, yearInput, lendingInput, controlRow, YEARS, param, sync} from "../components/controls.js";
 import {grapher, dataTable, downloadCsv} from "../components/grapher.js";
 import {stackedArea, connectedBars} from "../components/charts.js";
-import {lendingRows, eligibleWithoutLending, eligibilityCells, eligibilityHeatmap, yearTable, coverageNote} from "../components/views.js";
+import {lendingRows, eligibleWithoutLending, eligibilityCells, eligibilityHeatmap, yearTable, coverageNote, disbursementRows, disbursedCover, notDisbursed} from "../components/views.js";
 import {sectorSeries, INSTRUMENTS} from "../components/sectors.js";
 ```
 
 ```js
-const [banks, countries, sectors, dyad, unallocated, membership, sectorCy] = await Promise.all([
-  getBanks(), getCountries(), getSectors(), load("dyad"), load("unallocated"), load("membership"), load("sector_cy")
+const [banks, countries, sectors, meta, dyad, unallocated, membership, sectorCy, disbursements, disbursementCoverage] = await Promise.all([
+  getBanks(), getCountries(), getSectors(), getMeta(), load("dyad"), load("unallocated"), load("membership"), load("sector_cy"),
+  load("disbursements"), load("disbursement_coverage")
 ]);
 const withData = new Set(dyad.map((d) => d.iso3));
 const pickable = countries.filter((c) => withData.has(c.iso3));
@@ -24,6 +25,7 @@ const pickable = countries.filter((c) => withData.has(c.iso3));
 
 ```js
 const countryEl = countryInput(pickable, {label: "Country", value: "KEN"});
+const measureEl = measureInput();
 // One year's figures, or the whole series (period=all in the URL).
 const periodEl = sync(Inputs.radio(["year", "all"], {label: "Figures for", value: param("period") === "all" ? "all" : "year",
   format: (k) => (k === "year" ? "One year" : "All time")}), "period", (v) => (v === "all" ? "all" : null));
@@ -33,11 +35,12 @@ const basisEl = basisInput();
 const setEl = bankInput(banks);
 const eibEl = splitEibInput();
 const splitEl = lendingInput();
-display(controlRow(countryEl, periodEl, yearEl, viewEl, basisEl, splitEl, eibEl, setEl));
+display(controlRow(countryEl, measureEl, periodEl, yearEl, viewEl, basisEl, splitEl, eibEl, setEl));
 ```
 
 ```js
 const country = Generators.input(countryEl);
+const measure = Generators.input(measureEl);
 const period = Generators.input(periodEl);
 const year = Generators.input(yearEl);
 const viewMode = Generators.input(viewEl);
@@ -52,9 +55,18 @@ const info = countries.find((c) => c.iso3 === country.iso3) ?? country;
 const banksOn = bankFilter(banks, set, {splitEib});
 const series = banksOn.series;
 const priced = YEARS.filter((y) => y <= BASES[basis].lastYear);
-// Lending under the guarantee and recipient filter (the full tables when both are All).
+// Approved: lending under the guarantee and recipient filter (the full tables
+// when both are All). Disbursed: what the banks reported paying out, for the
+// years of the CRS files; eligibility and that filter apply to approvals only.
+const disbursed = measure === "disbursed";
+viewEl.style.display = disbursed ? "none" : "";
+const [flowFrom, flowTo] = meta.flows.years;
+const shownYears = disbursed ? priced.filter((y) => y >= flowFrom && y <= flowTo) : priced;
+const covered = disbursedCover(disbursementCoverage);
 const lent = lending({dyad, unallocated, cube: sectorCy, split});
-const rows = lendingRows({dyad: lent.dyad, unallocated: lent.unallocated, iso3: country.iso3, basis, banks, set, splitEib, view: viewMode, years: priced});
+const rows = disbursed
+  ? disbursementRows({disbursements, iso3: country.iso3, basis, banks, set, splitEib, years: shownYears})
+  : lendingRows({dyad: lent.dyad, unallocated: lent.unallocated, iso3: country.iso3, basis, banks, set, splitEib, view: viewMode, years: priced});
 const total = d3.sum(rows, (d) => d.value);
 const inYear = d3.sum(rows.filter((d) => d.year === year), (d) => d.value);
 const myDyad = lent.dyad.filter((d) => d.iso3 === country.iso3 && banksOn.has(d));
@@ -68,7 +80,9 @@ yearEl.style.display = allTime ? "none" : "";
 const peak = d3.greatest(d3.rollup(rows, (v) => d3.sum(v, (d) => d.value), (d) => d.year), ([, v]) => v);
 const eligibleEver = [...new Set(myDyad.filter((d) => d.eligible === 1).map((d) => d.bank))];
 const used = series.filter((s) => rows.some((d) => d.key === s.key));
+const drawn = disbursed ? used.map((s) => ({...s, hatch: true})) : used;
 const shownNote = bankNote(banks, set);
+const verb = disbursed ? "disbursed" : "approved";
 ```
 
 # ${info.name}
@@ -76,32 +90,41 @@ const shownNote = bankNote(banks, set);
 <p class="note-inline">${[info.region, info.income_group ? `${info.income_group} (World Bank, ${info.income_year})` : null, info.eu ? "EU member" : null].filter(Boolean).join(" · ")}</p>
 
 <div class="counters">
-  <div class="counter"><div class="value">${money(total, basis)}</div><div class="label">${viewMode === "loans" ? "approved" : "approved while eligible"}, ${priced[0]}–${priced.at(-1)}, ${BASES[basis].label}</div></div>
-  <div class="counter"><div class="value">${allTime ? (peak ? money(peak[1], basis) : "–") : money(inYear, basis)}</div><div class="label">${allTime ? (peak ? `approved in its biggest year, ${peak[0]}` : "no approvals recorded") : `approved in ${year}${year > BASES[basis].lastYear ? " (switch to nominal US$ for this year)" : ""}`}</div></div>
-  <div class="counter"><div class="value">${count(ops)}</div><div class="label">operations from ${lenders.size} of the ${banksOn.banks.size} banks</div></div>
+  <div class="counter"><div class="value">${money(total, basis)}</div><div class="label">${disbursed ? "disbursed" : viewMode === "loans" ? "approved" : "approved while eligible"}, ${shownYears[0]}–${shownYears.at(-1)}, ${BASES[basis].label}</div></div>
+  <div class="counter"><div class="value">${allTime ? (peak ? money(peak[1], basis) : "–") : disbursed && year > flowTo ? "–" : money(inYear, basis)}</div><div class="label">${allTime ? (peak ? `${verb} in its biggest year, ${peak[0]}` : `nothing ${verb} recorded`) : disbursed && year > flowTo ? `disbursed in ${year}: the CRS data end in ${flowTo}` : `${verb} in ${year}${year > BASES[basis].lastYear ? " (switch to nominal US$ for this year)" : ""}`}</div></div>
+  <div class="counter"><div class="value">${disbursed ? new Set(used.map((s) => s.bank)).size : count(ops)}</div><div class="label">${disbursed ? `of the ${banksOn.banks.size} banks reported disbursements here` : `operations from ${lenders.size} of the ${banksOn.banks.size} banks`}</div></div>
   <div class="counter"><div class="value">${allTime ? eligibleEver.length : eligibleNow.length}</div><div class="label">${allTime
     ? `banks it could borrow from at some time in ${YEARS[0]}–${YEARS.at(-1)}${eligibleEver.length ? `: ${eligibleEver.join(", ")}` : ""}`
     : `banks it could borrow from in ${year}${eligibleNow.length ? `: ${eligibleNow.join(", ")}` : ""}`}</div></div>
 </div>
 
-${basisNote(basis, allTime ? YEARS : [year]) ? html`<p class="note-inline">${basisNote(basis, allTime ? YEARS : [year])}</p>` : ""}
+${basisNote(basis, disbursed ? [] : allTime ? YEARS : [year]) ? html`<p class="note-inline">${basisNote(basis, allTime ? YEARS : [year])}</p>` : ""}
 
 ```js
-const idle = viewMode === "eligible" ? eligibleWithoutLending({dyad: lent.dyad, iso3: country.iso3, banks, set, splitEib, years: priced}) : [];
-const tableRows = yearTable(rows, {years: priced, series: used, banks, byCountry: true});
-const coverText = coverageNote(banks.filter((b) => banksOn.banks.has(b.bank)), {byCountry: true, table: tableRows.some((r) => used.some((s) => r[s.label] == null))});
+const idle = !disbursed && viewMode === "eligible" ? eligibleWithoutLending({dyad: lent.dyad, iso3: country.iso3, banks, set, splitEib, years: priced}) : [];
+const tableRows = yearTable(rows, {years: shownYears, series: used, banks, byCountry: true, covered: disbursed ? covered : undefined});
+const coverText = disbursed ? "" : coverageNote(banks.filter((b) => banksOn.banks.has(b.bank)), {byCountry: true, table: tableRows.some((r) => used.some((s) => r[s.label] == null))});
+// Disbursed: the banks that approved anything here in these years but have no
+// disbursements for some of them.
+const approvedKeys = disbursed ? new Set(lendingRows({dyad, unallocated, iso3: country.iso3, basis: "usd_nominal", banks, set, splitEib, view: "loans", years: shownYears}).map((d) => d.key)) : null;
+const gaps = disbursed ? notDisbursed(series, shownYears, {covered, approvedKeys}) : [];
 display(grapher({
   title: `Where ${info.name}’s MDB finance comes from`,
-  subtitle: `Approved lending per year by bank, ${BASES[basis].long}.`,
-  filename: `${country.iso3}-sources-of-finance-${basis}`,
+  subtitle: disbursed ? `Disbursements (gross) per year by bank, hatched, in ${flowBasisLong(basis)}.` : `Approved lending per year by bank, ${BASES[basis].long}.`,
+  filename: `${country.iso3}-sources-of-finance-${disbursed ? "disbursed-" : ""}${basis}`,
   rows: tableRows,
   tabs: [
-    {id: "chart", label: "Chart", render: () => resize((width) => used.length ? stackedArea(rows, {series: used, basis, width, years: priced, toggle: false}) : html`<p class="note-inline">No lending recorded.</p>`)},
-    {id: "share", label: "Shares", render: () => resize((width) => used.length ? stackedArea(rows, {series: used, basis, width, years: priced, percent: true, toggle: false}) : html`<p></p>`)},
+    {id: "chart", label: "Chart", render: () => resize((width) => used.length ? stackedArea(rows, {series: drawn, basis, width, years: shownYears, toggle: false}) : html`<p class="note-inline">${disbursed ? `No disbursements to ${info.name} are recorded in the CRS.` : "No lending recorded."}</p>`)},
+    {id: "share", label: "Shares", render: () => resize((width) => used.length ? stackedArea(rows, {series: drawn, basis, width, years: shownYears, percent: true, toggle: false}) : html`<p></p>`)},
     {id: "table", label: "Table", render: () => dataTable(tableRows, [{key: "year", label: "Year"}, ...used.map((s) => ({key: s.label, label: s.label, num: true, format: (v) => money(v, basis)}))])}
   ],
-  source: `${CREDIT.both}.`,
-  notes: [
+  source: disbursed ? `${CREDIT.lending}; disbursements: OECD, Creditor Reporting System (CC BY 4.0), the banks’ own reports to it.` : `${CREDIT.both}.`,
+  notes: disbursed ? [
+    shownNote || null,
+    "Disbursed: the money each bank paid out in the year, before repayments (gross), as it reported it to the OECD’s Creditor Reporting System (CRS). The CRS covers only the countries on the DAC List of ODA Recipients. Eligibility and the guarantee and recipient filter apply to approvals only.",
+    gaps.length ? `No disbursements reported for ${andList(gaps)}, though ${gaps.length > 1 ? "these banks" : "the bank"} approved lending here in those years. In the table, – marks such years; $0 means the bank reported disbursements that year, but none here.` : null,
+    "Debt relief is left out: the CRS records a debt forgiven as money disbursed, though nothing is paid out. See Approved and disbursed for every country together."
+  ] : [
     shownNote || null,
     splitText || null,
     coverText || null,
@@ -160,7 +183,7 @@ const secUsed = sectorList.filter((s) => secRows.some((d) => d.key === s.key && 
 const secTable = priced.map((y) => Object.fromEntries([["year", y], ...secUsed.map((s) => [s.label, d3.sum(secRows.filter((d) => d.year === y && d.key === s.key), (d) => d.value)])]));
 display(grapher({
   title: `What the money is for: ${info.name}’s sectors`,
-  subtitle: `OECD DAC sector groups per year, ${BASES[basis].label}.`,
+  subtitle: `Approved lending by OECD DAC sector group per year, ${BASES[basis].label}.`,
   filename: `${country.iso3}-sectors-${basis}`,
   rows: secTable,
   tabs: [
@@ -177,7 +200,6 @@ display(grapher({
 
 ```js
 const projects = await load("projects");
-const meta = await getMeta();
 ```
 
 ```js

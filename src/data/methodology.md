@@ -3,7 +3,7 @@ title: Methodology
 ---
 
 ```js
-import {getMeta, getBanks, getThesis, getSectors, load, inEligibleView} from "../components/data.js";
+import {getMeta, getBanks, getThesis, getSectors, getDonors, load, inEligibleView} from "../components/data.js";
 import {count, share, money, dateLong, andList, yearSpan, PARTIAL_YEAR_NOTE} from "../components/format.js";
 import {dataTable} from "../components/grapher.js";
 import {COVERAGE, REPOS} from "../components/site.js";
@@ -239,6 +239,58 @@ Beyond the thesis’s fourteen banks, the tests are coded the same way for thirt
 
 An EIB operation counts as inside the EU when its recipient country was an EU member state in the year of approval, or when the EIB books it to an EU-wide grouping. Everything else counts as outside the EU. Since January 2022 that lending has been run by EIB Global; before 2022 it ran under the EIB’s external mandates, and the site shows it with EIB Global for comparison.
 
+## Disbursements and bilateral aid
+
+```js
+const [disbCoverage, disbRows, donors] = await Promise.all([load("disbursement_coverage"), load("disbursements"), getDonors()]);
+const flows = meta.flows;
+const flowSpan = yearSpan(...flows.years);
+// Years as runs: 2002–2009, 2011.
+const runs = (years) => d3.sort(years).reduce((out, y) => {
+  const last = out.at(-1);
+  if (last && y === last[1] + 1) last[1] = y;
+  else out.push([y, y]);
+  return out;
+}, []).map(([a, b]) => yearSpan(a, b)).join(", ");
+const yearsOf = (bank, statuses) => disbCoverage.filter((c) => c.bank === bank && statuses.includes(c.status)).map((c) => c.year);
+const reporting = banks.filter((b) => disbCoverage.some((c) => c.bank === b.bank));
+const crsRows = reporting.map((b) => ({
+  bank: b.bank,
+  disbursed: runs(yearsOf(b.bank, ["covered", "partial"])) || "none",
+  partial: runs(yearsOf(b.bank, ["partial"])),
+  commitments: runs(yearsOf(b.bank, ["not covered"]))
+}));
+// MIGA issues guarantees, so it has nothing to disburse.
+const silent = banks.filter((b) => !reporting.includes(b) && b.bank !== "MIGA").map((b) => b.bank);
+const negatives = disbRows.filter((d) => d.usd_nominal < 0);
+const debt = flows.debt_relief_left_out;
+const debtBilateral = d3.sum(debt.bilateral, (d) => d.disbursed_usd_nominal);
+const idaDebt2006 = disbCoverage.find((c) => c.bank === "IDA" && c.year === 2006);
+const neverDac = donors.filter((d) => d.dac_member_from == null).length;
+```
+
+Two pages put the banks’ approvals next to other flows: [Approved and disbursed](../explorer/disbursements) compares what the banks approve with what they pay out, and [MDBs and bilateral donors](../explorer/bilateral) compares their lending with the aid that governments give directly. The [overview](../explorer/), the [country profile](../explorer/country) and the [globe](../explorer/globe) can show disbursements in place of approvals too (Measure: Disbursed). All of them draw on the OECD’s Creditor Reporting System (CRS), whose bulk files are read for ${flowSpan}.
+
+- **Approved and disbursed.** Approved is what is committed in a year: for the banks, their approvals, as everywhere else on the site; for governments, their commitments in the CRS. Disbursed is the money paid out in a calendar year, gross, before repayments. A year’s disbursements mostly pay for operations approved in earlier years, and some approvals are cancelled before they are paid out, so the two measures are kept apart and never added together, as in the research on World Bank lending (Kilby 2013; Kersting and Kilby 2016). Net flows, after repayments, are left out, as the banks do not report their repayments consistently.
+- **The banks’ disbursements.** For each bank and year the site takes the first source that has them: the bank’s own data, its IATI files, its reports to the CRS, or the total in its annual report. So far only the CRS is read. A bank-year is *covered* when the bank reported disbursements for it, *partial* when a window holding more than 5% of the year’s commitments in the CRS (ODA, other official flows or private sector instruments) reported none, and *not covered* when it reported no disbursements at all. A year that is not covered is left blank, never counted as zero. The table below shows the years for each bank that reports to the CRS.
+- **Which countries.** The CRS records only the countries on the DAC List of ODA Recipients of each year. Lending to other countries, among them the EIB’s lending inside the EU, has no disbursements here, so both pages count the banks’ approvals for the same countries and years. Amounts booked to a region or to several countries count in neither comparison.
+- **Debt relief.** The CRS records a debt forgiven (DAC sector 600: forgiveness, rescheduling and the like) as money disbursed, though nothing is paid out. The site leaves debt relief out of both measures, for the banks and for governments: ${money(debt.mdb_disbursed_usd.IDA, "usd_nominal")} for IDA, ${money(debt.mdb_disbursed_usd.AfDB, "usd_nominal")} for the AfDB and ${money(debtBilateral, "usd_nominal")} of bilateral aid disbursed in ${flowSpan}, in current dollars. Much of it fell in 2006, when the Multilateral Debt Relief Initiative took effect: ${idaDebt2006 ? `IDA reported ${money(idaDebt2006.source_disbursement_usd + idaDebt2006.debt_relief_usd, "usd_nominal")} as disbursed that year, of which ${money(idaDebt2006.debt_relief_usd, "usd_nominal")} was debt relief` : "four fifths of what IDA reported as disbursed that year was debt relief"}.
+- **Negative amounts.** ${count(negatives.length)} bank-country-years show a negative disbursement, ${money(-d3.sum(negatives, (d) => d.usd_nominal), "usd_nominal")} in all: money returned to the bank, or an earlier figure corrected. They are kept as reported.
+- **Bilateral aid.** The governments are the ${count(flows.n_donors)} countries that report official development assistance (ODA) to the CRS; three multilateral agencies that the CRS lists among them (the Nordic Development Fund, UNEP and the Global Environment Facility) are left out. Only ODA counts, not the other official flows. A government’s core contributions to multilateral agencies are left out as well, since what those agencies spend is their own flow, and the MDBs’ part of it is on the site already; aid it earmarks for a recipient through an agency stays in. ODA booked to a region, or to “developing countries, unspecified”, where governments also book their costs at home such as for refugees and administration, counts as not allocated to a country.
+- **DAC and non-DAC donors.** A government counts as a DAC donor from the year it joined the OECD’s Development Assistance Committee, and as a non-DAC donor before then, as in Dreher, Nunnenkamp and Thiele (2011). The members that joined after 2002 are Korea (2010); Czechia, Iceland, Poland, the Slovak Republic and Slovenia (2013); Hungary (2016); Lithuania (2022); and Estonia (2023). In ${flows.years[1]}, ${count(flows.n_dac_donors_last_year)} of the governments in the data were DAC members; ${count(neverDac)} were never members.
+- **Prices.** The CRS gives amounts in current US dollars. The site deflates them and puts them at PPP as it does the approvals (see [Prices](#prices)), not with the DAC’s own deflators, so that the banks’ and the governments’ figures compare.
+- **Not yet included.** China’s development finance, from AidData’s Global Chinese Development Finance data (commitments only); the OECD’s estimates for countries that do not report to it, such as India, Brazil and South Africa; and the banks’ own disbursement data, IATI files and annual reports.
+
+```js
+display(dataTable(crsRows, [
+  {key: "bank", label: "Bank"},
+  {key: "disbursed", label: "Disbursements reported"},
+  {key: "partial", label: "Of which partial"},
+  {key: "commitments", label: "Commitments only"}
+], {caption: `Disbursements in the CRS, by bank and year (${flowSpan})`}));
+display(html`<p class="note-inline">Years not listed have no CRS reports from the bank. ${silent.length ? `The other banks on the site do not report to the CRS: ${andList(silent)}.` : ""} MIGA issues guarantees, so it has nothing to disburse.</p>`);
+```
+
 ## How the data differ from the thesis
 
 The thesis used the data as collected in September 2026. The site refreshes them from the banks’ own sources, adds banks that the thesis did not cover, and counts approved operations only, so its figures differ.
@@ -309,6 +361,7 @@ Before a new version of the data is published, a check script tests that:
 5. shareholder weights add up to about 100% for every bank and year;
 6. the EIB’s EU part never exceeds the EIB’s total, and 2026 has no constant-price or PPP amounts;
 7. with both set to All, the guarantee and recipient filters give back the unfiltered totals.
+8. the disbursements and the bilateral aid match the collection code’s own tables bank by bank, or by DAC status, year by year, less debt relief; disbursements appear only in years a source covers; every donor has exactly one DAC status each year; and the bilateral aid by sector adds up to its total.
 
 Every page is also loaded in a browser and checked for errors and for requests to other websites.
 

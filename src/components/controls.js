@@ -195,6 +195,19 @@ export function lendingInput() {
   return form;
 }
 
+/**
+ * Approved (commitments) or disbursed (gross disbursements in the calendar
+ * year): two measures, never added together. The URL keeps it in "measure",
+ * absent for approved.
+ */
+export const MEASURES = {approved: "Approved", disbursed: "Disbursed"};
+
+export function measureInput() {
+  const start = param("measure") === "disbursed" ? "disbursed" : "approved";
+  const input = Inputs.radio(Object.keys(MEASURES), {label: "Measure", value: start, format: (k) => MEASURES[k]});
+  return sync(input, "measure", (v) => (v === "approved" ? null : v));
+}
+
 export function viewInput() {
   const start = param("view") === "eligible" ? "eligible" : "loans";
   const input = Inputs.radio(["loans", "eligible"], {

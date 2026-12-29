@@ -39,6 +39,8 @@ export const NAV = [
       {name: "Globe", path: "/explorer/globe"},
       {name: "Country profile", path: "/explorer/country"},
       {name: "Sources of finance", path: "/explorer/finance"},
+      {name: "Approved and disbursed", path: "/explorer/disbursements"},
+      {name: "MDBs and bilateral donors", path: "/explorer/bilateral"},
       {name: "Eligibility & membership", path: "/explorer/eligibility"},
       {name: "Sectors", path: "/explorer/sectors"},
       {name: "Currencies", path: "/explorer/currencies"},

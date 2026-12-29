@@ -5,22 +5,24 @@ toc: false
 
 ```js
 import {CREDIT} from "../components/site.js";
-import {load, getBanks, getCountries, getSectors, getWorld, getWorldLow, bankFilter, bankNote, lending, splitActive, inSplit, splitNote} from "../components/data.js";
+import {load, getBanks, getCountries, getSectors, getMeta, getWorld, getWorldLow, bankFilter, bankNote, lending, splitActive, inSplit, splitNote} from "../components/data.js";
 import {BASES, money, count, share, PARTIAL_YEAR_NOTE} from "../components/format.js";
-import {basisInput, bankInput, splitEibInput, yearInput, countryInput, lendingInput, controlRow, FIRST_YEAR, LAST_YEAR, WORLD} from "../components/controls.js";
+import {basisInput, bankInput, splitEibInput, yearInput, countryInput, lendingInput, measureInput, controlRow, FIRST_YEAR, LAST_YEAR, WORLD} from "../components/controls.js";
 import {thresholds, thresholdLegend, miniBars} from "../components/charts.js";
 import {globe} from "../components/globe.js";
 import {grapher, dataTable} from "../components/grapher.js";
 import {sectorSeries} from "../components/sectors.js";
+import {disbursedCover} from "../components/views.js";
 ```
 
 # MDB lending around the globe
 
-<p class="prose">Each country is shaded by what the multilateral development banks approved for it in the chosen year. Drag to turn the globe, scroll or use the buttons to zoom, and click a country (or pick it from the list) for its figures; click it again to come back to the whole world. Press play to watch the years go by, and switch banks on or off to see what each one lends.</p>
+<p class="prose">Each country is shaded by what the multilateral development banks approved for it in the chosen year, or, with <strong>Disbursed</strong>, by what they paid out to it. Drag to turn the globe, scroll or use the buttons to zoom, and click a country (or pick it from the list) for its figures; click it again to come back to the whole world. Press play to watch the years go by, and switch banks on or off to see what each one lends.</p>
 
 ```js
-const [banks, countries, sectors, world, worldLow, dyad, unallocated, sectorCy] = await Promise.all([
-  getBanks(), getCountries(), getSectors(), getWorld(), getWorldLow(), load("dyad"), load("unallocated"), load("sector_cy")
+const [banks, countries, sectors, meta, world, worldLow, dyad, unallocated, sectorCy, disbursements, disbursementCoverage, odaRows] = await Promise.all([
+  getBanks(), getCountries(), getSectors(), getMeta(), getWorld(), getWorldLow(), load("dyad"), load("unallocated"), load("sector_cy"),
+  load("disbursements"), load("disbursement_coverage"), load("oda_recipients")
 ]);
 const names = new Map(countries.map((c) => [c.iso3, c.name]));
 const sectorList = sectorSeries(sectors);
@@ -34,12 +36,13 @@ const ZERO = "#cfd6dd";
 ```js
 const yearEl = yearInput({value: 2025});
 const play = html`<button type="button" class="button button-plain" aria-pressed="false" style="padding:.45rem .8rem">▶ Play</button>`;
+const measureEl = measureInput();
 const basisEl = basisInput();
 const setEl = bankInput(banks);
 const eibEl = splitEibInput();
 const countryEl = countryInput(countries, {label: "Country", allowWorld: true, value: ""});
 const splitEl = lendingInput();
-display(controlRow(yearEl, play, basisEl, splitEl, eibEl, countryEl, setEl));
+display(controlRow(yearEl, play, measureEl, basisEl, splitEl, eibEl, countryEl, setEl));
 ```
 
 ```js
@@ -67,6 +70,7 @@ invalidation.then(stop);
 
 ```js
 const year = Generators.input(yearEl);
+const measure = Generators.input(measureEl);
 const basisChoice = Generators.input(basisEl);
 const set = Generators.input(setEl);
 const splitEib = Generators.input(eibEl);
@@ -80,7 +84,26 @@ const basis = year > BASES[basisChoice].lastYear ? "usd_nominal" : basisChoice;
 const banksOn = bankFilter(banks, set, {splitEib});
 // Lending under the guarantee and recipient filter (the full tables when both are All).
 const lent = lending({dyad, unallocated, cube: sectorCy, split});
-const byCountryYear = d3.rollup(
+// Disbursed: what the banks reported to the OECD's CRS, which covers only the
+// countries on the DAC List of ODA Recipients. A country on it gets a zero in
+// a year some bank shown reported; any other country-year is not covered.
+const disbursed = measure === "disbursed";
+const [flowFrom, flowTo] = meta.flows.years;
+const covered = disbursedCover(disbursementCoverage);
+const reportingIn = (y) => banksOn.series.filter((s) => covered(s, y));
+function disbursedByCountryYear() {
+  const out = new Map();
+  const cell = (iso3, y) => {
+    if (!out.has(iso3)) out.set(iso3, new Map());
+    if (!out.get(iso3).has(y)) out.get(iso3).set(y, {value: 0, n: null, eligible: null});
+    return out.get(iso3).get(y);
+  };
+  const reporting = new Set(d3.range(flowFrom, flowTo + 1).filter((y) => reportingIn(y).length));
+  for (const d of odaRows) if (reporting.has(d.year)) cell(d.iso3, d.year);
+  for (const d of disbursements) if (d.iso3 != null && banksOn.has(d)) cell(d.iso3, d.year).value += banksOn.value(d, basis) ?? 0;
+  return out;
+}
+const byCountryYear = disbursed ? disbursedByCountryYear() : d3.rollup(
   lent.dyad.filter((d) => banksOn.has(d) && d.n_operations != null),
   (v) => ({value: d3.sum(v, (d) => d[basis] ?? 0), n: d3.sum(v, (d) => d.n_operations ?? 0), eligible: v.filter((d) => d.eligible === 1).length}),
   (d) => d.iso3,
@@ -99,7 +122,9 @@ function fillFor(iso3) {
 function describe(iso3, fallback) {
   const s = byCountryYear.get(iso3)?.get(year);
   const name = names.get(iso3) ?? fallback ?? iso3;
+  if (!s && disbursed) return year > flowTo ? `${name}, ${year}: the CRS data end in ${flowTo}` : `${name}, ${year}: not covered (not on the DAC list, or no bank shown reported disbursements)`;
   if (!s) return `${name}: not in any bank’s data in ${year}`;
+  if (disbursed) return s.value > 0 ? `${name}, ${year}: ${money(s.value, basis)} disbursed` : `${name}, ${year}: no disbursements reported`;
   return s.value > 0 ? `${name}, ${year}: ${money(s.value, basis)}` : `${name}, ${year}: no lending`;
 }
 ```
@@ -132,7 +157,7 @@ display(html`<div class="globe-layout"><div>${g.node}${legendBox}</div>${panel}<
 // Recolour when the year, prices or banks change.
 g.setFill(fillFor);
 tooltip.fn = describe;
-legendBox.replaceChildren(thresholdLegend(cuts, colors, {label: `${year}, ${BASES[basis].label}`, format: (v) => money(v, basis).replace(/\.0+(?=[a-z])/, "")}));
+legendBox.replaceChildren(thresholdLegend(cuts, colors, {label: `${disbursed ? "Disbursed" : "Approved"}, ${year}, ${BASES[basis].label}`, format: (v) => money(v, basis).replace(/\.0+(?=[a-z])/, "")}));
 ```
 
 ```js
@@ -145,7 +170,9 @@ const series = banksOn.series;
 const colorOf = new Map(series.map((s) => [s.key, s.color]));
 // One country, or every country when "All countries" is chosen.
 const iso3 = country.iso3;
-const rows = lent.dyad.filter((d) => (!iso3 || d.iso3 === iso3) && banksOn.has(d));
+const rows = disbursed
+  ? disbursements.filter((d) => d.iso3 != null && (!iso3 || d.iso3 === iso3) && banksOn.has(d))
+  : lent.dyad.filter((d) => (!iso3 || d.iso3 === iso3) && banksOn.has(d));
 const lastPriced = BASES[basis].lastYear;
 const allYears = d3.sum(rows.filter((d) => d.year <= lastPriced), (d) => d[basis] ?? 0);
 const allOps = d3.sum(rows.filter((d) => d.year <= lastPriced), (d) => d.n_operations ?? 0);
@@ -154,8 +181,8 @@ const inYear = d3.sum(yearRows, (d) => d[basis] ?? 0);
 const opsYear = d3.sum(yearRows, (d) => d.n_operations ?? 0);
 const byLender = new Map();
 for (const d of yearRows) for (const [key, value] of banksOn.values(d, basis)) if (value > 0) byLender.set(key, (byLender.get(key) ?? 0) + value);
-const lenders = [...byLender].map(([key, value]) => ({label: key, value, color: colorOf.get(key)})).sort((a, b) => b.value - a.value);
-const eligibleBanks = yearRows.filter((d) => d.eligible === 1).map((d) => d.bank);
+const lenders = [...byLender].map(([key, value]) => ({label: key, value, color: colorOf.get(key), hatch: disbursed})).sort((a, b) => b.value - a.value);
+const eligibleBanks = lent.dyad.filter((d) => d.iso3 === iso3 && d.year === year && banksOn.has(d) && d.eligible === 1).map((d) => d.bank);
 const recipients = [...byCountryYear]
   .map(([code, years]) => ({label: names.get(code) ?? code, value: years.get(year)?.value ?? 0}))
   .filter((d) => d.value > 0)
@@ -165,15 +192,25 @@ const secTotal = d3.sum(sec, (d) => d[basis] ?? 0);
 const secInferred = d3.sum(sec, (d) => d[`${basis}_inferred`] ?? 0);
 const bySector = d3.rollup(sec, (v) => d3.sum(v, (d) => d[basis] ?? 0), (d) => d.sector_group);
 const sectorRows = sectorList.filter((s) => bySector.get(s.key) > 0).map((s) => ({label: s.label, value: bySector.get(s.key), color: s.color})).sort((a, b) => b.value - a.value);
-const regional = d3.sum(lent.unallocated.filter((u) => u.year === year && banksOn.has(u)), (u) => banksOn.value(u, basis) ?? 0);
+const regional = disbursed
+  ? d3.sum(disbursements.filter((d) => d.iso3 == null && d.year === year && banksOn.has(d)), (d) => banksOn.value(d, basis) ?? 0)
+  : d3.sum(lent.unallocated.filter((u) => u.year === year && banksOn.has(u)), (u) => banksOn.value(u, basis) ?? 0);
 const info = iso3 ? countries.find((c) => c.iso3 === iso3) : null;
 const shownNote = bankNote(banks, set);
-const splitText = splitNote(sectorCy, split, {has: banksOn.has, years: [year], iso3: iso3 || undefined, basis});
+const splitText = disbursed ? "" : splitNote(sectorCy, split, {has: banksOn.has, years: [year], iso3: iso3 || undefined, basis});
+const verb = disbursed ? "Disbursed" : "Approved";
+const lastShown = disbursed ? Math.min(lastPriced, flowTo) : lastPriced;
+const reporting = reportingIn(year);
+const flowNote = disbursed ? html`<p class="note-inline">${year > flowTo
+  ? `The CRS data end in ${flowTo}: pick an earlier year for disbursements.`
+  : `Disbursed: what the banks paid out, as they reported it to the OECD’s Creditor Reporting System, which covers only the countries on the DAC List of ODA Recipients. ${reporting.length} of the ${series.length} ${series.length === 1 ? "bank" : "banks"} shown reported disbursements for ${year}.`}</p>` : "";
 // Only one of the two panels below is built, so each node is inserted once.
 const banksLine = shownNote || splitText ? html`<p class="note-inline">${[shownNote, splitText].filter(Boolean).join(" ")}</p>` : "";
 const partialNote = year === 2026 ? html`<p class="note-inline">${year > BASES[basisChoice].lastYear ? `Shown in nominal US$: constant-price and PPP series end in ${BASES[basisChoice].lastYear}. ` : ""}${PARTIAL_YEAR_NOTE}</p>` : "";
-const lenderBlock = lenders.length ? miniBars(lenders, {format: (v) => money(v, basis)}) : html`<p class="note-inline">No lending recorded this year.</p>`;
-const sectorBlock = html`<h3>Sectors in ${year}</h3>
+const lenderBlock = lenders.length ? miniBars(lenders, {format: (v) => money(v, basis)}) : html`<p class="note-inline">${disbursed ? "No disbursements recorded this year." : "No lending recorded this year."}</p>`;
+const sectorBlock = disbursed ? html`<h3>Sectors in ${year}</h3>
+  <p class="note-inline">The site does not yet split disbursements by sector: switch to Approved to see the sectors.</p>
+  <p class="note-inline">Not shown on the globe: ${money(regional, basis)} disbursed in ${year} to no single country.</p>` : html`<h3>Sectors in ${year}</h3>
   ${sectorRows.length ? miniBars(sectorRows, {format: (v) => `${money(v, basis)} · ${share(v / secTotal, 0)}`}) : html`<p class="note-inline">No sector data this year.</p>`}
   ${secInferred > 0 ? html`<p class="note-inline"><span class="badge">inferred</span> ${secInferred / secTotal < 0.01 ? "Under 1%" : share(secInferred / secTotal, 0)} of this amount has a DAC sector inferred from the loan’s own text (the bank gave none).</p>` : ""}
   <p class="note-inline">Not shown on the globe: ${money(regional, basis)} of regional operations in ${year} that name no single country.</p>`;
@@ -181,12 +218,12 @@ panel.replaceChildren(iso3 ? html`<div>
   <h2>${country.name}</h2>
   <p class="note-inline">${[info?.region, info?.income_group].filter(Boolean).join(" · ") || "—"}</p>
   ${banksLine}
-  <div class="stat"><span>Approved in ${year}</span><b>${money(inYear, basis)}</b></div>
-  <div class="stat"><span>Operations in ${year}</span><b>${count(opsYear)}</b></div>
-  <div class="stat"><span>All years, ${FIRST_YEAR}–${lastPriced}</span><b>${money(allYears, basis)}</b></div>
-  <div class="stat"><span>Operations, all years</span><b>${count(allOps)}</b></div>
+  <div class="stat"><span>${verb} in ${year}</span><b>${disbursed && year > flowTo ? "–" : money(inYear, basis)}</b></div>
+  ${disbursed ? "" : html`<div class="stat"><span>Operations in ${year}</span><b>${count(opsYear)}</b></div>`}
+  <div class="stat"><span>All years, ${disbursed ? flowFrom : FIRST_YEAR}–${lastShown}</span><b>${money(allYears, basis)}</b></div>
+  ${disbursed ? "" : html`<div class="stat"><span>Operations, all years</span><b>${count(allOps)}</b></div>`}
   <div class="stat"><span>Eligible to borrow from</span><b>${eligibleBanks.length} bank${eligibleBanks.length === 1 ? "" : "s"}</b></div>
-  ${partialNote}
+  ${disbursed ? flowNote : partialNote}
   <h3>Lenders in ${year}</h3>
   ${lenderBlock}
   ${sectorBlock}
@@ -196,13 +233,13 @@ panel.replaceChildren(iso3 ? html`<div>
   <h2>All countries</h2>
   <p class="note-inline">Click a country on the globe, or pick it from the list, for its own figures; click it again to come back here.</p>
   ${banksLine}
-  <div class="stat"><span>Approved to countries in ${year}</span><b>${money(inYear, basis)}</b></div>
-  <div class="stat"><span>Operations in ${year}</span><b>${count(opsYear)}</b></div>
-  <div class="stat"><span>Countries borrowing in ${year}</span><b>${count(recipients.length)}</b></div>
-  <div class="stat"><span>All years, ${FIRST_YEAR}–${lastPriced}</span><b>${money(allYears, basis)}</b></div>
-  ${partialNote}
+  <div class="stat"><span>${verb} to countries in ${year}</span><b>${disbursed && year > flowTo ? "–" : money(inYear, basis)}</b></div>
+  ${disbursed ? "" : html`<div class="stat"><span>Operations in ${year}</span><b>${count(opsYear)}</b></div>`}
+  <div class="stat"><span>Countries ${disbursed ? "receiving disbursements" : "borrowing"} in ${year}</span><b>${count(recipients.length)}</b></div>
+  <div class="stat"><span>All years, ${disbursed ? flowFrom : FIRST_YEAR}–${lastShown}</span><b>${money(allYears, basis)}</b></div>
+  ${disbursed ? flowNote : partialNote}
   <h3>Largest recipients in ${year}</h3>
-  ${recipients.length ? miniBars(recipients.slice(0, 10), {format: (v) => money(v, basis)}) : html`<p class="note-inline">No lending recorded this year.</p>`}
+  ${recipients.length ? miniBars(recipients.slice(0, 10).map((d) => ({...d, hatch: disbursed})), {format: (v) => money(v, basis)}) : html`<p class="note-inline">${disbursed ? "No disbursements recorded this year." : "No lending recorded this year."}</p>`}
   <h3>Lenders in ${year}</h3>
   ${lenderBlock}
   ${sectorBlock}
@@ -216,11 +253,11 @@ const tableRows = [...byCountryYear.entries()]
   .sort((a, b) => (b.value ?? 0) - (a.value ?? 0));
 display(grapher({
   title: `All countries, ${year}`,
-  subtitle: `Lending approved per country, ${BASES[basis].label}; the same figures as the globe. Click a column to sort.`,
-  filename: `mdb-lending-by-country-${year}-${basis}`,
-  rows: tableRows,
+  subtitle: `${disbursed ? "Disbursed" : "Lending approved"} per country, ${BASES[basis].label}; the same figures as the globe. Click a column to sort.`,
+  filename: `mdb-${disbursed ? "disbursed" : "lending"}-by-country-${year}-${basis}`,
+  rows: disbursed ? tableRows.map(({operations, eligible_banks, ...d}) => d) : tableRows,
   tabs: [{id: "table", label: "Table", render: () => Inputs.table(tableRows, {
-    columns: ["country", "value", "operations", "eligible_banks"],
+    columns: disbursed ? ["country", "value"] : ["country", "value", "operations", "eligible_banks"],
     header: {country: "Country", value: BASES[basis].label, operations: "Operations", eligible_banks: "Eligible banks"},
     format: {
       country: (v, i, data) => html`<a href=${`./country?iso3=${data[i].iso3}&year=${year}`}>${v}</a>`,
@@ -233,7 +270,11 @@ display(grapher({
     select: false,
     layout: "auto"
   })}],
-  source: `${CREDIT.both}; map: Natural Earth via world-atlas.`,
-  notes: [shownNote || null, "Grey: no lending that year although the country is in at least one bank’s data; light grey: no bank covers it that year."]
+  source: disbursed ? `${CREDIT.lending}; disbursements: OECD, Creditor Reporting System (CC BY 4.0); map: Natural Earth via world-atlas.` : `${CREDIT.both}; map: Natural Earth via world-atlas.`,
+  notes: disbursed ? [
+    shownNote || null,
+    "Disbursed: what the banks paid out in the year, before repayments, as they reported it to the OECD’s Creditor Reporting System. Grey: no disbursements reported, though the country was on the DAC List of ODA Recipients and some bank shown reported that year; light grey: not covered.",
+    "Debt relief is left out. Eligibility and the guarantee and recipient filter apply to approvals only."
+  ] : [shownNote || null, "Grey: no lending that year although the country is in at least one bank’s data; light grey: no bank covers it that year."]
 }));
 ```
