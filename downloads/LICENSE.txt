@@ -7,6 +7,6 @@ The licence covers the work of Luuk Hakvoort in these files: the compilation, th
 The records published by the banks keep their publishers’ terms, some of which allow personal or non-commercial use only. Their terms: https://luukhakvoort.github.io/mdb-explorer/data/sources
 
 Please cite as:
-Hakvoort, L. J. R. (2026). The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026 (Version 2026-12-28) [Data set]. https://luukhakvoort.github.io/mdb-explorer/
+Hakvoort, L. J. R. (2026). The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026 (Version 2026-12-29) [Data set]. https://luukhakvoort.github.io/mdb-explorer/
 
 In the text: Hakvoort (2026) or (Hakvoort, 2026).

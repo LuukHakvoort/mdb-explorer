@@ -3,7 +3,7 @@
 // chart), a copy-link button, and a footnote with sources and caveats.
 
 import {csvFormat} from "../../_npm/d3@7.9.2/172963d6.js";
-import {citePanel} from "./cite.cb933e8c.js";
+import {citePanel} from "./cite.f9c69503.js";
 
 let counter = 0;
 

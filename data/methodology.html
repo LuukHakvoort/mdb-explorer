@@ -6,19 +6,19 @@
 <meta name="generator" content="Observable Framework v1.13.4">
 <title>Methodology | The State of MDB Financing in the 21st Century</title>
 
-<link rel="preload" as="style" href="../_import/style.a8d10111.css">
-<link rel="stylesheet" type="text/css" href="../_import/style.a8d10111.css">
+<link rel="preload" as="style" href="../_import/style.ac42e5bc.css">
+<link rel="stylesheet" type="text/css" href="../_import/style.ac42e5bc.css">
 <link rel="modulepreload" href="../_observablehq/client.72605b69.js">
 <link rel="modulepreload" href="../_observablehq/runtime.13bc3751.js">
 <link rel="modulepreload" href="../_observablehq/stdlib.8ab8c2e4.js">
-<link rel="modulepreload" href="../_import/components/data.778ef930.js">
-<link rel="modulepreload" href="../_import/components/format.5cb2580b.js">
-<link rel="modulepreload" href="../_import/components/grapher.519f8a35.js">
-<link rel="modulepreload" href="../_import/components/site.6e33f6a8.js">
+<link rel="modulepreload" href="../_import/components/data.f3727e89.js">
+<link rel="modulepreload" href="../_import/components/format.a83124df.js">
+<link rel="modulepreload" href="../_import/components/grapher.5b12ba3f.js">
+<link rel="modulepreload" href="../_import/components/site.9eebfed6.js">
 <link rel="modulepreload" href="../_npm/d3@7.9.2/172963d6.js">
 <link rel="modulepreload" href="../_npm/htl@1.0.0/11521f02.js">
 <link rel="modulepreload" href="../_node/hyparquet@1.35.3/index.c684c029.js">
-<link rel="modulepreload" href="../_import/components/cite.cb933e8c.js">
+<link rel="modulepreload" href="../_import/components/cite.f9c69503.js">
 <link rel="modulepreload" href="../_npm/apache-arrow@21.2.0/63b06f0b.js">
 <link rel="modulepreload" href="../_npm/parquet-wasm@0.9.0/bd2cf640.js">
 <link rel="modulepreload" href="../_npm/d3-array@3.2.5/52d144d7.js">
@@ -61,27 +61,33 @@
 import {define} from "../_observablehq/client.72605b69.js";
 import {registerFile} from "../_observablehq/stdlib.8ab8c2e4.js";
 
-registerFile("./bank_stats.parquet", {"name":"./bank_stats.parquet","path":"../_file/data/bank_stats.3b5f7871.parquet","lastModified":1798497366030,"size":37861});
-registerFile("./banks.json", {"name":"./banks.json","mimeType":"application/json","path":"../_file/data/banks.20c75cce.json","lastModified":1798497364607,"size":36854});
-registerFile("./cabei_private.parquet", {"name":"./cabei_private.parquet","path":"../_file/data/cabei_private.5902fb42.parquet","lastModified":1798497366032,"size":3905});
-registerFile("./countries.json", {"name":"./countries.json","mimeType":"application/json","path":"../_file/data/countries.3bfc4be7.json","lastModified":1798497366321,"size":34565});
-registerFile("./currency_year.parquet", {"name":"./currency_year.parquet","path":"../_file/data/currency_year.a14a3bbb.parquet","lastModified":1798497366048,"size":27182});
-registerFile("./dyad.parquet", {"name":"./dyad.parquet","path":"../_file/data/dyad.3007a090.parquet","lastModified":1798497366012,"size":477460});
-registerFile("./influence.parquet", {"name":"./influence.parquet","path":"../_file/data/influence.365cc449.parquet","lastModified":1798497366028,"size":801946});
-registerFile("./membership.parquet", {"name":"./membership.parquet","path":"../_file/data/membership.0bc231dd.parquet","lastModified":1798497366023,"size":448739});
-registerFile("./meta.json", {"name":"./meta.json","mimeType":"application/json","path":"../_file/data/meta.ae7b61c6.json","lastModified":1798497366623,"size":29512});
-registerFile("./projects.parquet", {"name":"./projects.parquet","path":"../_file/data/projects.237cb946.parquet","lastModified":1798497365991,"size":2592175});
-registerFile("./sector_cy.parquet", {"name":"./sector_cy.parquet","path":"../_file/data/sector_cy.e0008293.parquet","lastModified":1798497366046,"size":1031512});
-registerFile("./sectors.json", {"name":"./sectors.json","mimeType":"application/json","path":"../_file/data/sectors.182f8fe2.json","lastModified":1798497364607,"size":1795});
-registerFile("./thesis_baseline.json", {"name":"./thesis_baseline.json","mimeType":"application/json","path":"../_file/data/thesis_baseline.282b7fb1.json","lastModified":1798497364438,"size":5160});
-registerFile("./unallocated.parquet", {"name":"./unallocated.parquet","path":"../_file/data/unallocated.a8101180.parquet","lastModified":1798497366014,"size":17832});
-registerFile("./world/countries-110m.json", {"name":"./world/countries-110m.json","mimeType":"application/json","path":"../_file/data/world/countries-110m.2516c915.json","lastModified":1798497364429,"size":107761});
-registerFile("./world/countries-50m.json", {"name":"./world/countries-50m.json","mimeType":"application/json","path":"../_file/data/world/countries-50m.04342cdc.json","lastModified":1798497364427,"size":756420});
+registerFile("./bank_stats.parquet", {"name":"./bank_stats.parquet","path":"../_file/data/bank_stats.3b5f7871.parquet","lastModified":1798516389676,"size":37861});
+registerFile("./banks.json", {"name":"./banks.json","mimeType":"application/json","path":"../_file/data/banks.20c75cce.json","lastModified":1798516387038,"size":36854});
+registerFile("./bilateral.parquet", {"name":"./bilateral.parquet","path":"../_file/data/bilateral.4dc3bcf2.parquet","lastModified":1798516389715,"size":2726657});
+registerFile("./bilateral_sectors.parquet", {"name":"./bilateral_sectors.parquet","path":"../_file/data/bilateral_sectors.50d7ebaf.parquet","lastModified":1798516389729,"size":2231733});
+registerFile("./cabei_private.parquet", {"name":"./cabei_private.parquet","path":"../_file/data/cabei_private.5902fb42.parquet","lastModified":1798516389677,"size":3905});
+registerFile("./countries.json", {"name":"./countries.json","mimeType":"application/json","path":"../_file/data/countries.3bfc4be7.json","lastModified":1798516390011,"size":34565});
+registerFile("./currency_year.parquet", {"name":"./currency_year.parquet","path":"../_file/data/currency_year.a14a3bbb.parquet","lastModified":1798516389695,"size":27182});
+registerFile("./disbursement_coverage.parquet", {"name":"./disbursement_coverage.parquet","path":"../_file/data/disbursement_coverage.76381f7b.parquet","lastModified":1798516389700,"size":8342});
+registerFile("./disbursements.parquet", {"name":"./disbursements.parquet","path":"../_file/data/disbursements.4e321fe5.parquet","lastModified":1798516389698,"size":221694});
+registerFile("./donors.json", {"name":"./donors.json","mimeType":"application/json","path":"../_file/data/donors.26a31516.json","lastModified":1798516389539,"size":8538});
+registerFile("./dyad.parquet", {"name":"./dyad.parquet","path":"../_file/data/dyad.3007a090.parquet","lastModified":1798516389656,"size":477460});
+registerFile("./influence.parquet", {"name":"./influence.parquet","path":"../_file/data/influence.365cc449.parquet","lastModified":1798516389673,"size":801946});
+registerFile("./membership.parquet", {"name":"./membership.parquet","path":"../_file/data/membership.0bc231dd.parquet","lastModified":1798516389668,"size":448739});
+registerFile("./meta.json", {"name":"./meta.json","mimeType":"application/json","path":"../_file/data/meta.372916cf.json","lastModified":1798516390319,"size":39549});
+registerFile("./oda_recipients.parquet", {"name":"./oda_recipients.parquet","path":"../_file/data/oda_recipients.76e11fab.parquet","lastModified":1798516389732,"size":2325});
+registerFile("./projects.parquet", {"name":"./projects.parquet","path":"../_file/data/projects.237cb946.parquet","lastModified":1798516389627,"size":2592175});
+registerFile("./sector_cy.parquet", {"name":"./sector_cy.parquet","path":"../_file/data/sector_cy.e0008293.parquet","lastModified":1798516389693,"size":1031512});
+registerFile("./sectors.json", {"name":"./sectors.json","mimeType":"application/json","path":"../_file/data/sectors.182f8fe2.json","lastModified":1798516387038,"size":1795});
+registerFile("./thesis_baseline.json", {"name":"./thesis_baseline.json","mimeType":"application/json","path":"../_file/data/thesis_baseline.282b7fb1.json","lastModified":1798516386842,"size":5160});
+registerFile("./unallocated.parquet", {"name":"./unallocated.parquet","path":"../_file/data/unallocated.a8101180.parquet","lastModified":1798516389658,"size":17832});
+registerFile("./world/countries-110m.json", {"name":"./world/countries-110m.json","mimeType":"application/json","path":"../_file/data/world/countries-110m.2516c915.json","lastModified":1798516386834,"size":107761});
+registerFile("./world/countries-50m.json", {"name":"./world/countries-50m.json","mimeType":"application/json","path":"../_file/data/world/countries-50m.04342cdc.json","lastModified":1798516386831,"size":756420});
 
-define({id: "44b0457f", outputs: ["getMeta","getBanks","getThesis","getSectors","load","inEligibleView","count","share","money","dateLong","andList","yearSpan","PARTIAL_YEAR_NOTE","dataTable","COVERAGE","REPOS"], body: async () => {
-const [{getMeta, getBanks, getThesis, getSectors, load, inEligibleView}, {count, share, money, dateLong, andList, yearSpan, PARTIAL_YEAR_NOTE}, {dataTable}, {COVERAGE, REPOS}] = await Promise.all([import("../_import/components/data.778ef930.js"), import("../_import/components/format.5cb2580b.js"), import("../_import/components/grapher.519f8a35.js"), import("../_import/components/site.6e33f6a8.js")]);
+define({id: "476583ad", outputs: ["getMeta","getBanks","getThesis","getSectors","getDonors","load","inEligibleView","count","share","money","dateLong","andList","yearSpan","PARTIAL_YEAR_NOTE","dataTable","COVERAGE","REPOS"], body: async () => {
+const [{getMeta, getBanks, getThesis, getSectors, getDonors, load, inEligibleView}, {count, share, money, dateLong, andList, yearSpan, PARTIAL_YEAR_NOTE}, {dataTable}, {COVERAGE, REPOS}] = await Promise.all([import("../_import/components/data.f3727e89.js"), import("../_import/components/format.a83124df.js"), import("../_import/components/grapher.5b12ba3f.js"), import("../_import/components/site.9eebfed6.js")]);
 
-return {getMeta,getBanks,getThesis,getSectors,load,inEligibleView,count,share,money,dateLong,andList,yearSpan,PARTIAL_YEAR_NOTE,dataTable,COVERAGE,REPOS};
+return {getMeta,getBanks,getThesis,getSectors,getDonors,load,inEligibleView,count,share,money,dateLong,andList,yearSpan,PARTIAL_YEAR_NOTE,dataTable,COVERAGE,REPOS};
 }});
 
 define({id: "a91c694b", inputs: ["getMeta","getBanks","getThesis","getSectors"], outputs: ["meta","banks","thesis","sectorGroups"], body: async (getMeta,getBanks,getThesis,getSectors) => {
@@ -238,6 +244,117 @@ display(checkRows.length
 return {checkRows};
 }});
 
+define({id: "4780ee5c", inputs: ["load","getDonors","meta","yearSpan","d3","banks"], outputs: ["disbCoverage","disbRows","donors","flows","flowSpan","runs","yearsOf","reporting","crsRows","silent","negatives","debt","debtBilateral","idaDebt2006","neverDac"], body: async (load,getDonors,meta,yearSpan,d3,banks) => {
+const [disbCoverage, disbRows, donors] = await Promise.all([load("disbursement_coverage"), load("disbursements"), getDonors()]);
+const flows = meta.flows;
+const flowSpan = yearSpan(...flows.years);
+// Years as runs: 2002–2009, 2011.
+const runs = (years) => d3.sort(years).reduce((out, y) => {
+  const last = out.at(-1);
+  if (last && y === last[1] + 1) last[1] = y;
+  else out.push([y, y]);
+  return out;
+}, []).map(([a, b]) => yearSpan(a, b)).join(", ");
+const yearsOf = (bank, statuses) => disbCoverage.filter((c) => c.bank === bank && statuses.includes(c.status)).map((c) => c.year);
+const reporting = banks.filter((b) => disbCoverage.some((c) => c.bank === b.bank));
+const crsRows = reporting.map((b) => ({
+  bank: b.bank,
+  disbursed: runs(yearsOf(b.bank, ["covered", "partial"])) || "none",
+  partial: runs(yearsOf(b.bank, ["partial"])),
+  commitments: runs(yearsOf(b.bank, ["not covered"]))
+}));
+// MIGA issues guarantees, so it has nothing to disburse.
+const silent = banks.filter((b) => !reporting.includes(b) && b.bank !== "MIGA").map((b) => b.bank);
+const negatives = disbRows.filter((d) => d.usd_nominal < 0);
+const debt = flows.debt_relief_left_out;
+const debtBilateral = d3.sum(debt.bilateral, (d) => d.disbursed_usd_nominal);
+const idaDebt2006 = disbCoverage.find((c) => c.bank === "IDA" && c.year === 2006);
+const neverDac = donors.filter((d) => d.dac_member_from == null).length;
+return {disbCoverage,disbRows,donors,flows,flowSpan,runs,yearsOf,reporting,crsRows,silent,negatives,debt,debtBilateral,idaDebt2006,neverDac};
+}});
+
+define({id: "1bce7d09", mode: "inline", inputs: ["flowSpan","display"], body: async (flowSpan,display) => {
+display(await(
+flowSpan
+))
+}});
+
+define({id: "4b5dc867", mode: "inline", inputs: ["money","debt","display"], body: async (money,debt,display) => {
+display(await(
+money(debt.mdb_disbursed_usd.IDA, "usd_nominal")
+))
+}});
+
+define({id: "3c50e421", mode: "inline", inputs: ["money","debt","display"], body: async (money,debt,display) => {
+display(await(
+money(debt.mdb_disbursed_usd.AfDB, "usd_nominal")
+))
+}});
+
+define({id: "8a4fd03c", mode: "inline", inputs: ["money","debtBilateral","display"], body: async (money,debtBilateral,display) => {
+display(await(
+money(debtBilateral, "usd_nominal")
+))
+}});
+
+define({id: "1bce7d09-1", mode: "inline", inputs: ["flowSpan","display"], body: async (flowSpan,display) => {
+display(await(
+flowSpan
+))
+}});
+
+define({id: "c881d38e", mode: "inline", inputs: ["idaDebt2006","money","display"], body: async (idaDebt2006,money,display) => {
+display(await(
+idaDebt2006 ? `IDA reported ${money(idaDebt2006.source_disbursement_usd + idaDebt2006.debt_relief_usd, "usd_nominal")} as disbursed that year, of which ${money(idaDebt2006.debt_relief_usd, "usd_nominal")} was debt relief` : "four fifths of what IDA reported as disbursed that year was debt relief"
+))
+}});
+
+define({id: "181383fc", mode: "inline", inputs: ["count","negatives","display"], body: async (count,negatives,display) => {
+display(await(
+count(negatives.length)
+))
+}});
+
+define({id: "4399213d", mode: "inline", inputs: ["money","d3","negatives","display"], body: async (money,d3,negatives,display) => {
+display(await(
+money(-d3.sum(negatives, (d) => d.usd_nominal), "usd_nominal")
+))
+}});
+
+define({id: "42b6389f", mode: "inline", inputs: ["count","flows","display"], body: async (count,flows,display) => {
+display(await(
+count(flows.n_donors)
+))
+}});
+
+define({id: "9fd4c405", mode: "inline", inputs: ["flows","display"], body: async (flows,display) => {
+display(await(
+flows.years[1]
+))
+}});
+
+define({id: "6fd25d35", mode: "inline", inputs: ["count","flows","display"], body: async (count,flows,display) => {
+display(await(
+count(flows.n_dac_donors_last_year)
+))
+}});
+
+define({id: "96ab9109", mode: "inline", inputs: ["count","neverDac","display"], body: async (count,neverDac,display) => {
+display(await(
+count(neverDac)
+))
+}});
+
+define({id: "665e70a4", inputs: ["display","dataTable","crsRows","flowSpan","html","silent","andList"], body: (display,dataTable,crsRows,flowSpan,html,silent,andList) => {
+display(dataTable(crsRows, [
+  {key: "bank", label: "Bank"},
+  {key: "disbursed", label: "Disbursements reported"},
+  {key: "partial", label: "Of which partial"},
+  {key: "commitments", label: "Commitments only"}
+], {caption: `Disbursements in the CRS, by bank and year (${flowSpan})`}));
+display(html`<p class="note-inline">Years not listed have no CRS reports from the bank. ${silent.length ? `The other banks on the site do not report to the CRS: ${andList(silent)}.` : ""} MIGA issues guarantees, so it has nothing to disburse.</p>`);
+}});
+
 define({id: "8c531122", inputs: ["load","d3","inEligibleView","banks","thesis","count","display","dataTable"], outputs: ["dyad","siteSum","lendingRows","totalWas","totalNow","millions","signed"], body: async (load,d3,inEligibleView,banks,thesis,count,display,dataTable) => {
 const dyad = await load("dyad");
 const siteSum = d3.rollup(dyad.filter((d) => d.year >= 2002 && d.year <= 2025 && inEligibleView(d)), (v) => d3.sum(v, (d) => (d.usd_2025 ?? 0) - (d.usd_2025_unlisted ?? 0)), (d) => d.bank);
@@ -276,7 +393,7 @@ display(html`<p>This version of the data was built on ${dateLong(meta.built_at)}
   </ol>
   <div id="observablehq-search"><input type="search" placeholder="Search"></div>
   <div id="observablehq-search-results"></div>
-  <script>{const o=document.querySelector("#observablehq-search");o.setAttribute("data-shortcut",`${/Mac|iPhone/.test(navigator.platform)?"\u2318":"Alt-"}K`);const t=o.querySelector("input"),r=()=>import("../_observablehq/search.d2a8a8b3.js");t.addEventListener("focus",r,{once:!0}),t.addEventListener("keydown",r,{once:!0});const c=document.querySelector("#observablehq-sidebar-toggle");addEventListener("keydown",e=>{(e.code==="KeyK"&&e.metaKey&&!e.altKey&&!e.ctrlKey||e.key==="/"&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&e.target===document.body)&&(c.checked?t.focus():(c.click(),t.focus(),c.click()),t.select(),e.preventDefault())});}</script>
+  <script>{const o=document.querySelector("#observablehq-search");o.setAttribute("data-shortcut",`${/Mac|iPhone/.test(navigator.platform)?"\u2318":"Alt-"}K`);const t=o.querySelector("input"),r=()=>import("../_observablehq/search.d07e8732.js");t.addEventListener("focus",r,{once:!0}),t.addEventListener("keydown",r,{once:!0});const c=document.querySelector("#observablehq-sidebar-toggle");addEventListener("keydown",e=>{(e.code==="KeyK"&&e.metaKey&&!e.altKey&&!e.ctrlKey||e.key==="/"&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&e.target===document.body)&&(c.checked?t.focus():(c.click(),t.focus(),c.click()),t.select(),e.preventDefault())});}</script>
   <details open>
     <summary>Explorer</summary>
     <ol>
@@ -284,6 +401,8 @@ display(html`<p>This version of the data was built on ${dateLong(meta.built_at)}
     <li class="observablehq-link"><a href="../explorer/globe">Globe</a></li>
     <li class="observablehq-link"><a href="../explorer/country">Country profile</a></li>
     <li class="observablehq-link"><a href="../explorer/finance">Sources of finance</a></li>
+    <li class="observablehq-link"><a href="../explorer/disbursements">Approved and disbursed</a></li>
+    <li class="observablehq-link"><a href="../explorer/bilateral">MDBs and bilateral donors</a></li>
     <li class="observablehq-link"><a href="../explorer/eligibility">Eligibility &amp; membership</a></li>
     <li class="observablehq-link"><a href="../explorer/sectors">Sectors</a></li>
     <li class="observablehq-link"><a href="../explorer/currencies">Currencies</a></li>
@@ -312,7 +431,7 @@ display(html`<p>This version of the data was built on ${dateLong(meta.built_at)}
 <script>{const e=document.querySelector("#observablehq-sidebar"),o=document.querySelector("#observablehq-sidebar-toggle"),r=sessionStorage.getItem("observablehq-sidebar");r?o.checked=r==="true":o.indeterminate=!0;for(const t of document.querySelectorAll("#observablehq-sidebar summary")){const s=t.parentElement;switch(sessionStorage.getItem(`observablehq-sidebar:${t.textContent}`)){case"true":s.open=!0;break;case"false":s.classList.contains("observablehq-section-active")||(s.open=!1);break}}addEventListener("beforeunload",()=>sessionStorage.setItem("observablehq-sidebar-scrolly",`${e.scrollTop}`));const a=sessionStorage.getItem("observablehq-sidebar-scrolly");a!=null&&(e.style.cssText="overflow: hidden;",e.scrollTop=+a,e.style.cssText="");}</script>
 <div id="observablehq-center">
 <main id="observablehq-main" class="observablehq">
-<div class="observablehq observablehq--block"><!--:44b0457f:--></div>
+<div class="observablehq observablehq--block"><!--:476583ad:--></div>
 <div class="observablehq observablehq--block"><!--:a91c694b:--></div>
 <h1 id="methodology" tabindex="-1"><a class="observablehq-header-anchor" href="#methodology">Methodology</a></h1>
 <p>How the data on this site are collected, priced, classified and checked, and how they differ from the thesis. This page describes the version of the data built on <observablehq-loading></observablehq-loading><!--:2ba207fb:-->. The code for every step is public: see <a href="#versions-and-refresh">Versions and refresh</a>.</p>
@@ -422,6 +541,21 @@ display(html`<p>This version of the data was built on ${dateLong(meta.built_at)}
 </ul>
 <h2 id="eib-and-eib-global" tabindex="-1"><a class="observablehq-header-anchor" href="#eib-and-eib-global">EIB and EIB Global</a></h2>
 <p>An EIB operation counts as inside the EU when its recipient country was an EU member state in the year of approval, or when the EIB books it to an EU-wide grouping. Everything else counts as outside the EU. Since January 2022 that lending has been run by EIB Global; before 2022 it ran under the EIB’s external mandates, and the site shows it with EIB Global for comparison.</p>
+<h2 id="disbursements-and-bilateral-aid" tabindex="-1"><a class="observablehq-header-anchor" href="#disbursements-and-bilateral-aid">Disbursements and bilateral aid</a></h2>
+<div class="observablehq observablehq--block"><!--:4780ee5c:--></div>
+<p>Two pages put the banks’ approvals next to other flows: <a href="../explorer/disbursements">Approved and disbursed</a> compares what the banks approve with what they pay out, and <a href="../explorer/bilateral">MDBs and bilateral donors</a> compares their lending with the aid that governments give directly. The <a href="../explorer/">overview</a>, the <a href="../explorer/country">country profile</a> and the <a href="../explorer/globe">globe</a> can show disbursements in place of approvals too (Measure: Disbursed). All of them draw on the OECD’s Creditor Reporting System (CRS), whose bulk files are read for <observablehq-loading></observablehq-loading><!--:1bce7d09:-->.</p>
+<ul>
+<li><strong>Approved and disbursed.</strong> Approved is what is committed in a year: for the banks, their approvals, as everywhere else on the site; for governments, their commitments in the CRS. Disbursed is the money paid out in a calendar year, gross, before repayments. A year’s disbursements mostly pay for operations approved in earlier years, and some approvals are cancelled before they are paid out, so the two measures are kept apart and never added together, as in the research on World Bank lending (Kilby 2013; Kersting and Kilby 2016). Net flows, after repayments, are left out, as the banks do not report their repayments consistently.</li>
+<li><strong>The banks’ disbursements.</strong> For each bank and year the site takes the first source that has them: the bank’s own data, its IATI files, its reports to the CRS, or the total in its annual report. So far only the CRS is read. A bank-year is <em>covered</em> when the bank reported disbursements for it, <em>partial</em> when a window holding more than 5% of the year’s commitments in the CRS (ODA, other official flows or private sector instruments) reported none, and <em>not covered</em> when it reported no disbursements at all. A year that is not covered is left blank, never counted as zero. The table below shows the years for each bank that reports to the CRS.</li>
+<li><strong>Which countries.</strong> The CRS records only the countries on the DAC List of ODA Recipients of each year. Lending to other countries, among them the EIB’s lending inside the EU, has no disbursements here, so both pages count the banks’ approvals for the same countries and years. Amounts booked to a region or to several countries count in neither comparison.</li>
+<li><strong>Debt relief.</strong> The CRS records a debt forgiven (DAC sector 600: forgiveness, rescheduling and the like) as money disbursed, though nothing is paid out. The site leaves debt relief out of both measures, for the banks and for governments: <observablehq-loading></observablehq-loading><!--:4b5dc867:--> for IDA, <observablehq-loading></observablehq-loading><!--:3c50e421:--> for the AfDB and <observablehq-loading></observablehq-loading><!--:8a4fd03c:--> of bilateral aid disbursed in <observablehq-loading></observablehq-loading><!--:1bce7d09-1:-->, in current dollars. Much of it fell in 2006, when the Multilateral Debt Relief Initiative took effect: <observablehq-loading></observablehq-loading><!--:c881d38e:-->.</li>
+<li><strong>Negative amounts.</strong> <observablehq-loading></observablehq-loading><!--:181383fc:--> bank-country-years show a negative disbursement, <observablehq-loading></observablehq-loading><!--:4399213d:--> in all: money returned to the bank, or an earlier figure corrected. They are kept as reported.</li>
+<li><strong>Bilateral aid.</strong> The governments are the <observablehq-loading></observablehq-loading><!--:42b6389f:--> countries that report official development assistance (ODA) to the CRS; three multilateral agencies that the CRS lists among them (the Nordic Development Fund, UNEP and the Global Environment Facility) are left out. Only ODA counts, not the other official flows. A government’s core contributions to multilateral agencies are left out as well, since what those agencies spend is their own flow, and the MDBs’ part of it is on the site already; aid it earmarks for a recipient through an agency stays in. ODA booked to a region, or to “developing countries, unspecified”, where governments also book their costs at home such as for refugees and administration, counts as not allocated to a country.</li>
+<li><strong>DAC and non-DAC donors.</strong> A government counts as a DAC donor from the year it joined the OECD’s Development Assistance Committee, and as a non-DAC donor before then, as in Dreher, Nunnenkamp and Thiele (2011). The members that joined after 2002 are Korea (2010); Czechia, Iceland, Poland, the Slovak Republic and Slovenia (2013); Hungary (2016); Lithuania (2022); and Estonia (2023). In <observablehq-loading></observablehq-loading><!--:9fd4c405:-->, <observablehq-loading></observablehq-loading><!--:6fd25d35:--> of the governments in the data were DAC members; <observablehq-loading></observablehq-loading><!--:96ab9109:--> were never members.</li>
+<li><strong>Prices.</strong> The CRS gives amounts in current US dollars. The site deflates them and puts them at PPP as it does the approvals (see <a href="#prices">Prices</a>), not with the DAC’s own deflators, so that the banks’ and the governments’ figures compare.</li>
+<li><strong>Not yet included.</strong> China’s development finance, from AidData’s Global Chinese Development Finance data (commitments only); the OECD’s estimates for countries that do not report to it, such as India, Brazil and South Africa; and the banks’ own disbursement data, IATI files and annual reports.</li>
+</ul>
+<div class="observablehq observablehq--block"><!--:665e70a4:--></div>
 <h2 id="how-the-data-differ-from-the-thesis" tabindex="-1"><a class="observablehq-header-anchor" href="#how-the-data-differ-from-the-thesis">How the data differ from the thesis</a></h2>
 <p>The thesis used the data as collected in September 2026. The site refreshes them from the banks’ own sources, adds banks that the thesis did not cover, and counts approved operations only, so its figures differ.</p>
 <p><strong>Operations.</strong> At the refresh of 26–27 December 2026:</p>
@@ -495,6 +629,7 @@ display(html`<p>This version of the data was built on ${dateLong(meta.built_at)}
 <li>shareholder weights add up to about 100% for every bank and year;</li>
 <li>the EIB’s EU part never exceeds the EIB’s total, and 2026 has no constant-price or PPP amounts;</li>
 <li>with both set to All, the guarantee and recipient filters give back the unfiltered totals.</li>
+<li>the disbursements and the bilateral aid match the collection code’s own tables bank by bank, or by DAC status, year by year, less debt relief; disbursements appear only in years a source covers; every donor has exactly one DAC status each year; and the bilateral aid by sector adds up to its total.</li>
 </ol>
 <p>Every page is also loaded in a browser and checked for errors and for requests to other websites.</p>
 <h2 id="versions-and-refresh" tabindex="-1"><a class="observablehq-header-anchor" href="#versions-and-refresh">Versions and refresh</a></h2>

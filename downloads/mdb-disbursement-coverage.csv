@@ -1,0 +1,329 @@
+bank,year,source,status,note,source_commitment_usd,source_disbursement_usd,debt_relief_usd,windows_reported,windows_without_disbursements
+ADB,2002,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,4074540858,0,0,,ODA; other official flows
+ADB,2003,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,5500253067,0,0,,ODA; other official flows
+ADB,2004,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,5821444000,0,0,,ODA; other official flows
+ADB,2005,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,5603377000,0,0,,ODA; other official flows
+ADB,2006,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,6696060000,0,0,,ODA; other official flows
+ADB,2007,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,6730337000,0,0,,ODA; other official flows
+ADB,2008,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,9650857000,0,0,,ODA; other official flows
+ADB,2009,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,12085470000,0,0,,ODA; other official flows
+ADB,2010,crs,covered,,8691450000,7200517008,737000,ODA; other official flows,
+ADB,2011,crs,covered,,11182281000,7564986906,1039652,ODA; other official flows,
+ADB,2012,crs,covered,,11083830200,8734432787,0,ODA; other official flows,
+ADB,2013,crs,covered,,14123832833,8853532997,5338000,ODA; other official flows,
+ADB,2014,crs,covered,,13832117100,10391930849,6121077,ODA; other official flows,
+ADB,2015,crs,covered,,16036033560,12478034070,6073590,ODA; other official flows,
+ADB,2016,crs,covered,,13307810950,12769056287,6030863,ODA; other official flows,
+ADB,2017,crs,covered,,19744946590,11741380843,3682548,ODA; other official flows,
+ADB,2018,crs,covered,,21640370100,14178209191,3682540,ODA; other official flows,
+ADB,2019,crs,covered,,21915768151,16713982960,3275422,ODA; other official flows,
+ADB,2020,crs,covered,,28764766193,23835240689,4712255,ODA; other official flows,
+ADB,2021,crs,covered,,19823769098,18327946442,3176807,ODA; other official flows,
+ADB,2022,crs,covered,,17970585633,19849140660,0,ODA; other official flows,
+ADB,2023,crs,covered,,23404399754,17711336741,0,ODA; other official flows,
+ADB,2024,crs,covered,,22504214983,18154766549,0,ODA; other official flows,
+AIIB,2016,crs,covered,,1429000000,9695424,0,other official flows,
+AIIB,2017,crs,covered,,2352300000,715162050,0,other official flows,ODA
+AIIB,2018,crs,covered,,3308876000,381527507,0,ODA; other official flows,
+AIIB,2019,crs,covered,,4050944000,478435766,0,ODA; other official flows,
+AIIB,2020,crs,covered,,9614650000,5248740651,0,ODA; other official flows,
+AIIB,2021,crs,covered,,9511795000,6927006860,0,ODA; other official flows,
+AIIB,2022,crs,covered,,6606184935,6173113302,0,ODA; other official flows,
+AIIB,2023,crs,covered,,10176900000,9534557202,0,ODA; other official flows,
+AIIB,2024,crs,covered,,8438343108,6671647956,0,other official flows,ODA
+AfDB,2002,crs,covered,,0,1142296148,226918834,ODA; other official flows,
+AfDB,2003,crs,covered,,0,1432920665,175016061,ODA; other official flows,
+AfDB,2004,crs,covered,,0,1867529771,317987210,ODA; other official flows,
+AfDB,2005,crs,covered,,3046558600,1313472854,259652070,ODA; other official flows,
+AfDB,2006,crs,covered,,2906443573,1559594094,8832418235,ODA; other official flows,
+AfDB,2007,crs,covered,,3005640165,2469921883,507885378,ODA; other official flows,
+AfDB,2008,crs,covered,,4220710434,2945333804,199501490,ODA; other official flows,
+AfDB,2009,crs,covered,,10514073456,6295616605,886809006,ODA; other official flows,
+AfDB,2010,crs,covered,,4036643898,3826261936,630279429,ODA; other official flows,
+AfDB,2011,crs,covered,,6409285727,5290529431,114872936,ODA; other official flows,
+AfDB,2012,crs,covered,,7414331394,5400800213,657267745,ODA; other official flows,
+AfDB,2013,crs,covered,,4138297394,4589429074,134435950,ODA; other official flows,
+AfDB,2014,crs,covered,,5734809571,5068108830,124497760,ODA; other official flows,
+AfDB,2015,crs,covered,,7207552250,4548356860,110050670,ODA; other official flows,
+AfDB,2016,crs,covered,,8914839060,6655726110,146430470,ODA; other official flows,
+AfDB,2017,crs,covered,,8085787320,7776422660,95050180,ODA; other official flows,
+AfDB,2018,crs,covered,,5527070712,6400379971,76664697,ODA; other official flows,
+AfDB,2019,crs,covered,,6780873501,5451050323,90411191,ODA; other official flows,
+AfDB,2020,crs,covered,,8354985986,7576932470,51087307,ODA; other official flows,
+AfDB,2021,crs,covered,,4325297150,4996567181,21309435,ODA; other official flows,
+AfDB,2022,crs,covered,,5544306136,4691978569,11699485,ODA; other official flows,
+AfDB,2023,crs,covered,,5559676989,5864095837,3348348,ODA; other official flows,
+AfDB,2024,crs,covered,,6997114624,5534177128,0,ODA; other official flows,
+Arab Fund,2008,crs,covered,,1393314216,1060619847,0,ODA,
+Arab Fund,2009,crs,covered,,1084715455,884312067,0,ODA,
+Arab Fund,2010,crs,covered,,1277825924,1028425622,0,ODA,
+Arab Fund,2011,crs,covered,,1284022828,831487517,0,ODA,
+Arab Fund,2012,crs,covered,,1268037857,854754061,0,ODA,
+Arab Fund,2013,crs,covered,,1382398099,897221708,0,ODA,
+Arab Fund,2014,crs,covered,,1272982458,884893648,0,ODA,
+Arab Fund,2015,crs,covered,,1452393618,618374831,0,ODA,
+Arab Fund,2016,crs,covered,,1127163521,559046235,0,ODA,
+Arab Fund,2017,crs,covered,,1151818030,768926985,0,ODA,
+Arab Fund,2018,crs,covered,,944216634,564640612,0,ODA,
+Arab Fund,2019,crs,covered,,855328950,722296055,0,ODA,
+Arab Fund,2020,crs,covered,,1379653822,618354025,0,ODA,
+Arab Fund,2021,crs,covered,,1806771,570923244,712763,ODA,
+Arab Fund,2022,crs,covered,,174554837,468038706,0,ODA,
+Arab Fund,2023,crs,covered,,122631134,420490041,14060263,ODA,
+Arab Fund,2024,crs,covered,,63079845,566962182,0,ODA,
+BADEA,2011,crs,covered,,180322960,96029115,0,ODA,
+BADEA,2012,crs,covered,,205464190,122011580,0,ODA,
+BADEA,2013,crs,covered,,199840000,132523000,0,ODA,
+BADEA,2014,crs,covered,,199289000,125987086,0,ODA,
+BADEA,2015,crs,covered,,0,125568847,0,ODA,
+BADEA,2019,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,245530000,0,0,,ODA
+BADEA,2020,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,782949723,0,0,,ODA; other official flows
+BADEA,2021,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,803799800,0,0,,ODA; other official flows
+BADEA,2022,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,2000596930,0,0,,ODA; other official flows
+BSTDB,2020,crs,covered,,262478632,439958353,0,other official flows,
+BSTDB,2021,crs,covered,,72967914,275430090,0,other official flows,
+BSTDB,2022,crs,covered,,15000000,117417184,0,other official flows,
+BSTDB,2023,crs,covered,,118397529,146329957,0,other official flows,
+BSTDB,2024,crs,covered,,231677458,409756578,0,other official flows,
+CABEI,2020,crs,covered,,3338957000,1729199098,0,ODA; other official flows,
+CABEI,2021,crs,covered,,2976403540,2661838475,0,ODA; other official flows,
+CABEI,2022,crs,covered,,4055710837,2051058554,0,ODA; other official flows,
+CABEI,2023,crs,covered,,3612466154,2461243100,0,ODA; other official flows,
+CABEI,2024,crs,covered,,2250343535,1914320526,0,ODA; other official flows,
+CAF,2017,crs,covered,,12293007000,9057000000,0,other official flows,ODA
+CAF,2018,crs,covered,,11913710794,8920000000,0,other official flows,ODA
+CAF,2019,crs,covered,,9991420280,8213000000,0,other official flows,ODA
+CAF,2020,crs,covered,,11754558795,8805000000,0,other official flows,ODA
+CAF,2021,crs,covered,,11245151272,7660000000,0,other official flows,ODA
+CAF,2022,crs,covered,,12148426166,6782000000,0,other official flows,ODA
+CAF,2023,crs,covered,,14536600801,7683000000,0,other official flows,ODA
+CAF,2024,crs,covered,,12894560000,7586000000,0,other official flows,ODA
+CDB,2015,crs,covered,,198092982,142506363,0,ODA; other official flows,
+CDB,2016,crs,covered,,286040820,122008850,0,ODA; other official flows,
+CDB,2017,crs,covered,,203967230,108290550,0,ODA; other official flows,
+CDB,2018,crs,covered,,152503620,62166440,0,ODA; other official flows,
+CDB,2019,crs,partial,"No disbursements reported for other official flows, 94% of the year's commitments in the CRS.",115436000,180483460,0,ODA,other official flows
+CDB,2020,crs,partial,"No disbursements reported for other official flows, 41% of the year's commitments in the CRS.",445014000,158738000,0,ODA,other official flows
+CDB,2021,crs,covered,,77586660,160164127,0,ODA; other official flows,
+CDB,2022,crs,covered,,40153400,154001419,0,ODA; other official flows,
+CDB,2023,crs,covered,,257122621,169414493,0,ODA; other official flows,
+CDB,2024,crs,covered,,231959480,189955000,0,ODA; other official flows,
+CEB,2010,crs,covered,,866953643,188170290,0,ODA; other official flows,
+CEB,2011,crs,covered,,298826474,572746844,0,ODA; other official flows,
+CEB,2012,crs,covered,,214395887,266509432,0,ODA; other official flows,
+CEB,2013,crs,covered,,422198618,419022966,0,ODA; other official flows,
+CEB,2014,crs,covered,,342734376,362560842,0,ODA; other official flows,
+CEB,2015,crs,covered,,610238490,305858292,0,ODA; other official flows,
+CEB,2016,crs,covered,,36442553,334470598,0,ODA; other official flows,
+CEB,2017,crs,covered,,437640625,294354638,0,ODA; other official flows,
+CEB,2018,crs,covered,,91639326,336590825,0,ODA; other official flows,
+CEB,2019,crs,covered,,295006160,408888389,0,ODA; other official flows,
+CEB,2020,crs,covered,,1076524217,269129561,0,ODA; other official flows,
+CEB,2021,crs,covered,,407689806,607144491,0,ODA; other official flows,
+CEB,2022,crs,covered,,1047106951,689326953,0,ODA; other official flows,
+CEB,2023,crs,covered,,953237900,906113379,0,ODA; other official flows,
+CEB,2024,crs,covered,,698241982,523661316,0,ODA; other official flows,
+EBRD,2009,crs,covered,,4103437714,3217645361,0,other official flows,
+EBRD,2010,crs,covered,,5551358436,3399169542,0,other official flows,
+EBRD,2011,crs,covered,,5333473687,4021962087,0,other official flows,
+EBRD,2012,crs,covered,,4991114289,3500909374,0,other official flows,
+EBRD,2013,crs,covered,,5298825316,3960624357,0,other official flows,
+EBRD,2014,crs,covered,,7784093638,4823359967,0,other official flows,
+EBRD,2015,crs,covered,,7568131734,5025505066,0,other official flows,
+EBRD,2016,crs,covered,,6401473221,5799054512,0,other official flows,
+EBRD,2017,crs,covered,,6788524759,4373501181,0,other official flows,
+EBRD,2018,crs,covered,,7763134666,5846685948,0,other official flows,
+EBRD,2019,crs,covered,,8303541133,5689546649,0,other official flows,
+EBRD,2020,crs,covered,,9351198698,6157823010,0,other official flows,
+EBRD,2021,crs,covered,,8927999632,5865541100,0,other official flows,
+EBRD,2022,crs,covered,,9697680259,6041594315,0,other official flows,
+EBRD,2023,crs,covered,,8373742645,7092057805,0,other official flows,
+EBRD,2024,crs,covered,,10965989010,8176956466,0,other official flows,
+EIB,2002,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,2579025680,0,0,,ODA; other official flows
+EIB,2003,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,3974097843,0,0,,ODA; other official flows
+EIB,2004,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,283520934,0,0,,ODA
+EIB,2005,crs,covered,,4898957254,3101062649,0,ODA; other official flows,
+EIB,2006,crs,covered,,5926577130,3840916687,0,ODA; other official flows,
+EIB,2007,crs,covered,,8433292270,6192222307,0,ODA; other official flows,
+EIB,2008,crs,covered,,8815670941,6194482217,0,other official flows,
+EIB,2009,crs,covered,,5840199665,6674232160,4353487,other official flows,
+EIB,2010,crs,covered,,5736360011,8259373636,7462770,other official flows,
+EIB,2011,crs,covered,,5621379450,6404914600,0,ODA; other official flows,
+EIB,2012,crs,covered,,9006838536,6888154013,0,ODA; other official flows,
+EIB,2013,crs,covered,,8356982549,6614380371,0,ODA; other official flows,
+EIB,2014,crs,covered,,7779678770,5793384497,0,ODA; other official flows,
+EIB,2015,crs,covered,,5578161026,4945807495,0,ODA; other official flows,
+EIB,2016,crs,covered,,6925732606,6820330639,0,ODA; other official flows,
+EIB,2017,crs,covered,,6312827187,6312827187,0,ODA; other official flows,
+EIB,2018,crs,covered,,6490514578,6490514578,0,ODA; other official flows,
+EIB,2019,crs,covered,,4984544954,4741400438,0,ODA; other official flows,
+EIB,2020,crs,covered,,7708017094,5956120801,0,ODA; other official flows,
+EIB,2021,crs,covered,,6255534530,6515766311,0,ODA; other official flows,
+EIB,2022,crs,covered,,6093458830,6628925231,0,ODA; other official flows,
+EIB,2023,crs,covered,,7406101867,5847326993,0,ODA; other official flows; private sector instruments,
+EIB,2024,crs,covered,,6834543705,3273779581,0,ODA; other official flows; private sector instruments,
+IBRD,2002,crs,covered,,9477990015,9658188712,0,other official flows,
+IBRD,2003,crs,covered,,8951065288,10402330202,0,other official flows,
+IBRD,2004,crs,covered,,10988527290,9379964761,0,other official flows,
+IBRD,2005,crs,covered,,13490114366,8330751691,0,other official flows,
+IBRD,2006,crs,covered,,12670986075,11533113321,0,other official flows,
+IBRD,2007,crs,covered,,10430672017,9990011279,0,other official flows,
+IBRD,2008,crs,covered,,20893107768,13393346964,0,other official flows,
+IBRD,2009,crs,covered,,35969074859,21407718145,0,other official flows,
+IBRD,2010,crs,covered,,34520000585,26511448745,0,other official flows,
+IBRD,2011,crs,covered,,17350616284,15971048225,0,other official flows,
+IBRD,2012,crs,covered,,18656832783,15136127185,0,other official flows,
+IBRD,2013,crs,covered,,14134164306,16262437889,0,other official flows,
+IBRD,2014,crs,covered,,22871585016,15880431717,0,other official flows,
+IBRD,2015,crs,covered,,23623385300,19256284347,1950,other official flows,
+IBRD,2016,crs,covered,,21455359801,17709275493,328099,other official flows,
+IBRD,2017,crs,covered,,18538440147,16152857031,0,other official flows,
+IBRD,2018,crs,covered,,19985419998,17051865966,0,other official flows,
+IBRD,2019,crs,covered,,22515696001,19472877941,0,other official flows,
+IBRD,2020,crs,covered,,30887664525,24903429510,0,other official flows,
+IBRD,2021,crs,covered,,29066000298,23722822320,0,other official flows,
+IBRD,2022,crs,covered,,31844817610,27343952940,0,other official flows,
+IBRD,2023,crs,covered,,40314884860,26821614210,0,other official flows,
+IBRD,2024,crs,covered,,37034958171,31066345109,0,other official flows,
+ICD,2022,crs,covered,,535832075,300527542,0,other official flows,
+ICD,2023,crs,covered,,506562800,438780831,0,other official flows,
+ICD,2024,crs,covered,,633000100,430962930,0,other official flows,
+IDA,2002,crs,covered,,8108360009,7350078037,377067996,ODA,
+IDA,2003,crs,covered,,7550725022,6791365353,367380651,ODA,
+IDA,2004,crs,covered,,11526479991,9003692165,401438947,ODA,
+IDA,2005,crs,covered,,7708597339,8423733298,475745794,ODA,
+IDA,2006,crs,covered,,7859649996,8039765445,32270341929,ODA,
+IDA,2007,crs,covered,,13735029600,10241423506,0,ODA,
+IDA,2008,crs,covered,,11441244370,8959032084,0,ODA,
+IDA,2009,crs,covered,,14247704400,11480839779,0,ODA,
+IDA,2010,crs,covered,,14725866355,10121469234,0,ODA,
+IDA,2011,crs,covered,,16634490000,10914707771,0,ODA,
+IDA,2012,crs,covered,,16633166700,9979671181,0,ODA,
+IDA,2013,crs,covered,,15786879970,12266404311,100596310,ODA,
+IDA,2014,crs,covered,,20714916651,13806358738,9686979,ODA,
+IDA,2015,crs,covered,,17940492973,12960951571,534823438,ODA,
+IDA,2016,crs,covered,,13827740000,12254064811,0,ODA,
+IDA,2017,crs,covered,,24499564135,14040902007,9111213,ODA,
+IDA,2018,crs,covered,,23963539286,15878981527,8961021,ODA,
+IDA,2019,crs,covered,,18318749998,18375607024,13682374,ODA,
+IDA,2020,crs,covered,,38176652020,22425126299,11207111,ODA; other official flows,
+IDA,2021,crs,covered,,33871300734,21887632027,19983703,ODA; other official flows,
+IDA,2022,crs,covered,,42158100970,25363529030,31862590,ODA; other official flows,
+IDA,2023,crs,covered,,33195044060,27681368620,11556250,ODA; other official flows,
+IDA,2024,crs,covered,,35213450000,33797457008,105063806,ODA; other official flows,
+IDB,2002,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,6358027098,0,0,,ODA; other official flows
+IDB,2003,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,5961924000,0,0,,ODA; other official flows
+IDB,2004,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,3708996202,0,0,,ODA; other official flows
+IDB,2005,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,6629690500,0,0,,ODA; other official flows
+IDB,2006,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,7230693100,0,0,,ODA; other official flows
+IDB,2007,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,5699171000,0,0,,ODA; other official flows
+IDB,2008,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,6562891700,0,0,,ODA; other official flows
+IDB,2009,crs,covered,,16073461237,12020162473,419900000,ODA; other official flows,
+IDB,2010,crs,covered,,13455591900,11684633278,484290000,ODA; other official flows,
+IDB,2011,crs,covered,,11091024057,8890770113,0,ODA; other official flows,
+IDB,2012,crs,covered,,11247108390,8065751494,0,ODA; other official flows,
+IDB,2013,crs,covered,,14629779630,11996669030,0,ODA; other official flows,
+IDB,2014,crs,covered,,13760531474,10727235994,0,ODA; other official flows,
+IDB,2015,crs,covered,,11585876200,11063923110,0,ODA; other official flows,
+IDB,2016,crs,covered,,10107226210,9441118870,0,ODA; other official flows,
+IDB,2017,crs,covered,,11405043864,8906207693,0,ODA; other official flows,
+IDB,2018,crs,covered,,12256038663,9246489176,0,ODA; other official flows,
+IDB,2019,crs,covered,,10668334916,8995718195,0,ODA; other official flows,
+IDB,2020,crs,covered,,11677353042,11088594737,0,ODA; other official flows,
+IDB,2021,crs,covered,,11291531638,10318835361,0,ODA; other official flows,
+IDB,2022,crs,covered,,11051517674,9745963719,0,ODA; other official flows,
+IDB,2023,crs,covered,,10086867825,8778738582,0,ODA; other official flows,
+IDB,2024,crs,covered,,11103718958,8564612416,0,ODA; other official flows,
+IDB Invest,2016,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,2054887130,0,0,,other official flows
+IDB Invest,2017,crs,covered,,2722299656,2010756584,0,other official flows,
+IDB Invest,2018,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,3482138377,0,0,,other official flows
+IDB Invest,2019,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,3379836167,0,0,,other official flows
+IDB Invest,2020,crs,covered,,4980660140,2277492030,0,other official flows,
+IDB Invest,2021,crs,covered,,4785785385,4044309010,0,other official flows,
+IDB Invest,2022,crs,covered,,2357860901,2255831105,0,other official flows,
+IDB Invest,2023,crs,covered,,2768158855,2535811243,0,other official flows,
+IDB Invest,2024,crs,covered,,1980722230,1495865949,0,other official flows,
+IFAD,2002,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,368853000,0,0,,ODA; other official flows
+IFAD,2003,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,403591096,0,0,,ODA; other official flows
+IFAD,2004,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,411820967,0,0,,ODA; other official flows
+IFAD,2005,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,484679284,0,0,,ODA; other official flows
+IFAD,2006,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,508946898,0,0,,ODA; other official flows
+IFAD,2007,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,568918309,0,0,,ODA; other official flows
+IFAD,2008,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,572971826,0,0,,ODA; other official flows
+IFAD,2009,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,677112867,0,0,,ODA; other official flows
+IFAD,2010,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,800100264,0,0,,ODA; other official flows
+IFAD,2011,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,951815670,0,12080000,,ODA; other official flows
+IFAD,2012,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,991236582,0,6260000,,ODA; other official flows
+IFAD,2013,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,837740510,0,5313766,,ODA
+IFAD,2014,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,713452293,0,4104800,,ODA
+IFAD,2015,crs,covered,,1481489208,634873368,24912841,ODA; other official flows,
+IFAD,2016,crs,covered,,774832520,689606370,18130209,ODA; other official flows,
+IFAD,2017,crs,covered,,1261351554,805118756,11222070,ODA; other official flows,
+IFAD,2018,crs,covered,,1137090692,801239679,11136955,ODA; other official flows,
+IFAD,2019,crs,covered,,1633997514,878578746,8233168,ODA; other official flows,
+IFAD,2020,crs,covered,,797771870,798257767,7551106,ODA; other official flows,
+IFAD,2021,crs,covered,,1027347000,791207000,6331000,ODA; other official flows,
+IFAD,2022,crs,covered,,880877400,956816930,1601780,ODA; other official flows,
+IFAD,2023,crs,covered,,528634200,883421990,7473280,ODA; other official flows,
+IFAD,2024,crs,covered,,2029798000,946546000,13847000,ODA; other official flows,
+IFC,2012,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,10054318869,0,0,,other official flows
+IFC,2013,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,8878715807,0,0,,other official flows
+IFC,2014,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,9145431649,0,0,,other official flows
+IFC,2015,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,9659496000,0,0,,other official flows
+IFC,2016,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,11800380553,0,0,,other official flows
+IFC,2017,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,10325564562,0,0,,other official flows
+IFC,2018,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,8636089377,0,0,,other official flows
+IFC,2019,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,9209809721,0,0,,other official flows
+IFC,2020,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,9639531269,0,0,,other official flows
+IFC,2021,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,9490045238,0,0,,other official flows
+IFC,2022,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,12483581433,0,0,,other official flows
+IFC,2023,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,15034404431,0,0,,other official flows
+IFC,2024,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,16528409248,0,0,,other official flows
+IsDB,2002,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,741647420,0,0,,ODA; other official flows
+IsDB,2003,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,956610350,0,0,,ODA; other official flows
+IsDB,2004,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,1231112350,0,0,,ODA; other official flows
+IsDB,2005,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,1273670490,0,0,,ODA; other official flows
+IsDB,2006,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,1422039090,0,0,,ODA; other official flows
+IsDB,2007,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,2229443970,0,0,,ODA; other official flows
+IsDB,2008,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,2173179520,0,0,,ODA; other official flows
+IsDB,2009,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,3863887630,0,0,,ODA; other official flows
+IsDB,2010,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,3214013550,0,0,,ODA; other official flows
+IsDB,2011,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,3371432520,0,0,,ODA; other official flows
+IsDB,2012,crs,covered,,3782056660,1584146020,0,ODA; other official flows,
+IsDB,2013,crs,covered,,4384100850,1692597724,0,ODA; other official flows,
+IsDB,2014,crs,covered,,4762532153,1762586487,0,ODA; other official flows,
+IsDB,2015,crs,covered,,4969810602,2028030880,0,ODA; other official flows,
+IsDB,2016,crs,covered,,9322119223,1975163140,0,ODA; other official flows,
+IsDB,2017,crs,covered,,9586498832,2296645790,0,ODA; other official flows,
+IsDB,2018,crs,covered,,6962403032,2267338880,0,ODA; other official flows,
+IsDB,2019,crs,covered,,7732247103,2685167836,0,ODA; other official flows,
+IsDB,2020,crs,covered,,6791920148,2488467449,0,ODA; other official flows,
+IsDB,2021,crs,covered,,8622714110,7681481383,0,ODA; other official flows,
+IsDB,2022,crs,covered,,10863304557,9452748880,0,ODA; other official flows,
+IsDB,2023,crs,covered,,11358895612,8168295480,0,ODA; other official flows,
+IsDB,2024,crs,covered,,12563588230,8587742816,0,ODA; other official flows,
+NDB,2016,crs,not covered,The bank reported commitments but no disbursements to the CRS for this year.,75597375,0,0,,other official flows
+NDB,2017,crs,covered,,1464720000,23856706,0,other official flows,
+NDB,2018,crs,covered,,2130000000,551148309,0,other official flows,
+NDB,2019,crs,covered,,2899928954,591324118,0,other official flows,
+NDB,2020,crs,covered,,7403565115,4466457036,0,other official flows,
+NDB,2021,crs,covered,,4277577334,6476020628,0,other official flows,
+NDB,2022,crs,covered,,2712283232,1134384000,0,other official flows,
+NDB,2023,crs,covered,,2079143640,3400310000,0,other official flows,
+NDB,2024,crs,covered,,4551305619,2355791630,0,other official flows,
+OPEC Fund,2009,crs,covered,,1331884278,687339535,0,ODA; other official flows,
+OPEC Fund,2010,crs,covered,,1377147786,805049061,13500000,ODA; other official flows,
+OPEC Fund,2011,crs,covered,,758488768,906273049,0,ODA; other official flows,
+OPEC Fund,2012,crs,covered,,1301824300,750606705,10000000,ODA; other official flows,
+OPEC Fund,2013,crs,covered,,1536968000,1083416581,0,ODA; other official flows,
+OPEC Fund,2014,crs,covered,,1545871174,1137069678,11220000,ODA; other official flows,
+OPEC Fund,2015,crs,covered,,1180016364,1028490153,0,ODA; other official flows,
+OPEC Fund,2016,crs,covered,,1341231023,826280114,11220000,ODA; other official flows,
+OPEC Fund,2017,crs,covered,,1484364760,1091675910,0,ODA; other official flows,
+OPEC Fund,2018,crs,covered,,1507476588,1409570344,0,ODA; other official flows,
+OPEC Fund,2019,crs,covered,,1713283942,1158737165,14211241,ODA; other official flows,
+OPEC Fund,2020,crs,covered,,1510066711,1149514886,0,ODA; other official flows,
+OPEC Fund,2021,crs,covered,,1107758666,1373933938,0,ODA; other official flows,
+OPEC Fund,2022,crs,covered,,1225365392,1610955859,0,ODA; other official flows,
+OPEC Fund,2023,crs,covered,,1616785540,2188607300,0,ODA; other official flows,
+OPEC Fund,2024,crs,covered,,2058978016,2103410970,0,ODA; other official flows,

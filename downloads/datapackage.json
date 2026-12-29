@@ -3,8 +3,8 @@
   "name": "mdb-explorer",
   "title": "The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026",
   "description": "There are more multilateral development banks than the ones shown here: Rebecca Ray (2021) counts 28. This site covers 26 of them, plus BADEA, in differing detail. Most publish their lending operation by operation; BADEA gives totals per country and year, and eight banks (BSTDB, ETDB, EADB, BOAD, EBID, BDEAC, the EDB and the ICD) only the totals in their annual reports. The IIB and the TDB are not covered. Four other multilateral lenders (MIGA, IFAD, the OPEC Fund and the Arab Fund) are shown as a group of their own. The site’s totals are totals for these banks, not for all multilateral development finance. Companion data to the thesis “The Grand Bazaar of Development Finance” by Luuk Hakvoort. The CC BY 4.0 licence covers the compilation, the eligibility coding, the sector mapping, the prices and other derived fields. The records published by the banks keep their publishers’ terms, some of which allow personal or non-commercial use only. See https://luukhakvoort.github.io/mdb-explorer/data/sources.",
-  "version": "2026-12-28",
-  "created": "2026-12-28T22:36:06+00:00",
+  "version": "2026-12-29",
+  "created": "2026-12-29T03:53:10+00:00",
   "homepage": "https://luukhakvoort.github.io/mdb-explorer/",
   "licenses": [
     {
@@ -21,13 +21,15 @@
       "path": "https://github.com/LuukHakvoort"
     }
   ],
-  "citation": "Hakvoort, L. J. R. (2026). The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026 (Version 2026-12-28) [Data set]. https://luukhakvoort.github.io/mdb-explorer/",
+  "citation": "Hakvoort, L. J. R. (2026). The state of MDB financing in the 21st century: Lending by multilateral development banks, 2002–2026 (Version 2026-12-29) [Data set]. https://luukhakvoort.github.io/mdb-explorer/",
   "keywords": [
     "multilateral development banks",
     "development finance",
     "loans",
+    "disbursements",
     "eligibility",
     "shareholders",
+    "official development assistance",
     "OECD DAC"
   ],
   "sources": [
@@ -174,6 +176,10 @@
     {
       "title": "OECD: DAC and CRS purpose codes",
       "path": "https://www.oecd.org/en/data/insights/data-explainers/2024/10/purpose-codes-sector-classification.html"
+    },
+    {
+      "title": "OECD: Creditor Reporting System (CRS), bulk files: MDB disbursements and bilateral ODA",
+      "path": "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD"
     }
   ],
   "resources": [
@@ -1214,6 +1220,326 @@
             "name": "ppp_2025",
             "type": "number",
             "description": "Approved amount in constant 2025 international dollars at the recipient’s purchasing power parity (World Bank GDP at PPP over GDP in US$). Empty for regional operations, for countries without PPP data and for 2026."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "mdb-disbursements",
+      "path": "mdb-disbursements.csv",
+      "title": "Disbursements, bank × country × year",
+      "description": "What each bank paid out (gross disbursements, before repayments) per recipient and calendar year, from the bank’s reports to the OECD Creditor Reporting System (CRS). Disbursements measure something different from approvals and are never added to them. The CRS covers only the countries on the DAC List of ODA Recipients. A bank-year without rows is not covered, not zero: see mdb-disbursement-coverage. Debt relief (DAC sector 600) is left out: the CRS records a debt forgiven as money disbursed, though nothing is paid out.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 10423,
+      "bytes": 634308,
+      "hash": "sha256:8f63275973ad80bf71469f3fd83e726cd3fec9092e95d505cd88a0a68d57233c",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "bank",
+            "type": "string",
+            "description": "Bank, as in mdb-operations. Only banks whose disbursements a source covers appear."
+          },
+          {
+            "name": "eib_arm",
+            "type": "string",
+            "description": "EIB only: Outside EU. The CRS covers only countries on the DAC List of ODA Recipients, none of them an EU member state in the year concerned."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Recipient country, ISO 3166-1 alpha-3 (XKX for Kosovo). Empty for amounts booked to a region or to no single country (such as ‘developing countries, unspecified’, where donors book their costs at home), and for four territories outside the site’s country list (Mayotte, Saint Helena, Tokelau, Wallis and Futuna); these count as unallocated."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year of the disbursement."
+          },
+          {
+            "name": "usd_nominal",
+            "type": "number",
+            "description": "Amount disbursed in current US dollars, as in the OECD Creditor Reporting System (CRS)."
+          },
+          {
+            "name": "usd_2025",
+            "type": "number",
+            "description": "Amount disbursed in constant 2025 US dollars, deflated as the approvals are (US GDP deflator, FRED series A191RD3A086NBEA), not with the DAC deflators."
+          },
+          {
+            "name": "ppp_2025",
+            "type": "number",
+            "description": "Amount disbursed in constant 2025 international dollars at the recipient’s purchasing power parity, as for the approvals. Empty where there is no single recipient country, and for countries without PPP data."
+          },
+          {
+            "name": "coverage",
+            "type": "string",
+            "description": "covered, or partial where a window of the bank that holds more than 5% of the year’s commitments reports no disbursements (see mdb-disbursement-coverage)."
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Where the amount comes from: crs (the OECD Creditor Reporting System (CRS))."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "mdb-disbursement-coverage",
+      "path": "mdb-disbursement-coverage.csv",
+      "title": "Disbursement coverage, bank × year",
+      "description": "For every bank and year that the OECD Creditor Reporting System (CRS) reports, whether it covers the bank’s disbursements, and what it reports.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 328,
+      "bytes": 28221,
+      "hash": "sha256:ba1dc8297ce9ea9b11227bd63f08e956ae205662bc0bd44119abeacc291587ad",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "bank",
+            "type": "string",
+            "description": "Bank, as in mdb-operations: every bank that reports to the CRS."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "The source judged: crs (the bank’s reports to the CRS)."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "covered (the source reports disbursements for the year), partial (it does, but a window that holds more than 5% of the year’s commitments reports none) or not covered (it reports none, so the bank-year has no rows in mdb-disbursements)."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Why the year is partial or not covered."
+          },
+          {
+            "name": "source_commitment_usd",
+            "type": "number",
+            "description": "Commitments the bank reported to the source for the year, current US$, all recipients, debt relief left out."
+          },
+          {
+            "name": "source_disbursement_usd",
+            "type": "number",
+            "description": "Disbursements the bank reported to the source for the year, current US$, all recipients, debt relief left out."
+          },
+          {
+            "name": "debt_relief_usd",
+            "type": "number",
+            "description": "Debt relief the source books as disbursed in the year (DAC sector 600), current US$. Left out of both amounts above and of mdb-disbursements."
+          },
+          {
+            "name": "windows_reported",
+            "type": "string",
+            "description": "The bank’s windows in the CRS that report disbursements: ODA, other official flows, private sector instruments."
+          },
+          {
+            "name": "windows_without_disbursements",
+            "type": "string",
+            "description": "The windows that report commitments but no disbursements."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "bilateral-oda",
+      "path": "bilateral-oda.csv",
+      "title": "Bilateral ODA, donor × country × year",
+      "description": "The official development assistance of each country that reports to the OECD Creditor Reporting System (CRS), per recipient and year: commitments (approved) and gross disbursements (disbursed), which are never added together. Core contributions to multilateral agencies are left out; aid a donor earmarks for a recipient through an agency stays in. Debt relief (DAC sector 600) is left out: the CRS records a debt forgiven as money disbursed, though nothing is paid out.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 72287,
+      "bytes": 5812121,
+      "hash": "sha256:c4db0151690f0b32c35446d1fd9cd2c23e8039678789b714ae7227bb97adcd35",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "donor_code",
+            "type": "string",
+            "description": "Donor code in the CRS."
+          },
+          {
+            "name": "donor",
+            "type": "string",
+            "description": "Donor name as the CRS gives it."
+          },
+          {
+            "name": "dac_status",
+            "type": "string",
+            "description": "DAC when the donor was a member of the OECD Development Assistance Committee that year, non-DAC otherwise. A member counts as non-DAC before the year it joined: Korea 2010; Czechia, Iceland, Poland, the Slovak Republic and Slovenia 2013; Hungary 2016; Lithuania 2022; Estonia 2023."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Recipient country, ISO 3166-1 alpha-3 (XKX for Kosovo). Empty for amounts booked to a region or to no single country (such as ‘developing countries, unspecified’, where donors book their costs at home), and for four territories outside the site’s country list (Mayotte, Saint Helena, Tokelau, Wallis and Futuna); these count as unallocated."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year, as reported to the CRS."
+          },
+          {
+            "name": "approved_usd_nominal",
+            "type": "number",
+            "description": "Commitments in current US dollars, as in the OECD Creditor Reporting System (CRS)."
+          },
+          {
+            "name": "approved_usd_2025",
+            "type": "number",
+            "description": "Commitments in constant 2025 US dollars, deflated as the approvals are (US GDP deflator, FRED series A191RD3A086NBEA), not with the DAC deflators."
+          },
+          {
+            "name": "approved_ppp_2025",
+            "type": "number",
+            "description": "Commitments in constant 2025 international dollars at the recipient’s purchasing power parity, as for the approvals. Empty where there is no single recipient country, and for countries without PPP data."
+          },
+          {
+            "name": "disbursed_usd_nominal",
+            "type": "number",
+            "description": "Gross disbursements in current US dollars, as in the OECD Creditor Reporting System (CRS)."
+          },
+          {
+            "name": "disbursed_usd_2025",
+            "type": "number",
+            "description": "Gross disbursements in constant 2025 US dollars, deflated as the approvals are (US GDP deflator, FRED series A191RD3A086NBEA), not with the DAC deflators."
+          },
+          {
+            "name": "disbursed_ppp_2025",
+            "type": "number",
+            "description": "Gross disbursements in constant 2025 international dollars at the recipient’s purchasing power parity, as for the approvals. Empty where there is no single recipient country, and for countries without PPP data."
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "profile": "tabular-data-resource",
+      "name": "bilateral-oda-sectors",
+      "path": "bilateral-oda-sectors.csv",
+      "title": "Bilateral ODA by sector, DAC status × country × year × sector group",
+      "description": "bilateral-oda by sector, with the donors summed by DAC status. The sectors are the CRS purpose codes, grouped as the approvals are.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "rows": 57974,
+      "bytes": 4646089,
+      "hash": "sha256:db060a259d1ba931fa5d4773e81e3db300da02c75178d75e92a4f9a8b04a425f",
+      "licenses": [
+        {
+          "name": "CC-BY-4.0",
+          "path": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "dac_status",
+            "type": "string",
+            "description": "DAC when the donor was a member of the OECD Development Assistance Committee that year, non-DAC otherwise. A member counts as non-DAC before the year it joined: Korea 2010; Czechia, Iceland, Poland, the Slovak Republic and Slovenia 2013; Hungary 2016; Lithuania 2022; Estonia 2023."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Recipient country, ISO 3166-1 alpha-3 (XKX for Kosovo). Empty for amounts booked to a region or to no single country (such as ‘developing countries, unspecified’, where donors book their costs at home), and for four territories outside the site’s country list (Mayotte, Saint Helena, Tokelau, Wallis and Futuna); these count as unallocated."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year, as reported to the CRS."
+          },
+          {
+            "name": "sector_group",
+            "type": "string",
+            "description": "Sector group, as in mdb-operations: other holds administrative costs and refugees in the donor country, unallocated the purposes the CRS leaves unspecified (code 998), and programme holds no debt relief here."
+          },
+          {
+            "name": "approved_usd_nominal",
+            "type": "number",
+            "description": "Commitments in current US dollars, as in the OECD Creditor Reporting System (CRS)."
+          },
+          {
+            "name": "approved_usd_2025",
+            "type": "number",
+            "description": "Commitments in constant 2025 US dollars, deflated as the approvals are (US GDP deflator, FRED series A191RD3A086NBEA), not with the DAC deflators."
+          },
+          {
+            "name": "approved_ppp_2025",
+            "type": "number",
+            "description": "Commitments in constant 2025 international dollars at the recipient’s purchasing power parity, as for the approvals. Empty where there is no single recipient country, and for countries without PPP data."
+          },
+          {
+            "name": "disbursed_usd_nominal",
+            "type": "number",
+            "description": "Gross disbursements in current US dollars, as in the OECD Creditor Reporting System (CRS)."
+          },
+          {
+            "name": "disbursed_usd_2025",
+            "type": "number",
+            "description": "Gross disbursements in constant 2025 US dollars, deflated as the approvals are (US GDP deflator, FRED series A191RD3A086NBEA), not with the DAC deflators."
+          },
+          {
+            "name": "disbursed_ppp_2025",
+            "type": "number",
+            "description": "Gross disbursements in constant 2025 international dollars at the recipient’s purchasing power parity, as for the approvals. Empty where there is no single recipient country, and for countries without PPP data."
           }
         ],
         "missingValues": [

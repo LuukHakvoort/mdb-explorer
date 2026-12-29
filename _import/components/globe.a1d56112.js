@@ -10,7 +10,7 @@
 // then offers a link instead).
 
 import * as d3 from "../../_npm/d3@7.9.2/172963d6.js";
-import {worldFeatures, POINT_PLACES} from "./charts.c7277bbf.js";
+import {worldFeatures, POINT_PLACES} from "./charts.bfda5e51.js";
 
 const reducedMotion = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 

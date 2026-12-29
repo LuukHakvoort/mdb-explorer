@@ -4,28 +4,35 @@
 
 import {FileAttachment} from "../../_observablehq/stdlib.8ab8c2e4.js";
 import {parquetReadObjects} from "../../_node/hyparquet@1.35.3/index.c684c029.js";
-import {andList} from "./format.5cb2580b.js";
+import {andList} from "./format.a83124df.js";
 
 const PARQUET = {
-  projects: FileAttachment({"name":"../../data/projects.parquet","mimeType":undefined,"path":"../../_file/data/projects.237cb946.parquet","lastModified":1798497365991,"size":2592175}, import.meta.url),
-  dyad: FileAttachment({"name":"../../data/dyad.parquet","mimeType":undefined,"path":"../../_file/data/dyad.3007a090.parquet","lastModified":1798497366012,"size":477460}, import.meta.url),
-  unallocated: FileAttachment({"name":"../../data/unallocated.parquet","mimeType":undefined,"path":"../../_file/data/unallocated.a8101180.parquet","lastModified":1798497366014,"size":17832}, import.meta.url),
-  membership: FileAttachment({"name":"../../data/membership.parquet","mimeType":undefined,"path":"../../_file/data/membership.0bc231dd.parquet","lastModified":1798497366023,"size":448739}, import.meta.url),
-  influence: FileAttachment({"name":"../../data/influence.parquet","mimeType":undefined,"path":"../../_file/data/influence.365cc449.parquet","lastModified":1798497366028,"size":801946}, import.meta.url),
-  bank_stats: FileAttachment({"name":"../../data/bank_stats.parquet","mimeType":undefined,"path":"../../_file/data/bank_stats.3b5f7871.parquet","lastModified":1798497366030,"size":37861}, import.meta.url),
-  cabei_private: FileAttachment({"name":"../../data/cabei_private.parquet","mimeType":undefined,"path":"../../_file/data/cabei_private.5902fb42.parquet","lastModified":1798497366032,"size":3905}, import.meta.url),
-  sector_cy: FileAttachment({"name":"../../data/sector_cy.parquet","mimeType":undefined,"path":"../../_file/data/sector_cy.e0008293.parquet","lastModified":1798497366046,"size":1031512}, import.meta.url),
-  currency_year: FileAttachment({"name":"../../data/currency_year.parquet","mimeType":undefined,"path":"../../_file/data/currency_year.a14a3bbb.parquet","lastModified":1798497366048,"size":27182}, import.meta.url)
+  projects: FileAttachment({"name":"../../data/projects.parquet","mimeType":undefined,"path":"../../_file/data/projects.237cb946.parquet","lastModified":1798516389627,"size":2592175}, import.meta.url),
+  dyad: FileAttachment({"name":"../../data/dyad.parquet","mimeType":undefined,"path":"../../_file/data/dyad.3007a090.parquet","lastModified":1798516389656,"size":477460}, import.meta.url),
+  unallocated: FileAttachment({"name":"../../data/unallocated.parquet","mimeType":undefined,"path":"../../_file/data/unallocated.a8101180.parquet","lastModified":1798516389658,"size":17832}, import.meta.url),
+  membership: FileAttachment({"name":"../../data/membership.parquet","mimeType":undefined,"path":"../../_file/data/membership.0bc231dd.parquet","lastModified":1798516389668,"size":448739}, import.meta.url),
+  influence: FileAttachment({"name":"../../data/influence.parquet","mimeType":undefined,"path":"../../_file/data/influence.365cc449.parquet","lastModified":1798516389673,"size":801946}, import.meta.url),
+  bank_stats: FileAttachment({"name":"../../data/bank_stats.parquet","mimeType":undefined,"path":"../../_file/data/bank_stats.3b5f7871.parquet","lastModified":1798516389676,"size":37861}, import.meta.url),
+  cabei_private: FileAttachment({"name":"../../data/cabei_private.parquet","mimeType":undefined,"path":"../../_file/data/cabei_private.5902fb42.parquet","lastModified":1798516389677,"size":3905}, import.meta.url),
+  sector_cy: FileAttachment({"name":"../../data/sector_cy.parquet","mimeType":undefined,"path":"../../_file/data/sector_cy.e0008293.parquet","lastModified":1798516389693,"size":1031512}, import.meta.url),
+  currency_year: FileAttachment({"name":"../../data/currency_year.parquet","mimeType":undefined,"path":"../../_file/data/currency_year.a14a3bbb.parquet","lastModified":1798516389695,"size":27182}, import.meta.url),
+  // From the OECD CRS: MDB disbursements, and bilateral donors' ODA.
+  disbursements: FileAttachment({"name":"../../data/disbursements.parquet","mimeType":undefined,"path":"../../_file/data/disbursements.4e321fe5.parquet","lastModified":1798516389698,"size":221694}, import.meta.url),
+  disbursement_coverage: FileAttachment({"name":"../../data/disbursement_coverage.parquet","mimeType":undefined,"path":"../../_file/data/disbursement_coverage.76381f7b.parquet","lastModified":1798516389700,"size":8342}, import.meta.url),
+  bilateral: FileAttachment({"name":"../../data/bilateral.parquet","mimeType":undefined,"path":"../../_file/data/bilateral.4dc3bcf2.parquet","lastModified":1798516389715,"size":2726657}, import.meta.url),
+  bilateral_sectors: FileAttachment({"name":"../../data/bilateral_sectors.parquet","mimeType":undefined,"path":"../../_file/data/bilateral_sectors.50d7ebaf.parquet","lastModified":1798516389729,"size":2231733}, import.meta.url),
+  oda_recipients: FileAttachment({"name":"../../data/oda_recipients.parquet","mimeType":undefined,"path":"../../_file/data/oda_recipients.76e11fab.parquet","lastModified":1798516389732,"size":2325}, import.meta.url)
 };
 
 const JSON_FILES = {
-  banks: FileAttachment({"name":"../../data/banks.json","mimeType":"application/json","path":"../../_file/data/banks.20c75cce.json","lastModified":1798497364607,"size":36854}, import.meta.url),
-  countries: FileAttachment({"name":"../../data/countries.json","mimeType":"application/json","path":"../../_file/data/countries.3bfc4be7.json","lastModified":1798497366321,"size":34565}, import.meta.url),
-  meta: FileAttachment({"name":"../../data/meta.json","mimeType":"application/json","path":"../../_file/data/meta.ae7b61c6.json","lastModified":1798497366623,"size":29512}, import.meta.url),
-  sectors: FileAttachment({"name":"../../data/sectors.json","mimeType":"application/json","path":"../../_file/data/sectors.182f8fe2.json","lastModified":1798497364607,"size":1795}, import.meta.url),
-  thesis: FileAttachment({"name":"../../data/thesis_baseline.json","mimeType":"application/json","path":"../../_file/data/thesis_baseline.282b7fb1.json","lastModified":1798497364438,"size":5160}, import.meta.url),
-  world: FileAttachment({"name":"../../data/world/countries-50m.json","mimeType":"application/json","path":"../../_file/data/world/countries-50m.04342cdc.json","lastModified":1798497364427,"size":756420}, import.meta.url),
-  worldLow: FileAttachment({"name":"../../data/world/countries-110m.json","mimeType":"application/json","path":"../../_file/data/world/countries-110m.2516c915.json","lastModified":1798497364429,"size":107761}, import.meta.url)
+  banks: FileAttachment({"name":"../../data/banks.json","mimeType":"application/json","path":"../../_file/data/banks.20c75cce.json","lastModified":1798516387038,"size":36854}, import.meta.url),
+  countries: FileAttachment({"name":"../../data/countries.json","mimeType":"application/json","path":"../../_file/data/countries.3bfc4be7.json","lastModified":1798516390011,"size":34565}, import.meta.url),
+  meta: FileAttachment({"name":"../../data/meta.json","mimeType":"application/json","path":"../../_file/data/meta.372916cf.json","lastModified":1798516390319,"size":39549}, import.meta.url),
+  sectors: FileAttachment({"name":"../../data/sectors.json","mimeType":"application/json","path":"../../_file/data/sectors.182f8fe2.json","lastModified":1798516387038,"size":1795}, import.meta.url),
+  donors: FileAttachment({"name":"../../data/donors.json","mimeType":"application/json","path":"../../_file/data/donors.26a31516.json","lastModified":1798516389539,"size":8538}, import.meta.url),
+  thesis: FileAttachment({"name":"../../data/thesis_baseline.json","mimeType":"application/json","path":"../../_file/data/thesis_baseline.282b7fb1.json","lastModified":1798516386842,"size":5160}, import.meta.url),
+  world: FileAttachment({"name":"../../data/world/countries-50m.json","mimeType":"application/json","path":"../../_file/data/world/countries-50m.04342cdc.json","lastModified":1798516386831,"size":756420}, import.meta.url),
+  worldLow: FileAttachment({"name":"../../data/world/countries-110m.json","mimeType":"application/json","path":"../../_file/data/world/countries-110m.2516c915.json","lastModified":1798516386834,"size":107761}, import.meta.url)
 };
 
 const cache = new Map();
@@ -57,6 +64,7 @@ export const getBanks = () => json("banks");
 export const getCountries = () => json("countries");
 export const getMeta = () => json("meta");
 export const getSectors = () => json("sectors");
+export const getDonors = () => json("donors");
 export const getWorld = () => json("world");
 export const getWorldLow = () => json("worldLow");
 

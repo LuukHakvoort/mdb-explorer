@@ -3,8 +3,8 @@
 // a link. Nothing is stored in cookies or browser storage.
 
 import * as Inputs from "../../_observablehq/stdlib/inputs.a358a3bb.js";
-import {BASES, BASIS_KEYS} from "./format.5cb2580b.js";
-import {lenders, inSet, EIB_EU, EIB_GLOBAL} from "./data.778ef930.js";
+import {BASES, BASIS_KEYS} from "./format.a83124df.js";
+import {lenders, inSet, EIB_EU, EIB_GLOBAL} from "./data.f3727e89.js";
 
 const WORLD_BANK_GROUP = ["IBRD", "IDA", "IFC", "MIGA"];
 const IDB_GROUP = ["IDB", "IDB Invest"];
@@ -193,6 +193,19 @@ export function lendingInput() {
   const form = Inputs.form({guarantee, recipient});
   form.classList.add("split-input");
   return form;
+}
+
+/**
+ * Approved (commitments) or disbursed (gross disbursements in the calendar
+ * year): two measures, never added together. The URL keeps it in "measure",
+ * absent for approved.
+ */
+export const MEASURES = {approved: "Approved", disbursed: "Disbursed"};
+
+export function measureInput() {
+  const start = param("measure") === "disbursed" ? "disbursed" : "approved";
+  const input = Inputs.radio(Object.keys(MEASURES), {label: "Measure", value: start, format: (k) => MEASURES[k]});
+  return sync(input, "measure", (v) => (v === "approved" ? null : v));
 }
 
 export function viewInput() {

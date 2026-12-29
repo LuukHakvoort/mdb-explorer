@@ -19,6 +19,20 @@ const money = (prefix, what) => [
   f(`${prefix}ppp_2025`, "number", `${what} in constant 2025 international dollars at the recipient’s purchasing power parity (World Bank GDP at PPP over GDP in US$). Empty for regional operations, for countries without PPP data and for 2026.`)
 ];
 
+// The flows from the OECD Creditor Reporting System (CRS): MDB disbursements
+// and bilateral ODA. The CRS gives them in US dollars; they are deflated and
+// put at PPP as the approvals are, not with the DAC's own deflators, so that
+// the two compare.
+const CRS = "the OECD Creditor Reporting System (CRS)";
+const DEBT = "Debt relief (DAC sector 600) is left out: the CRS records a debt forgiven as money disbursed, though nothing is paid out.";
+const flowMoney = (prefix, what) => [
+  f(`${prefix}usd_nominal`, "number", `${what} in current US dollars, as in ${CRS}.`),
+  f(`${prefix}usd_2025`, "number", `${what} in constant 2025 US dollars, deflated as the approvals are (US GDP deflator, FRED series A191RD3A086NBEA), not with the DAC deflators.`),
+  f(`${prefix}ppp_2025`, "number", `${what} in constant 2025 international dollars at the recipient’s purchasing power parity, as for the approvals. Empty where there is no single recipient country, and for countries without PPP data.`)
+];
+const flowIso3 = f("iso3", "string", "Recipient country, ISO 3166-1 alpha-3 (XKX for Kosovo). Empty for amounts booked to a region or to no single country (such as ‘developing countries, unspecified’, where donors book their costs at home), and for four territories outside the site’s country list (Mayotte, Saint Helena, Tokelau, Wallis and Futuna); these count as unallocated.");
+const dacStatus = f("dac_status", "string", "DAC when the donor was a member of the OECD Development Assistance Committee that year, non-DAC otherwise. A member counts as non-DAC before the year it joined: Korea 2010; Czechia, Iceland, Poland, the Slovak Republic and Slovenia 2013; Hungary 2016; Lithuania 2022; Estonia 2023.");
+
 export const TABLES = [
   {
     name: "mdb-operations",
@@ -214,6 +228,72 @@ export const TABLES = [
       iso3, year,
       f("n", "integer", "Approvals counted."),
       ...money("", "Approved amount")
+    ]
+  },
+  {
+    name: "mdb-disbursements",
+    source: "disbursements",
+    level: "dyad",
+    title: "Disbursements, bank × country × year",
+    description: `What each bank paid out (gross disbursements, before repayments) per recipient and calendar year, from the bank’s reports to ${CRS}. Disbursements measure something different from approvals and are never added to them. The CRS covers only the countries on the DAC List of ODA Recipients. A bank-year without rows is not covered, not zero: see mdb-disbursement-coverage. ${DEBT}`,
+    fields: [
+      {...bank, description: "Bank, as in mdb-operations. Only banks whose disbursements a source covers appear."},
+      f("eib_arm", "string", "EIB only: Outside EU. The CRS covers only countries on the DAC List of ODA Recipients, none of them an EU member state in the year concerned."),
+      flowIso3,
+      f("year", "integer", "Calendar year of the disbursement."),
+      ...flowMoney("", "Amount disbursed"),
+      f("coverage", "string", "covered, or partial where a window of the bank that holds more than 5% of the year’s commitments reports no disbursements (see mdb-disbursement-coverage)."),
+      f("source", "string", `Where the amount comes from: crs (${CRS}).`)
+    ]
+  },
+  {
+    name: "mdb-disbursement-coverage",
+    source: "disbursement_coverage",
+    level: "bank-year",
+    title: "Disbursement coverage, bank × year",
+    description: `For every bank and year that ${CRS} reports, whether it covers the bank’s disbursements, and what it reports.`,
+    fields: [
+      {...bank, description: "Bank, as in mdb-operations: every bank that reports to the CRS."},
+      f("year", "integer", "Calendar year."),
+      f("source", "string", "The source judged: crs (the bank’s reports to the CRS)."),
+      f("status", "string", "covered (the source reports disbursements for the year), partial (it does, but a window that holds more than 5% of the year’s commitments reports none) or not covered (it reports none, so the bank-year has no rows in mdb-disbursements)."),
+      f("note", "string", "Why the year is partial or not covered."),
+      f("source_commitment_usd", "number", "Commitments the bank reported to the source for the year, current US$, all recipients, debt relief left out."),
+      f("source_disbursement_usd", "number", "Disbursements the bank reported to the source for the year, current US$, all recipients, debt relief left out."),
+      f("debt_relief_usd", "number", "Debt relief the source books as disbursed in the year (DAC sector 600), current US$. Left out of both amounts above and of mdb-disbursements."),
+      f("windows_reported", "string", "The bank’s windows in the CRS that report disbursements: ODA, other official flows, private sector instruments."),
+      f("windows_without_disbursements", "string", "The windows that report commitments but no disbursements.")
+    ]
+  },
+  {
+    name: "bilateral-oda",
+    source: "bilateral",
+    level: "donor-country-year",
+    title: "Bilateral ODA, donor × country × year",
+    description: `The official development assistance of each country that reports to ${CRS}, per recipient and year: commitments (approved) and gross disbursements (disbursed), which are never added together. Core contributions to multilateral agencies are left out; aid a donor earmarks for a recipient through an agency stays in. ${DEBT}`,
+    fields: [
+      f("donor_code", "string", "Donor code in the CRS."),
+      f("donor", "string", "Donor name as the CRS gives it."),
+      dacStatus,
+      flowIso3,
+      f("year", "integer", "Year, as reported to the CRS."),
+      ...flowMoney("approved_", "Commitments"),
+      ...flowMoney("disbursed_", "Gross disbursements")
+    ]
+  },
+  {
+    name: "bilateral-oda-sectors",
+    source: "bilateral_sectors",
+    level: "country-year-sector",
+    title: "Bilateral ODA by sector, DAC status × country × year × sector group",
+    description: "bilateral-oda by sector, with the donors summed by DAC status. The sectors are the CRS purpose codes, grouped as the approvals are.",
+    fields: [
+      dacStatus,
+      flowIso3,
+      f("year", "integer", "Year, as reported to the CRS."),
+      f("sector_group", "string", "Sector group, as in mdb-operations: other holds administrative costs and refugees in the donor country, unallocated the purposes the CRS leaves unspecified (code 998), and programme holds no debt relief here."),
+      ...flowMoney("approved_", "Commitments"),
+      ...flowMoney("disbursed_", "Gross disbursements")
     ]
   },
   {

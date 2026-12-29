@@ -23,6 +23,10 @@ export const BASES = {
 
 export const BASIS_KEYS = Object.keys(BASES);
 
+/** The basis described for charts that put approvals next to flows from the
+ * OECD CRS, which converts other currencies itself (at annual averages too). */
+export const flowBasisLong = (basis) => (basis === "usd_nominal" ? "current US dollars, at annual average exchange rates" : BASES[basis].long);
+
 const UNITS = [
   [1e12, "tn"],
   [1e9, "bn"],

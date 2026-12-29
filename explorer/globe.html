@@ -6,28 +6,29 @@
 <meta name="generator" content="Observable Framework v1.13.4">
 <title>Globe | The State of MDB Financing in the 21st Century</title>
 
-<link rel="preload" as="style" href="../_import/style.a8d10111.css">
+<link rel="preload" as="style" href="../_import/style.ac42e5bc.css">
 <link rel="preload" as="style" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
-<link rel="stylesheet" type="text/css" href="../_import/style.a8d10111.css">
+<link rel="stylesheet" type="text/css" href="../_import/style.ac42e5bc.css">
 <link rel="stylesheet" type="text/css" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
 <link rel="modulepreload" href="../_observablehq/client.72605b69.js">
 <link rel="modulepreload" href="../_observablehq/runtime.13bc3751.js">
 <link rel="modulepreload" href="../_observablehq/stdlib.8ab8c2e4.js">
-<link rel="modulepreload" href="../_import/components/site.6e33f6a8.js">
-<link rel="modulepreload" href="../_import/components/data.778ef930.js">
-<link rel="modulepreload" href="../_import/components/format.5cb2580b.js">
-<link rel="modulepreload" href="../_import/components/controls.96c27625.js">
-<link rel="modulepreload" href="../_import/components/charts.c7277bbf.js">
-<link rel="modulepreload" href="../_import/components/globe.b2e084fc.js">
-<link rel="modulepreload" href="../_import/components/grapher.519f8a35.js">
+<link rel="modulepreload" href="../_import/components/site.9eebfed6.js">
+<link rel="modulepreload" href="../_import/components/data.f3727e89.js">
+<link rel="modulepreload" href="../_import/components/format.a83124df.js">
+<link rel="modulepreload" href="../_import/components/controls.83a17fb1.js">
+<link rel="modulepreload" href="../_import/components/charts.bfda5e51.js">
+<link rel="modulepreload" href="../_import/components/globe.a1d56112.js">
+<link rel="modulepreload" href="../_import/components/grapher.5b12ba3f.js">
 <link rel="modulepreload" href="../_import/components/sectors.52b5eba3.js">
+<link rel="modulepreload" href="../_import/components/views.50b49741.js">
 <link rel="modulepreload" href="../_npm/d3@7.9.2/172963d6.js">
 <link rel="modulepreload" href="../_npm/htl@1.0.0/11521f02.js">
 <link rel="modulepreload" href="../_observablehq/stdlib/inputs.a358a3bb.js">
 <link rel="modulepreload" href="../_node/hyparquet@1.35.3/index.c684c029.js">
 <link rel="modulepreload" href="../_import/components/worldmap.f82dbe57.js">
 <link rel="modulepreload" href="../_npm/@observablehq/plot@0.6.19/2e9f152c.js">
-<link rel="modulepreload" href="../_import/components/cite.cb933e8c.js">
+<link rel="modulepreload" href="../_import/components/cite.f9c69503.js">
 <link rel="modulepreload" href="../_node/topojson-client@3.1.0/index.a55369bb.js">
 <link rel="modulepreload" href="../_npm/apache-arrow@21.2.0/63b06f0b.js">
 <link rel="modulepreload" href="../_npm/parquet-wasm@0.9.0/bd2cf640.js">
@@ -72,32 +73,39 @@
 import {define} from "../_observablehq/client.72605b69.js";
 import {registerFile} from "../_observablehq/stdlib.8ab8c2e4.js";
 
-registerFile("../data/bank_stats.parquet", {"name":"../data/bank_stats.parquet","path":"../_file/data/bank_stats.3b5f7871.parquet","lastModified":1798497366030,"size":37861});
-registerFile("../data/banks.json", {"name":"../data/banks.json","mimeType":"application/json","path":"../_file/data/banks.20c75cce.json","lastModified":1798497364607,"size":36854});
-registerFile("../data/cabei_private.parquet", {"name":"../data/cabei_private.parquet","path":"../_file/data/cabei_private.5902fb42.parquet","lastModified":1798497366032,"size":3905});
-registerFile("../data/countries.json", {"name":"../data/countries.json","mimeType":"application/json","path":"../_file/data/countries.3bfc4be7.json","lastModified":1798497366321,"size":34565});
-registerFile("../data/currency_year.parquet", {"name":"../data/currency_year.parquet","path":"../_file/data/currency_year.a14a3bbb.parquet","lastModified":1798497366048,"size":27182});
-registerFile("../data/dyad.parquet", {"name":"../data/dyad.parquet","path":"../_file/data/dyad.3007a090.parquet","lastModified":1798497366012,"size":477460});
-registerFile("../data/influence.parquet", {"name":"../data/influence.parquet","path":"../_file/data/influence.365cc449.parquet","lastModified":1798497366028,"size":801946});
-registerFile("../data/membership.parquet", {"name":"../data/membership.parquet","path":"../_file/data/membership.0bc231dd.parquet","lastModified":1798497366023,"size":448739});
-registerFile("../data/meta.json", {"name":"../data/meta.json","mimeType":"application/json","path":"../_file/data/meta.ae7b61c6.json","lastModified":1798497366623,"size":29512});
-registerFile("../data/projects.parquet", {"name":"../data/projects.parquet","path":"../_file/data/projects.237cb946.parquet","lastModified":1798497365991,"size":2592175});
-registerFile("../data/sector_cy.parquet", {"name":"../data/sector_cy.parquet","path":"../_file/data/sector_cy.e0008293.parquet","lastModified":1798497366046,"size":1031512});
-registerFile("../data/sectors.json", {"name":"../data/sectors.json","mimeType":"application/json","path":"../_file/data/sectors.182f8fe2.json","lastModified":1798497364607,"size":1795});
-registerFile("../data/thesis_baseline.json", {"name":"../data/thesis_baseline.json","mimeType":"application/json","path":"../_file/data/thesis_baseline.282b7fb1.json","lastModified":1798497364438,"size":5160});
-registerFile("../data/unallocated.parquet", {"name":"../data/unallocated.parquet","path":"../_file/data/unallocated.a8101180.parquet","lastModified":1798497366014,"size":17832});
-registerFile("../data/world/countries-110m.json", {"name":"../data/world/countries-110m.json","mimeType":"application/json","path":"../_file/data/world/countries-110m.2516c915.json","lastModified":1798497364429,"size":107761});
-registerFile("../data/world/countries-50m.json", {"name":"../data/world/countries-50m.json","mimeType":"application/json","path":"../_file/data/world/countries-50m.04342cdc.json","lastModified":1798497364427,"size":756420});
+registerFile("../data/bank_stats.parquet", {"name":"../data/bank_stats.parquet","path":"../_file/data/bank_stats.3b5f7871.parquet","lastModified":1798516389676,"size":37861});
+registerFile("../data/banks.json", {"name":"../data/banks.json","mimeType":"application/json","path":"../_file/data/banks.20c75cce.json","lastModified":1798516387038,"size":36854});
+registerFile("../data/bilateral.parquet", {"name":"../data/bilateral.parquet","path":"../_file/data/bilateral.4dc3bcf2.parquet","lastModified":1798516389715,"size":2726657});
+registerFile("../data/bilateral_sectors.parquet", {"name":"../data/bilateral_sectors.parquet","path":"../_file/data/bilateral_sectors.50d7ebaf.parquet","lastModified":1798516389729,"size":2231733});
+registerFile("../data/cabei_private.parquet", {"name":"../data/cabei_private.parquet","path":"../_file/data/cabei_private.5902fb42.parquet","lastModified":1798516389677,"size":3905});
+registerFile("../data/countries.json", {"name":"../data/countries.json","mimeType":"application/json","path":"../_file/data/countries.3bfc4be7.json","lastModified":1798516390011,"size":34565});
+registerFile("../data/currency_year.parquet", {"name":"../data/currency_year.parquet","path":"../_file/data/currency_year.a14a3bbb.parquet","lastModified":1798516389695,"size":27182});
+registerFile("../data/disbursement_coverage.parquet", {"name":"../data/disbursement_coverage.parquet","path":"../_file/data/disbursement_coverage.76381f7b.parquet","lastModified":1798516389700,"size":8342});
+registerFile("../data/disbursements.parquet", {"name":"../data/disbursements.parquet","path":"../_file/data/disbursements.4e321fe5.parquet","lastModified":1798516389698,"size":221694});
+registerFile("../data/donors.json", {"name":"../data/donors.json","mimeType":"application/json","path":"../_file/data/donors.26a31516.json","lastModified":1798516389539,"size":8538});
+registerFile("../data/dyad.parquet", {"name":"../data/dyad.parquet","path":"../_file/data/dyad.3007a090.parquet","lastModified":1798516389656,"size":477460});
+registerFile("../data/influence.parquet", {"name":"../data/influence.parquet","path":"../_file/data/influence.365cc449.parquet","lastModified":1798516389673,"size":801946});
+registerFile("../data/membership.parquet", {"name":"../data/membership.parquet","path":"../_file/data/membership.0bc231dd.parquet","lastModified":1798516389668,"size":448739});
+registerFile("../data/meta.json", {"name":"../data/meta.json","mimeType":"application/json","path":"../_file/data/meta.372916cf.json","lastModified":1798516390319,"size":39549});
+registerFile("../data/oda_recipients.parquet", {"name":"../data/oda_recipients.parquet","path":"../_file/data/oda_recipients.76e11fab.parquet","lastModified":1798516389732,"size":2325});
+registerFile("../data/projects.parquet", {"name":"../data/projects.parquet","path":"../_file/data/projects.237cb946.parquet","lastModified":1798516389627,"size":2592175});
+registerFile("../data/sector_cy.parquet", {"name":"../data/sector_cy.parquet","path":"../_file/data/sector_cy.e0008293.parquet","lastModified":1798516389693,"size":1031512});
+registerFile("../data/sectors.json", {"name":"../data/sectors.json","mimeType":"application/json","path":"../_file/data/sectors.182f8fe2.json","lastModified":1798516387038,"size":1795});
+registerFile("../data/thesis_baseline.json", {"name":"../data/thesis_baseline.json","mimeType":"application/json","path":"../_file/data/thesis_baseline.282b7fb1.json","lastModified":1798516386842,"size":5160});
+registerFile("../data/unallocated.parquet", {"name":"../data/unallocated.parquet","path":"../_file/data/unallocated.a8101180.parquet","lastModified":1798516389658,"size":17832});
+registerFile("../data/world/countries-110m.json", {"name":"../data/world/countries-110m.json","mimeType":"application/json","path":"../_file/data/world/countries-110m.2516c915.json","lastModified":1798516386834,"size":107761});
+registerFile("../data/world/countries-50m.json", {"name":"../data/world/countries-50m.json","mimeType":"application/json","path":"../_file/data/world/countries-50m.04342cdc.json","lastModified":1798516386831,"size":756420});
 
-define({id: "a477c20d", outputs: ["CREDIT","load","getBanks","getCountries","getSectors","getWorld","getWorldLow","bankFilter","bankNote","lending","splitActive","inSplit","splitNote","BASES","money","count","share","PARTIAL_YEAR_NOTE","basisInput","bankInput","splitEibInput","yearInput","countryInput","lendingInput","controlRow","FIRST_YEAR","LAST_YEAR","WORLD","thresholds","thresholdLegend","miniBars","globe","grapher","dataTable","sectorSeries"], body: async () => {
-const [{CREDIT}, {load, getBanks, getCountries, getSectors, getWorld, getWorldLow, bankFilter, bankNote, lending, splitActive, inSplit, splitNote}, {BASES, money, count, share, PARTIAL_YEAR_NOTE}, {basisInput, bankInput, splitEibInput, yearInput, countryInput, lendingInput, controlRow, FIRST_YEAR, LAST_YEAR, WORLD}, {thresholds, thresholdLegend, miniBars}, {globe}, {grapher, dataTable}, {sectorSeries}] = await Promise.all([import("../_import/components/site.6e33f6a8.js"), import("../_import/components/data.778ef930.js"), import("../_import/components/format.5cb2580b.js"), import("../_import/components/controls.96c27625.js"), import("../_import/components/charts.c7277bbf.js"), import("../_import/components/globe.b2e084fc.js"), import("../_import/components/grapher.519f8a35.js"), import("../_import/components/sectors.52b5eba3.js")]);
+define({id: "40ed8dc7", outputs: ["CREDIT","load","getBanks","getCountries","getSectors","getMeta","getWorld","getWorldLow","bankFilter","bankNote","lending","splitActive","inSplit","splitNote","BASES","money","count","share","PARTIAL_YEAR_NOTE","basisInput","bankInput","splitEibInput","yearInput","countryInput","lendingInput","measureInput","controlRow","FIRST_YEAR","LAST_YEAR","WORLD","thresholds","thresholdLegend","miniBars","globe","grapher","dataTable","sectorSeries","disbursedCover"], body: async () => {
+const [{CREDIT}, {load, getBanks, getCountries, getSectors, getMeta, getWorld, getWorldLow, bankFilter, bankNote, lending, splitActive, inSplit, splitNote}, {BASES, money, count, share, PARTIAL_YEAR_NOTE}, {basisInput, bankInput, splitEibInput, yearInput, countryInput, lendingInput, measureInput, controlRow, FIRST_YEAR, LAST_YEAR, WORLD}, {thresholds, thresholdLegend, miniBars}, {globe}, {grapher, dataTable}, {sectorSeries}, {disbursedCover}] = await Promise.all([import("../_import/components/site.9eebfed6.js"), import("../_import/components/data.f3727e89.js"), import("../_import/components/format.a83124df.js"), import("../_import/components/controls.83a17fb1.js"), import("../_import/components/charts.bfda5e51.js"), import("../_import/components/globe.a1d56112.js"), import("../_import/components/grapher.5b12ba3f.js"), import("../_import/components/sectors.52b5eba3.js"), import("../_import/components/views.50b49741.js")]);
 
-return {CREDIT,load,getBanks,getCountries,getSectors,getWorld,getWorldLow,bankFilter,bankNote,lending,splitActive,inSplit,splitNote,BASES,money,count,share,PARTIAL_YEAR_NOTE,basisInput,bankInput,splitEibInput,yearInput,countryInput,lendingInput,controlRow,FIRST_YEAR,LAST_YEAR,WORLD,thresholds,thresholdLegend,miniBars,globe,grapher,dataTable,sectorSeries};
+return {CREDIT,load,getBanks,getCountries,getSectors,getMeta,getWorld,getWorldLow,bankFilter,bankNote,lending,splitActive,inSplit,splitNote,BASES,money,count,share,PARTIAL_YEAR_NOTE,basisInput,bankInput,splitEibInput,yearInput,countryInput,lendingInput,measureInput,controlRow,FIRST_YEAR,LAST_YEAR,WORLD,thresholds,thresholdLegend,miniBars,globe,grapher,dataTable,sectorSeries,disbursedCover};
 }});
 
-define({id: "5ece096d", inputs: ["getBanks","getCountries","getSectors","getWorld","getWorldLow","load","sectorSeries"], outputs: ["banks","countries","sectors","world","worldLow","dyad","unallocated","sectorCy","names","sectorList","NO_DATA","ZERO"], body: async (getBanks,getCountries,getSectors,getWorld,getWorldLow,load,sectorSeries) => {
-const [banks, countries, sectors, world, worldLow, dyad, unallocated, sectorCy] = await Promise.all([
-  getBanks(), getCountries(), getSectors(), getWorld(), getWorldLow(), load("dyad"), load("unallocated"), load("sector_cy")
+define({id: "c6b8776e", inputs: ["getBanks","getCountries","getSectors","getMeta","getWorld","getWorldLow","load","sectorSeries"], outputs: ["banks","countries","sectors","meta","world","worldLow","dyad","unallocated","sectorCy","disbursements","disbursementCoverage","odaRows","names","sectorList","NO_DATA","ZERO"], body: async (getBanks,getCountries,getSectors,getMeta,getWorld,getWorldLow,load,sectorSeries) => {
+const [banks, countries, sectors, meta, world, worldLow, dyad, unallocated, sectorCy, disbursements, disbursementCoverage, odaRows] = await Promise.all([
+  getBanks(), getCountries(), getSectors(), getMeta(), getWorld(), getWorldLow(), load("dyad"), load("unallocated"), load("sector_cy"),
+  load("disbursements"), load("disbursement_coverage"), load("oda_recipients")
 ]);
 const names = new Map(countries.map((c) => [c.iso3, c.name]));
 const sectorList = sectorSeries(sectors);
@@ -106,19 +114,20 @@ const sectorList = sectorSeries(sectors);
 // globe (and reset its view) at every year, price or bank-set change.
 const NO_DATA = "#e9ecef";
 const ZERO = "#cfd6dd";
-return {banks,countries,sectors,world,worldLow,dyad,unallocated,sectorCy,names,sectorList,NO_DATA,ZERO};
+return {banks,countries,sectors,meta,world,worldLow,dyad,unallocated,sectorCy,disbursements,disbursementCoverage,odaRows,names,sectorList,NO_DATA,ZERO};
 }});
 
-define({id: "aa1dd778", inputs: ["yearInput","html","basisInput","bankInput","banks","splitEibInput","countryInput","countries","lendingInput","display","controlRow"], outputs: ["yearEl","play","basisEl","setEl","eibEl","countryEl","splitEl"], body: (yearInput,html,basisInput,bankInput,banks,splitEibInput,countryInput,countries,lendingInput,display,controlRow) => {
+define({id: "d84ddbb5", inputs: ["yearInput","html","measureInput","basisInput","bankInput","banks","splitEibInput","countryInput","countries","lendingInput","display","controlRow"], outputs: ["yearEl","play","measureEl","basisEl","setEl","eibEl","countryEl","splitEl"], body: (yearInput,html,measureInput,basisInput,bankInput,banks,splitEibInput,countryInput,countries,lendingInput,display,controlRow) => {
 const yearEl = yearInput({value: 2025});
 const play = html`<button type="button" class="button button-plain" aria-pressed="false" style="padding:.45rem .8rem">▶ Play</button>`;
+const measureEl = measureInput();
 const basisEl = basisInput();
 const setEl = bankInput(banks);
 const eibEl = splitEibInput();
 const countryEl = countryInput(countries, {label: "Country", allowWorld: true, value: ""});
 const splitEl = lendingInput();
-display(controlRow(yearEl, play, basisEl, splitEl, eibEl, countryEl, setEl));
-return {yearEl,play,basisEl,setEl,eibEl,countryEl,splitEl};
+display(controlRow(yearEl, play, measureEl, basisEl, splitEl, eibEl, countryEl, setEl));
+return {yearEl,play,measureEl,basisEl,setEl,eibEl,countryEl,splitEl};
 }});
 
 define({id: "476c0384", inputs: ["play","yearEl","Event","LAST_YEAR","FIRST_YEAR","invalidation"], outputs: ["timer","stop","step"], body: (play,yearEl,Event,LAST_YEAR,FIRST_YEAR,invalidation) => {
@@ -145,23 +154,43 @@ invalidation.then(stop);
 return {timer,stop,step};
 }});
 
-define({id: "e0503bc9", inputs: ["Generators","yearEl","basisEl","setEl","eibEl","countryEl","splitEl"], outputs: ["year","basisChoice","set","splitEib","country","split"], body: (Generators,yearEl,basisEl,setEl,eibEl,countryEl,splitEl) => {
+define({id: "60441e96", inputs: ["Generators","yearEl","measureEl","basisEl","setEl","eibEl","countryEl","splitEl"], outputs: ["year","measure","basisChoice","set","splitEib","country","split"], body: (Generators,yearEl,measureEl,basisEl,setEl,eibEl,countryEl,splitEl) => {
 const year = Generators.input(yearEl);
+const measure = Generators.input(measureEl);
 const basisChoice = Generators.input(basisEl);
 const set = Generators.input(setEl);
 const splitEib = Generators.input(eibEl);
 const country = Generators.input(countryEl);
 const split = Generators.input(splitEl);
-return {year,basisChoice,set,splitEib,country,split};
+return {year,measure,basisChoice,set,splitEib,country,split};
 }});
 
-define({id: "f408fe4e", inputs: ["year","BASES","basisChoice","bankFilter","banks","set","splitEib","lending","dyad","unallocated","sectorCy","split","d3","thresholds","NO_DATA","ZERO","names","money"], outputs: ["basis","banksOn","lent","byCountryYear","positive","cuts","colors","scale","fillFor","describe"], body: (year,BASES,basisChoice,bankFilter,banks,set,splitEib,lending,dyad,unallocated,sectorCy,split,d3,thresholds,NO_DATA,ZERO,names,money) => {
+define({id: "acebef86", inputs: ["year","BASES","basisChoice","bankFilter","banks","set","splitEib","lending","dyad","unallocated","sectorCy","split","measure","meta","disbursedCover","disbursementCoverage","d3","odaRows","disbursements","thresholds","NO_DATA","ZERO","names","money"], outputs: ["basis","banksOn","lent","disbursed","flowFrom","flowTo","covered","reportingIn","disbursedByCountryYear","byCountryYear","positive","cuts","colors","scale","fillFor","describe"], body: (year,BASES,basisChoice,bankFilter,banks,set,splitEib,lending,dyad,unallocated,sectorCy,split,measure,meta,disbursedCover,disbursementCoverage,d3,odaRows,disbursements,thresholds,NO_DATA,ZERO,names,money) => {
 // 2026 has no constant-price or PPP figures yet: the globe falls back to nominal US$.
 const basis = year > BASES[basisChoice].lastYear ? "usd_nominal" : basisChoice;
 const banksOn = bankFilter(banks, set, {splitEib});
 // Lending under the guarantee and recipient filter (the full tables when both are All).
 const lent = lending({dyad, unallocated, cube: sectorCy, split});
-const byCountryYear = d3.rollup(
+// Disbursed: what the banks reported to the OECD's CRS, which covers only the
+// countries on the DAC List of ODA Recipients. A country on it gets a zero in
+// a year some bank shown reported; any other country-year is not covered.
+const disbursed = measure === "disbursed";
+const [flowFrom, flowTo] = meta.flows.years;
+const covered = disbursedCover(disbursementCoverage);
+const reportingIn = (y) => banksOn.series.filter((s) => covered(s, y));
+function disbursedByCountryYear() {
+  const out = new Map();
+  const cell = (iso3, y) => {
+    if (!out.has(iso3)) out.set(iso3, new Map());
+    if (!out.get(iso3).has(y)) out.get(iso3).set(y, {value: 0, n: null, eligible: null});
+    return out.get(iso3).get(y);
+  };
+  const reporting = new Set(d3.range(flowFrom, flowTo + 1).filter((y) => reportingIn(y).length));
+  for (const d of odaRows) if (reporting.has(d.year)) cell(d.iso3, d.year);
+  for (const d of disbursements) if (d.iso3 != null && banksOn.has(d)) cell(d.iso3, d.year).value += banksOn.value(d, basis) ?? 0;
+  return out;
+}
+const byCountryYear = disbursed ? disbursedByCountryYear() : d3.rollup(
   lent.dyad.filter((d) => banksOn.has(d) && d.n_operations != null),
   (v) => ({value: d3.sum(v, (d) => d[basis] ?? 0), n: d3.sum(v, (d) => d.n_operations ?? 0), eligible: v.filter((d) => d.eligible === 1).length}),
   (d) => d.iso3,
@@ -180,10 +209,12 @@ function fillFor(iso3) {
 function describe(iso3, fallback) {
   const s = byCountryYear.get(iso3)?.get(year);
   const name = names.get(iso3) ?? fallback ?? iso3;
+  if (!s && disbursed) return year > flowTo ? `${name}, ${year}: the CRS data end in ${flowTo}` : `${name}, ${year}: not covered (not on the DAC list, or no bank shown reported disbursements)`;
   if (!s) return `${name}: not in any bank’s data in ${year}`;
+  if (disbursed) return s.value > 0 ? `${name}, ${year}: ${money(s.value, basis)} disbursed` : `${name}, ${year}: no disbursements reported`;
   return s.value > 0 ? `${name}, ${year}: ${money(s.value, basis)}` : `${name}, ${year}: no lending`;
 }
-return {basis,banksOn,lent,byCountryYear,positive,cuts,colors,scale,fillFor,describe};
+return {basis,banksOn,lent,disbursed,flowFrom,flowTo,covered,reportingIn,disbursedByCountryYear,byCountryYear,positive,cuts,colors,scale,fillFor,describe};
 }});
 
 define({id: "223f8e60", inputs: ["width","names","globe","world","worldLow","countries","NO_DATA","WORLD","countryEl","Event","invalidation","html","display"], outputs: ["globeWidth","tooltip","g","panel","legendBox"], body: (width,names,globe,world,worldLow,countries,NO_DATA,WORLD,countryEl,Event,invalidation,html,display) => {
@@ -211,11 +242,11 @@ display(html`<div class="globe-layout"><div>${g.node}${legendBox}</div>${panel}<
 return {globeWidth,tooltip,g,panel,legendBox};
 }});
 
-define({id: "7cc4697e", inputs: ["g","fillFor","tooltip","describe","legendBox","thresholdLegend","cuts","colors","year","BASES","basis","money"], body: (g,fillFor,tooltip,describe,legendBox,thresholdLegend,cuts,colors,year,BASES,basis,money) => {
+define({id: "3d6bec4c", inputs: ["g","fillFor","tooltip","describe","legendBox","thresholdLegend","cuts","colors","disbursed","year","BASES","basis","money"], body: (g,fillFor,tooltip,describe,legendBox,thresholdLegend,cuts,colors,disbursed,year,BASES,basis,money) => {
 // Recolour when the year, prices or banks change.
 g.setFill(fillFor);
 tooltip.fn = describe;
-legendBox.replaceChildren(thresholdLegend(cuts, colors, {label: `${year}, ${BASES[basis].label}`, format: (v) => money(v, basis).replace(/\.0+(?=[a-z])/, "")}));
+legendBox.replaceChildren(thresholdLegend(cuts, colors, {label: `${disbursed ? "Disbursed" : "Approved"}, ${year}, ${BASES[basis].label}`, format: (v) => money(v, basis).replace(/\.0+(?=[a-z])/, "")}));
 }});
 
 define({id: "7fc05d88", inputs: ["g","country"], body: (g,country) => {
@@ -223,12 +254,14 @@ define({id: "7fc05d88", inputs: ["g","country"], body: (g,country) => {
 g.select(country.iso3 || null, {rotate: Boolean(country.iso3)});
 }});
 
-define({id: "a2bf2f8f", inputs: ["banksOn","country","lent","BASES","basis","d3","year","byCountryYear","names","sectorCy","splitActive","split","inSplit","sectorList","countries","bankNote","banks","set","splitNote","html","basisChoice","PARTIAL_YEAR_NOTE","miniBars","money","share","panel","count","FIRST_YEAR"], outputs: ["series","colorOf","iso3","rows","lastPriced","allYears","allOps","yearRows","inYear","opsYear","byLender","lenders","eligibleBanks","recipients","sec","secTotal","secInferred","bySector","sectorRows","regional","info","shownNote","splitText","banksLine","partialNote","lenderBlock","sectorBlock"], body: (banksOn,country,lent,BASES,basis,d3,year,byCountryYear,names,sectorCy,splitActive,split,inSplit,sectorList,countries,bankNote,banks,set,splitNote,html,basisChoice,PARTIAL_YEAR_NOTE,miniBars,money,share,panel,count,FIRST_YEAR) => {
+define({id: "de794934", inputs: ["banksOn","country","disbursed","disbursements","lent","BASES","basis","d3","year","byCountryYear","names","sectorCy","splitActive","split","inSplit","sectorList","countries","bankNote","banks","set","splitNote","flowTo","reportingIn","html","basisChoice","PARTIAL_YEAR_NOTE","miniBars","money","share","panel","count","flowFrom","FIRST_YEAR"], outputs: ["series","colorOf","iso3","rows","lastPriced","allYears","allOps","yearRows","inYear","opsYear","byLender","lenders","eligibleBanks","recipients","sec","secTotal","secInferred","bySector","sectorRows","regional","info","shownNote","splitText","verb","lastShown","reporting","flowNote","banksLine","partialNote","lenderBlock","sectorBlock"], body: (banksOn,country,disbursed,disbursements,lent,BASES,basis,d3,year,byCountryYear,names,sectorCy,splitActive,split,inSplit,sectorList,countries,bankNote,banks,set,splitNote,flowTo,reportingIn,html,basisChoice,PARTIAL_YEAR_NOTE,miniBars,money,share,panel,count,flowFrom,FIRST_YEAR) => {
 const series = banksOn.series;
 const colorOf = new Map(series.map((s) => [s.key, s.color]));
 // One country, or every country when "All countries" is chosen.
 const iso3 = country.iso3;
-const rows = lent.dyad.filter((d) => (!iso3 || d.iso3 === iso3) && banksOn.has(d));
+const rows = disbursed
+  ? disbursements.filter((d) => d.iso3 != null && (!iso3 || d.iso3 === iso3) && banksOn.has(d))
+  : lent.dyad.filter((d) => (!iso3 || d.iso3 === iso3) && banksOn.has(d));
 const lastPriced = BASES[basis].lastYear;
 const allYears = d3.sum(rows.filter((d) => d.year <= lastPriced), (d) => d[basis] ?? 0);
 const allOps = d3.sum(rows.filter((d) => d.year <= lastPriced), (d) => d.n_operations ?? 0);
@@ -237,8 +270,8 @@ const inYear = d3.sum(yearRows, (d) => d[basis] ?? 0);
 const opsYear = d3.sum(yearRows, (d) => d.n_operations ?? 0);
 const byLender = new Map();
 for (const d of yearRows) for (const [key, value] of banksOn.values(d, basis)) if (value > 0) byLender.set(key, (byLender.get(key) ?? 0) + value);
-const lenders = [...byLender].map(([key, value]) => ({label: key, value, color: colorOf.get(key)})).sort((a, b) => b.value - a.value);
-const eligibleBanks = yearRows.filter((d) => d.eligible === 1).map((d) => d.bank);
+const lenders = [...byLender].map(([key, value]) => ({label: key, value, color: colorOf.get(key), hatch: disbursed})).sort((a, b) => b.value - a.value);
+const eligibleBanks = lent.dyad.filter((d) => d.iso3 === iso3 && d.year === year && banksOn.has(d) && d.eligible === 1).map((d) => d.bank);
 const recipients = [...byCountryYear]
   .map(([code, years]) => ({label: names.get(code) ?? code, value: years.get(year)?.value ?? 0}))
   .filter((d) => d.value > 0)
@@ -248,15 +281,25 @@ const secTotal = d3.sum(sec, (d) => d[basis] ?? 0);
 const secInferred = d3.sum(sec, (d) => d[`${basis}_inferred`] ?? 0);
 const bySector = d3.rollup(sec, (v) => d3.sum(v, (d) => d[basis] ?? 0), (d) => d.sector_group);
 const sectorRows = sectorList.filter((s) => bySector.get(s.key) > 0).map((s) => ({label: s.label, value: bySector.get(s.key), color: s.color})).sort((a, b) => b.value - a.value);
-const regional = d3.sum(lent.unallocated.filter((u) => u.year === year && banksOn.has(u)), (u) => banksOn.value(u, basis) ?? 0);
+const regional = disbursed
+  ? d3.sum(disbursements.filter((d) => d.iso3 == null && d.year === year && banksOn.has(d)), (d) => banksOn.value(d, basis) ?? 0)
+  : d3.sum(lent.unallocated.filter((u) => u.year === year && banksOn.has(u)), (u) => banksOn.value(u, basis) ?? 0);
 const info = iso3 ? countries.find((c) => c.iso3 === iso3) : null;
 const shownNote = bankNote(banks, set);
-const splitText = splitNote(sectorCy, split, {has: banksOn.has, years: [year], iso3: iso3 || undefined, basis});
+const splitText = disbursed ? "" : splitNote(sectorCy, split, {has: banksOn.has, years: [year], iso3: iso3 || undefined, basis});
+const verb = disbursed ? "Disbursed" : "Approved";
+const lastShown = disbursed ? Math.min(lastPriced, flowTo) : lastPriced;
+const reporting = reportingIn(year);
+const flowNote = disbursed ? html`<p class="note-inline">${year > flowTo
+  ? `The CRS data end in ${flowTo}: pick an earlier year for disbursements.`
+  : `Disbursed: what the banks paid out, as they reported it to the OECD’s Creditor Reporting System, which covers only the countries on the DAC List of ODA Recipients. ${reporting.length} of the ${series.length} ${series.length === 1 ? "bank" : "banks"} shown reported disbursements for ${year}.`}</p>` : "";
 // Only one of the two panels below is built, so each node is inserted once.
 const banksLine = shownNote || splitText ? html`<p class="note-inline">${[shownNote, splitText].filter(Boolean).join(" ")}</p>` : "";
 const partialNote = year === 2026 ? html`<p class="note-inline">${year > BASES[basisChoice].lastYear ? `Shown in nominal US$: constant-price and PPP series end in ${BASES[basisChoice].lastYear}. ` : ""}${PARTIAL_YEAR_NOTE}</p>` : "";
-const lenderBlock = lenders.length ? miniBars(lenders, {format: (v) => money(v, basis)}) : html`<p class="note-inline">No lending recorded this year.</p>`;
-const sectorBlock = html`<h3>Sectors in ${year}</h3>
+const lenderBlock = lenders.length ? miniBars(lenders, {format: (v) => money(v, basis)}) : html`<p class="note-inline">${disbursed ? "No disbursements recorded this year." : "No lending recorded this year."}</p>`;
+const sectorBlock = disbursed ? html`<h3>Sectors in ${year}</h3>
+  <p class="note-inline">The site does not yet split disbursements by sector: switch to Approved to see the sectors.</p>
+  <p class="note-inline">Not shown on the globe: ${money(regional, basis)} disbursed in ${year} to no single country.</p>` : html`<h3>Sectors in ${year}</h3>
   ${sectorRows.length ? miniBars(sectorRows, {format: (v) => `${money(v, basis)} · ${share(v / secTotal, 0)}`}) : html`<p class="note-inline">No sector data this year.</p>`}
   ${secInferred > 0 ? html`<p class="note-inline"><span class="badge">inferred</span> ${secInferred / secTotal < 0.01 ? "Under 1%" : share(secInferred / secTotal, 0)} of this amount has a DAC sector inferred from the loan’s own text (the bank gave none).</p>` : ""}
   <p class="note-inline">Not shown on the globe: ${money(regional, basis)} of regional operations in ${year} that name no single country.</p>`;
@@ -264,12 +307,12 @@ panel.replaceChildren(iso3 ? html`<div>
   <h2>${country.name}</h2>
   <p class="note-inline">${[info?.region, info?.income_group].filter(Boolean).join(" · ") || "—"}</p>
   ${banksLine}
-  <div class="stat"><span>Approved in ${year}</span><b>${money(inYear, basis)}</b></div>
-  <div class="stat"><span>Operations in ${year}</span><b>${count(opsYear)}</b></div>
-  <div class="stat"><span>All years, ${FIRST_YEAR}–${lastPriced}</span><b>${money(allYears, basis)}</b></div>
-  <div class="stat"><span>Operations, all years</span><b>${count(allOps)}</b></div>
+  <div class="stat"><span>${verb} in ${year}</span><b>${disbursed && year > flowTo ? "–" : money(inYear, basis)}</b></div>
+  ${disbursed ? "" : html`<div class="stat"><span>Operations in ${year}</span><b>${count(opsYear)}</b></div>`}
+  <div class="stat"><span>All years, ${disbursed ? flowFrom : FIRST_YEAR}–${lastShown}</span><b>${money(allYears, basis)}</b></div>
+  ${disbursed ? "" : html`<div class="stat"><span>Operations, all years</span><b>${count(allOps)}</b></div>`}
   <div class="stat"><span>Eligible to borrow from</span><b>${eligibleBanks.length} bank${eligibleBanks.length === 1 ? "" : "s"}</b></div>
-  ${partialNote}
+  ${disbursed ? flowNote : partialNote}
   <h3>Lenders in ${year}</h3>
   ${lenderBlock}
   ${sectorBlock}
@@ -279,32 +322,32 @@ panel.replaceChildren(iso3 ? html`<div>
   <h2>All countries</h2>
   <p class="note-inline">Click a country on the globe, or pick it from the list, for its own figures; click it again to come back here.</p>
   ${banksLine}
-  <div class="stat"><span>Approved to countries in ${year}</span><b>${money(inYear, basis)}</b></div>
-  <div class="stat"><span>Operations in ${year}</span><b>${count(opsYear)}</b></div>
-  <div class="stat"><span>Countries borrowing in ${year}</span><b>${count(recipients.length)}</b></div>
-  <div class="stat"><span>All years, ${FIRST_YEAR}–${lastPriced}</span><b>${money(allYears, basis)}</b></div>
-  ${partialNote}
+  <div class="stat"><span>${verb} to countries in ${year}</span><b>${disbursed && year > flowTo ? "–" : money(inYear, basis)}</b></div>
+  ${disbursed ? "" : html`<div class="stat"><span>Operations in ${year}</span><b>${count(opsYear)}</b></div>`}
+  <div class="stat"><span>Countries ${disbursed ? "receiving disbursements" : "borrowing"} in ${year}</span><b>${count(recipients.length)}</b></div>
+  <div class="stat"><span>All years, ${disbursed ? flowFrom : FIRST_YEAR}–${lastShown}</span><b>${money(allYears, basis)}</b></div>
+  ${disbursed ? flowNote : partialNote}
   <h3>Largest recipients in ${year}</h3>
-  ${recipients.length ? miniBars(recipients.slice(0, 10), {format: (v) => money(v, basis)}) : html`<p class="note-inline">No lending recorded this year.</p>`}
+  ${recipients.length ? miniBars(recipients.slice(0, 10).map((d) => ({...d, hatch: disbursed})), {format: (v) => money(v, basis)}) : html`<p class="note-inline">${disbursed ? "No disbursements recorded this year." : "No lending recorded this year."}</p>`}
   <h3>Lenders in ${year}</h3>
   ${lenderBlock}
   ${sectorBlock}
 </div>`);
-return {series,colorOf,iso3,rows,lastPriced,allYears,allOps,yearRows,inYear,opsYear,byLender,lenders,eligibleBanks,recipients,sec,secTotal,secInferred,bySector,sectorRows,regional,info,shownNote,splitText,banksLine,partialNote,lenderBlock,sectorBlock};
+return {series,colorOf,iso3,rows,lastPriced,allYears,allOps,yearRows,inYear,opsYear,byLender,lenders,eligibleBanks,recipients,sec,secTotal,secInferred,bySector,sectorRows,regional,info,shownNote,splitText,verb,lastShown,reporting,flowNote,banksLine,partialNote,lenderBlock,sectorBlock};
 }});
 
-define({id: "446e2dad", inputs: ["byCountryYear","names","year","display","grapher","BASES","basis","Inputs","html","money","count","CREDIT","shownNote"], outputs: ["tableRows"], body: (byCountryYear,names,year,display,grapher,BASES,basis,Inputs,html,money,count,CREDIT,shownNote) => {
+define({id: "e9e9f392", inputs: ["byCountryYear","names","year","display","grapher","disbursed","BASES","basis","Inputs","html","money","count","CREDIT","shownNote"], outputs: ["tableRows"], body: (byCountryYear,names,year,display,grapher,disbursed,BASES,basis,Inputs,html,money,count,CREDIT,shownNote) => {
 const tableRows = [...byCountryYear.entries()]
   .map(([iso3, years]) => ({iso3, country: names.get(iso3) ?? iso3, value: years.get(year)?.value ?? null, operations: years.get(year)?.n ?? null, eligible_banks: years.get(year)?.eligible ?? null}))
   .filter((d) => d.value != null)
   .sort((a, b) => (b.value ?? 0) - (a.value ?? 0));
 display(grapher({
   title: `All countries, ${year}`,
-  subtitle: `Lending approved per country, ${BASES[basis].label}; the same figures as the globe. Click a column to sort.`,
-  filename: `mdb-lending-by-country-${year}-${basis}`,
-  rows: tableRows,
+  subtitle: `${disbursed ? "Disbursed" : "Lending approved"} per country, ${BASES[basis].label}; the same figures as the globe. Click a column to sort.`,
+  filename: `mdb-${disbursed ? "disbursed" : "lending"}-by-country-${year}-${basis}`,
+  rows: disbursed ? tableRows.map(({operations, eligible_banks, ...d}) => d) : tableRows,
   tabs: [{id: "table", label: "Table", render: () => Inputs.table(tableRows, {
-    columns: ["country", "value", "operations", "eligible_banks"],
+    columns: disbursed ? ["country", "value"] : ["country", "value", "operations", "eligible_banks"],
     header: {country: "Country", value: BASES[basis].label, operations: "Operations", eligible_banks: "Eligible banks"},
     format: {
       country: (v, i, data) => html`<a href=${`./country?iso3=${data[i].iso3}&year=${year}`}>${v}</a>`,
@@ -317,8 +360,12 @@ display(grapher({
     select: false,
     layout: "auto"
   })}],
-  source: `${CREDIT.both}; map: Natural Earth via world-atlas.`,
-  notes: [shownNote || null, "Grey: no lending that year although the country is in at least one bank’s data; light grey: no bank covers it that year."]
+  source: disbursed ? `${CREDIT.lending}; disbursements: OECD, Creditor Reporting System (CC BY 4.0); map: Natural Earth via world-atlas.` : `${CREDIT.both}; map: Natural Earth via world-atlas.`,
+  notes: disbursed ? [
+    shownNote || null,
+    "Disbursed: what the banks paid out in the year, before repayments, as they reported it to the OECD’s Creditor Reporting System. Grey: no disbursements reported, though the country was on the DAC List of ODA Recipients and some bank shown reported that year; light grey: not covered.",
+    "Debt relief is left out. Eligibility and the guarantee and recipient filter apply to approvals only."
+  ] : [shownNote || null, "Grey: no lending that year although the country is in at least one bank’s data; light grey: no bank covers it that year."]
 }));
 return {tableRows};
 }});
@@ -335,7 +382,7 @@ return {tableRows};
   </ol>
   <div id="observablehq-search"><input type="search" placeholder="Search"></div>
   <div id="observablehq-search-results"></div>
-  <script>{const o=document.querySelector("#observablehq-search");o.setAttribute("data-shortcut",`${/Mac|iPhone/.test(navigator.platform)?"\u2318":"Alt-"}K`);const t=o.querySelector("input"),r=()=>import("../_observablehq/search.d2a8a8b3.js");t.addEventListener("focus",r,{once:!0}),t.addEventListener("keydown",r,{once:!0});const c=document.querySelector("#observablehq-sidebar-toggle");addEventListener("keydown",e=>{(e.code==="KeyK"&&e.metaKey&&!e.altKey&&!e.ctrlKey||e.key==="/"&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&e.target===document.body)&&(c.checked?t.focus():(c.click(),t.focus(),c.click()),t.select(),e.preventDefault())});}</script>
+  <script>{const o=document.querySelector("#observablehq-search");o.setAttribute("data-shortcut",`${/Mac|iPhone/.test(navigator.platform)?"\u2318":"Alt-"}K`);const t=o.querySelector("input"),r=()=>import("../_observablehq/search.d07e8732.js");t.addEventListener("focus",r,{once:!0}),t.addEventListener("keydown",r,{once:!0});const c=document.querySelector("#observablehq-sidebar-toggle");addEventListener("keydown",e=>{(e.code==="KeyK"&&e.metaKey&&!e.altKey&&!e.ctrlKey||e.key==="/"&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&e.target===document.body)&&(c.checked?t.focus():(c.click(),t.focus(),c.click()),t.select(),e.preventDefault())});}</script>
   <details open class="observablehq-section-active">
     <summary>Explorer</summary>
     <ol>
@@ -343,6 +390,8 @@ return {tableRows};
     <li class="observablehq-link observablehq-link-active"><a href="./globe">Globe</a></li>
     <li class="observablehq-link"><a href="./country">Country profile</a></li>
     <li class="observablehq-link"><a href="./finance">Sources of finance</a></li>
+    <li class="observablehq-link"><a href="./disbursements">Approved and disbursed</a></li>
+    <li class="observablehq-link"><a href="./bilateral">MDBs and bilateral donors</a></li>
     <li class="observablehq-link"><a href="./eligibility">Eligibility &amp; membership</a></li>
     <li class="observablehq-link"><a href="./sectors">Sectors</a></li>
     <li class="observablehq-link"><a href="./currencies">Currencies</a></li>
@@ -371,19 +420,19 @@ return {tableRows};
 <script>{const e=document.querySelector("#observablehq-sidebar"),o=document.querySelector("#observablehq-sidebar-toggle"),r=sessionStorage.getItem("observablehq-sidebar");r?o.checked=r==="true":o.indeterminate=!0;for(const t of document.querySelectorAll("#observablehq-sidebar summary")){const s=t.parentElement;switch(sessionStorage.getItem(`observablehq-sidebar:${t.textContent}`)){case"true":s.open=!0;break;case"false":s.classList.contains("observablehq-section-active")||(s.open=!1);break}}addEventListener("beforeunload",()=>sessionStorage.setItem("observablehq-sidebar-scrolly",`${e.scrollTop}`));const a=sessionStorage.getItem("observablehq-sidebar-scrolly");a!=null&&(e.style.cssText="overflow: hidden;",e.scrollTop=+a,e.style.cssText="");}</script>
 <div id="observablehq-center">
 <main id="observablehq-main" class="observablehq">
-<div class="observablehq observablehq--block"><!--:a477c20d:--></div>
+<div class="observablehq observablehq--block"><!--:40ed8dc7:--></div>
 <h1 id="mdb-lending-around-the-globe" tabindex="-1"><a class="observablehq-header-anchor" href="#mdb-lending-around-the-globe">MDB lending around the globe</a></h1>
-<p class="prose">Each country is shaded by what the multilateral development banks approved for it in the chosen year. Drag to turn the globe, scroll or use the buttons to zoom, and click a country (or pick it from the list) for its figures; click it again to come back to the whole world. Press play to watch the years go by, and switch banks on or off to see what each one lends.</p>
-<div class="observablehq observablehq--block"><!--:5ece096d:--></div>
-<div class="observablehq observablehq--block"><!--:aa1dd778:--></div>
+<p class="prose">Each country is shaded by what the multilateral development banks approved for it in the chosen year, or, with <strong>Disbursed</strong>, by what they paid out to it. Drag to turn the globe, scroll or use the buttons to zoom, and click a country (or pick it from the list) for its figures; click it again to come back to the whole world. Press play to watch the years go by, and switch banks on or off to see what each one lends.</p>
+<div class="observablehq observablehq--block"><!--:c6b8776e:--></div>
+<div class="observablehq observablehq--block"><!--:d84ddbb5:--></div>
 <div class="observablehq observablehq--block"><!--:476c0384:--></div>
-<div class="observablehq observablehq--block"><!--:e0503bc9:--></div>
-<div class="observablehq observablehq--block"><!--:f408fe4e:--></div>
+<div class="observablehq observablehq--block"><!--:60441e96:--></div>
+<div class="observablehq observablehq--block"><!--:acebef86:--></div>
 <div class="observablehq observablehq--block"><!--:223f8e60:--></div>
-<div class="observablehq observablehq--block"><!--:7cc4697e:--></div>
+<div class="observablehq observablehq--block"><!--:3d6bec4c:--></div>
 <div class="observablehq observablehq--block"><!--:7fc05d88:--></div>
-<div class="observablehq observablehq--block"><!--:a2bf2f8f:--></div>
-<div class="observablehq observablehq--block"><!--:446e2dad:--></div>
+<div class="observablehq observablehq--block"><!--:de794934:--></div>
+<div class="observablehq observablehq--block"><!--:e9e9f392:--></div>
 </main>
 <footer id="observablehq-footer">
 <div><div class="site-footer">

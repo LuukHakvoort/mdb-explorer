@@ -1,0 +1,410 @@
+[
+ {
+  "donor_code": "302",
+  "name": "United States",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 878937726909.604
+ },
+ {
+  "donor_code": "5",
+  "name": "Germany",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 434046239140.1371
+ },
+ {
+  "donor_code": "701",
+  "name": "Japan",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 410254681914.78955
+ },
+ {
+  "donor_code": "12",
+  "name": "United Kingdom",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 269364986621.77032
+ },
+ {
+  "donor_code": "4",
+  "name": "France",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 232573194636.44757
+ },
+ {
+  "donor_code": "7",
+  "name": "Netherlands",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 124963059849.56017
+ },
+ {
+  "donor_code": "301",
+  "name": "Canada",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 102272138767.77057
+ },
+ {
+  "donor_code": "10",
+  "name": "Sweden",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 98636894138.25027
+ },
+ {
+  "donor_code": "8",
+  "name": "Norway",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 94251636598.45059
+ },
+ {
+  "donor_code": "55",
+  "name": "Türkiye",
+  "first_year": 2015,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 87172064481.45032
+ },
+ {
+  "donor_code": "801",
+  "name": "Australia",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 77315370478.43018
+ },
+ {
+  "donor_code": "11",
+  "name": "Switzerland",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 67169569883.770615
+ },
+ {
+  "donor_code": "50",
+  "name": "Spain",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 56620605036.24972
+ },
+ {
+  "donor_code": "576",
+  "name": "United Arab Emirates",
+  "first_year": 2009,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 54872133765.37008
+ },
+ {
+  "donor_code": "3",
+  "name": "Denmark",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 49019349555.09008
+ },
+ {
+  "donor_code": "6",
+  "name": "Italy",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 44397445131.34017
+ },
+ {
+  "donor_code": "566",
+  "name": "Saudi Arabia",
+  "first_year": 2015,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 43090221508.989944
+ },
+ {
+  "donor_code": "2",
+  "name": "Belgium",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 37952300890.540016
+ },
+ {
+  "donor_code": "742",
+  "name": "Korea",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": 2010,
+  "disbursed_usd_2025": 37433442623.05008
+ },
+ {
+  "donor_code": "21",
+  "name": "Ireland",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 21484628160.870117
+ },
+ {
+  "donor_code": "18",
+  "name": "Finland",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 19086515032.190006
+ },
+ {
+  "donor_code": "1",
+  "name": "Austria",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 16645174034.570173
+ },
+ {
+  "donor_code": "552",
+  "name": "Kuwait",
+  "first_year": 2010,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 13756714419.100002
+ },
+ {
+  "donor_code": "820",
+  "name": "New Zealand",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 10280103860.339996
+ },
+ {
+  "donor_code": "22",
+  "name": "Luxembourg",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 8266946800.27998
+ },
+ {
+  "donor_code": "9",
+  "name": "Portugal",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 7888760425.129996
+ },
+ {
+  "donor_code": "76",
+  "name": "Poland",
+  "first_year": 2013,
+  "last_year": 2024,
+  "dac_member_from": 2013,
+  "disbursed_usd_2025": 7808144710.499996
+ },
+ {
+  "donor_code": "40",
+  "name": "Greece",
+  "first_year": 2002,
+  "last_year": 2024,
+  "dac_member_from": "before 2002",
+  "disbursed_usd_2025": 4583332038.179992
+ },
+ {
+  "donor_code": "561",
+  "name": "Qatar",
+  "first_year": 2019,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 4152759398.490008
+ },
+ {
+  "donor_code": "546",
+  "name": "Israel",
+  "first_year": 2015,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 3703787326.759986
+ },
+ {
+  "donor_code": "732",
+  "name": "Chinese Taipei",
+  "first_year": 2015,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 3145116190.7699966
+ },
+ {
+  "donor_code": "68",
+  "name": "Czechia",
+  "first_year": 2011,
+  "last_year": 2024,
+  "dac_member_from": 2013,
+  "disbursed_usd_2025": 2633014627.7000027
+ },
+ {
+  "donor_code": "87",
+  "name": "Russia",
+  "first_year": 2015,
+  "last_year": 2020,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 2412141777.5700006
+ },
+ {
+  "donor_code": "75",
+  "name": "Hungary",
+  "first_year": 2014,
+  "last_year": 2024,
+  "dac_member_from": 2016,
+  "disbursed_usd_2025": 1883651473.8600023
+ },
+ {
+  "donor_code": "77",
+  "name": "Romania",
+  "first_year": 2014,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 1087751539.6899998
+ },
+ {
+  "donor_code": "20",
+  "name": "Iceland",
+  "first_year": 2011,
+  "last_year": 2024,
+  "dac_member_from": 2013,
+  "disbursed_usd_2025": 834421525.5400004
+ },
+ {
+  "donor_code": "764",
+  "name": "Thailand",
+  "first_year": 2015,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 697775639.0900018
+ },
+ {
+  "donor_code": "61",
+  "name": "Slovenia",
+  "first_year": 2010,
+  "last_year": 2024,
+  "dac_member_from": 2013,
+  "disbursed_usd_2025": 614118361.3700014
+ },
+ {
+  "donor_code": "84",
+  "name": "Lithuania",
+  "first_year": 2014,
+  "last_year": 2024,
+  "dac_member_from": 2022,
+  "disbursed_usd_2025": 512003994.87000066
+ },
+ {
+  "donor_code": "62",
+  "name": "Croatia",
+  "first_year": 2014,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 487312831.78000003
+ },
+ {
+  "donor_code": "82",
+  "name": "Estonia",
+  "first_year": 2013,
+  "last_year": 2024,
+  "dac_member_from": 2023,
+  "disbursed_usd_2025": 468936189.3600003
+ },
+ {
+  "donor_code": "613",
+  "name": "Kazakhstan",
+  "first_year": 2013,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 407484449.79999995
+ },
+ {
+  "donor_code": "69",
+  "name": "Slovak Republic",
+  "first_year": 2013,
+  "last_year": 2024,
+  "dac_member_from": 2013,
+  "disbursed_usd_2025": 393697969.3800003
+ },
+ {
+  "donor_code": "45",
+  "name": "Malta",
+  "first_year": 2015,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 356409224.47
+ },
+ {
+  "donor_code": "70",
+  "name": "Liechtenstein",
+  "first_year": 2015,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 283069520.08
+ },
+ {
+  "donor_code": "611",
+  "name": "Azerbaijan",
+  "first_year": 2014,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 281182853.57000005
+ },
+ {
+  "donor_code": "72",
+  "name": "Bulgaria",
+  "first_year": 2015,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 271303102.9599999
+ },
+ {
+  "donor_code": "83",
+  "name": "Latvia",
+  "first_year": 2015,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 243282955.44
+ },
+ {
+  "donor_code": "26",
+  "name": "Monaco",
+  "first_year": 2021,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 99798545.93000011
+ },
+ {
+  "donor_code": "30",
+  "name": "Cyprus",
+  "first_year": 2014,
+  "last_year": 2024,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 37927477.490000024
+ },
+ {
+  "donor_code": "765",
+  "name": "Timor-Leste",
+  "first_year": 2014,
+  "last_year": 2015,
+  "dac_member_from": null,
+  "disbursed_usd_2025": 9709267.339999998
+ }
+]

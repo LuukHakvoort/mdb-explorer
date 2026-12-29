@@ -38,11 +38,11 @@
   },
   "dct:issued": {
     "@type": "xsd:date",
-    "@value": "2026-12-28"
+    "@value": "2026-12-29"
   },
   "dct:modified": {
     "@type": "xsd:dateTime",
-    "@value": "2026-12-28T22:36:06+00:00"
+    "@value": "2026-12-29T03:53:10+00:00"
   },
   "dct:temporal": {
     "@type": "dct:PeriodOfTime",
@@ -91,11 +91,19 @@
     },
     {
       "@language": "en",
+      "@value": "disbursements"
+    },
+    {
+      "@language": "en",
       "@value": "eligibility"
     },
     {
       "@language": "en",
       "@value": "shareholders"
+    },
+    {
+      "@language": "en",
+      "@value": "official development assistance"
     },
     {
       "@language": "en",
@@ -216,6 +224,9 @@
     },
     {
       "@id": "https://www.oecd.org/en/data/insights/data-explainers/2024/10/purpose-codes-sector-classification.html"
+    },
+    {
+      "@id": "https://data-explorer.oecd.org/vis?df[ds]=dsDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD"
     }
   ],
   "dcat:distribution": [
@@ -588,6 +599,142 @@
           "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
         },
         "spdx:checksumValue": "22bd4ea50aec5ff5be3974f98c1c801f937d74a9ce9eeacce90c61492ce43a9a"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-disbursements.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Disbursements, bank × country × year (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-disbursements.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "634308"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "8f63275973ad80bf71469f3fd83e726cd3fec9092e95d505cd88a0a68d57233c"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-disbursement-coverage.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Disbursement coverage, bank × year (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/mdb-disbursement-coverage.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "28221"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "ba1dc8297ce9ea9b11227bd63f08e956ae205662bc0bd44119abeacc291587ad"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/bilateral-oda.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Bilateral ODA, donor × country × year (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/bilateral-oda.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "5812121"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "c4db0151690f0b32c35446d1fd9cd2c23e8039678789b714ae7227bb97adcd35"
+      },
+      "dct:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/bilateral-oda-sectors.csv",
+      "@type": "dcat:Distribution",
+      "dct:title": {
+        "@language": "en",
+        "@value": "Bilateral ODA by sector, DAC status × country × year × sector group (CSV)"
+      },
+      "dcat:accessURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/data/downloads"
+      },
+      "dcat:downloadURL": {
+        "@id": "https://luukhakvoort.github.io/mdb-explorer/downloads/bilateral-oda-sectors.csv"
+      },
+      "dcat:mediaType": {
+        "@id": "http://www.iana.org/assignments/media-types/text/csv"
+      },
+      "dct:format": {
+        "@id": "http://publications.europa.eu/resource/authority/file-type/CSV"
+      },
+      "dcat:byteSize": {
+        "@type": "xsd:nonNegativeInteger",
+        "@value": "4646089"
+      },
+      "spdx:checksum": {
+        "@type": "spdx:Checksum",
+        "spdx:algorithm": {
+          "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
+        },
+        "spdx:checksumValue": "db060a259d1ba931fa5d4773e81e3db300da02c75178d75e92a4f9a8b04a425f"
       },
       "dct:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
